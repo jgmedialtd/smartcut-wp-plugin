@@ -1,8 +1,8 @@
 import { t as n, tData as le } from "./i18n-CfU4hyQn.js";
-import { L as ce } from "./EcommerceCalculator-XURpPo_L.js";
+import { L as ce } from "./EcommerceCalculator-D2h2EWJk.js";
 import { j as G, o as c, c as i, A as N, w as Q, f as O, R as x, d as b, b as _, t as y, n as ne, u as o, s as p, x as F, k as j, i as D, F as A, e as R, m as ue, p as K } from "./vendor-vue-DgWtLhNd.js";
-import { _ as H } from "./Launch-BILPOA7m.js";
-import { C as ie, a as de } from "./CatalogueSort-_n7lKRya.js";
+import { _ as H } from "./Launch-7xpxi1jD.js";
+import { C as ie, a as de } from "./CatalogueSort-C1ovPX92.js";
 const ge = ["onKeydown"], me = {
   key: 0,
   class: "catalog-card__image-wrapper"

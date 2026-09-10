@@ -1,6 +1,6 @@
 import { a3 as pe, X as J, Y as me, a4 as vt, a2 as ge, Q as _e } from "./NestingShape-DaCRF7Yh.js";
 import { J as he } from "./vendor-jszip-CEg29QmW.js";
-import { o as be, n as Ct, q as Nt, w as ye, F as ke, x as we, b as ve, g as U, e as Se, u as Ce, f as Pe, i as Ee, p as Ae } from "./EcommerceCalculator-XURpPo_L.js";
+import { o as be, n as Ct, q as Nt, w as ye, F as ke, x as we, b as ve, g as U, e as Se, u as Ce, f as Pe, i as Ee, p as Ae } from "./EcommerceCalculator-D2h2EWJk.js";
 import { b as xe, d as Fe } from "./i18n-tp40YXJo.js";
 import { tData as Te, t as Le } from "./i18n-CfU4hyQn.js";
 import { c as $e, d as Oe, S as Ie, a as je, I as ze, M as qe } from "./pricing-discount-BNSjZsen.js";
@@ -718,7 +718,7 @@ const _n = (t, r, l, u = (d) => d.toString()) => {
 }, An = /* @__PURE__ */ Be({
   __name: "WordPress",
   setup(t) {
-    const r = wt(() => import("./Configurator-CE53Y04-.js")), l = wt(() => import("./ObjectViewer-Cxeb4o8u.js")), u = wt(() => import("./Notices-D2bcc0Z8.js")), { inputShapes: d } = ve(), { addNotice: a } = Ce(), f = {}, S = {}, A = R(null);
+    const r = wt(() => import("./Configurator-DFqf0Ktr.js")), l = wt(() => import("./ObjectViewer-Bb35l8LH.js")), u = wt(() => import("./Notices-fAOSwVxH.js")), { inputShapes: d } = ve(), { addNotice: a } = Ce(), f = {}, S = {}, A = R(null);
     let _, I, e;
     const b = {
       banding: null,

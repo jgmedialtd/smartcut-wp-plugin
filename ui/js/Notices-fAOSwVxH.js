@@ -1,5 +1,5 @@
 import { j as k, k as g, l as C, r as N, o as t, i as c, d as a, m as y, p as T, c as l, F as w, e as x, u, f as p, t as B, b as P, T as E, q as L, s as d, x as M } from "./vendor-vue-DgWtLhNd.js";
-import { u as V } from "./EcommerceCalculator-XURpPo_L.js";
+import { u as V } from "./EcommerceCalculator-D2h2EWJk.js";
 const $ = { class: "content" }, b = ["onClick"], F = ["innerHTML"], q = /* @__PURE__ */ k({
   __name: "Notices",
   props: {

@@ -2,7 +2,7 @@ const { initializeZodTranslations: c } = await import("./zod-error-map-HEvFwn0K.
 c();
 const { initializeStaticRegistry: i } = await import("./static-class-registry-frontend-BvZsuTkw.js");
 i();
-const { clearStorageOnceAboveThreshold: s, createLocalStorageAdapter: l } = await import("./version-utils-DJMibzAZ.js"), u = "version/checkout/current", p = "version/checkout/last-clear", m = "4.0.58", d = "4.6.5";
+const { clearStorageOnceAboveThreshold: s, createLocalStorageAdapter: l } = await import("./version-utils-DJMibzAZ.js"), u = "version/checkout/current", p = "version/checkout/last-clear", m = "4.0.58", d = "4.6.6";
 {
   const t = l();
   s(
@@ -19,7 +19,7 @@ const { Icon: w } = await import("./index-Duz5V00l.js"), { createApp: y } = awai
   } catch (t) {
     return console.warn("Failed to load i18n:", t.message), Promise.resolve();
   }
-}, S = await import("./Launch-BILPOA7m.js").then((t) => t.L), A = S.default;
+}, S = await import("./Launch-7xpxi1jD.js").then((t) => t.L), A = S.default;
 let o = null, e = !1;
 const R = async () => {
   if (!e) {

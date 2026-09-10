@@ -1,6 +1,6 @@
 import { t as D, tData as U } from "./i18n-CfU4hyQn.js";
 import { j as R, z as O, l as V, r as $, o, c, m as v, u as y, b, d as u, F as A, e as E, C as M, s as w } from "./vendor-vue-DgWtLhNd.js";
-import { _ as S } from "./Launch-BILPOA7m.js";
+import { _ as S } from "./Launch-7xpxi1jD.js";
 const T = { id: "uploader" }, z = {
   key: 0,
   class: "debug"
@@ -39,7 +39,7 @@ const T = { id: "uploader" }, z = {
   },
   emits: ["update", "remove"],
   setup(g, { emit: F }) {
-    const k = M(() => import("./ObjectViewer-Cxeb4o8u.js")), h = w(null), t = w({
+    const k = M(() => import("./ObjectViewer-Bb35l8LH.js")), h = w(null), t = w({
       shapeId: "",
       files: [],
       previewUrls: [],

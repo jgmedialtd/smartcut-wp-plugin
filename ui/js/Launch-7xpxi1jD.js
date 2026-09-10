@@ -10,8 +10,8 @@ const b = {
   },
   setup(t, { expose: c }) {
     const o = l(!1), n = l(null), s = f({
-      wordpress: m(() => import("./WordPress-X45ndwkZ.js")),
-      vanilla: m(() => import("./Vanilla-DfYpkQwZ.js").then((a) => a.V))
+      wordpress: m(() => import("./WordPress-oqcWNGR8.js")),
+      vanilla: m(() => import("./Vanilla-CZVMyk7z.js").then((a) => a.V))
     }), e = t, r = p(() => {
       if (!e.type) return null;
       const a = e?.type?.toLowerCase();

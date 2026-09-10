@@ -1,10 +1,10 @@
 import { M as Te, s as i, k as Fe, x as A, j as Be, N as Ne, l as Ie, o as V, c as ue, m as Pe, u as Y, i as ce, F as xe, b as ee, d as ke, t as we, g as Ae, v as De, C as te, O as Re, I as fe, P as je } from "./vendor-vue-DgWtLhNd.js";
 import { Q as Ce } from "./NestingShape-DaCRF7Yh.js";
-import { d as Ee, e as Le, m as Me, g as w, f as G, p as $e, i as _e } from "./EcommerceCalculator-XURpPo_L.js";
+import { d as Ee, e as Le, m as Me, g as w, f as G, p as $e, i as _e } from "./EcommerceCalculator-D2h2EWJk.js";
 import { t as Ue } from "./i18n-CfU4hyQn.js";
 import { c as Ve, a as Je } from "./bandingAxesCache-DMR2pLrK.js";
 import { t as He } from "./vendor-wzjw4SH3.js";
-import { _ as Qe } from "./Launch-BILPOA7m.js";
+import { _ as Qe } from "./Launch-7xpxi1jD.js";
 function ve(p, c, C) {
   if (!p) return null;
   const b = p[c], D = b?.pricing, m = b?.groupPricing, g = b?.defaultPrice, d = p[`${c}Pricing`];
@@ -377,7 +377,7 @@ const Ke = {
   __name: "Vanilla",
   emits: ["ready"],
   setup(p, { expose: c, emit: C }) {
-    const b = te(() => import("./Catalogue-kv_-b28j.js")), D = te(() => import("./Configurator-CE53Y04-.js")), m = te(() => import("./ProductBrowser-B5h_8n-M.js")), g = te(() => import("./Notices-D2bcc0Z8.js")), d = te(() => import("./OrderLookup-BbpRJn5N.js")), R = C, h = "production", M = "4.6.5", v = i(!1), s = i([]), u = i({
+    const b = te(() => import("./Catalogue-CtQRmliy.js")), D = te(() => import("./Configurator-DFqf0Ktr.js")), m = te(() => import("./ProductBrowser-BlXFlEZK.js")), g = te(() => import("./Notices-fAOSwVxH.js")), d = te(() => import("./OrderLookup-Dw7bEpzo.js")), R = C, h = "production", M = "4.6.6", v = i(!1), s = i([]), u = i({
       banding: null,
       finish: null,
       planing: null,

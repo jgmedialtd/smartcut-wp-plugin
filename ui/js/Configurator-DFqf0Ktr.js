@@ -1,9 +1,9 @@
 import { Y as Ye, a2 as be } from "./NestingShape-DaCRF7Yh.js";
-import { F as fe, I as oe } from "./EcommerceCalculator-XURpPo_L.js";
+import { F as fe, I as oe } from "./EcommerceCalculator-D2h2EWJk.js";
 import { o as k, q as Z, u as M, i as Pe, h as $, v as Qe, n as ze, w as de, k as me, x as Ce } from "./vendor-wzjw4SH3.js";
 import { t as ke } from "./i18n-CfU4hyQn.js";
 import { j as et, S as tt, k as q, l as nt, o as F, c as z, d as re, m as ae, u as ie, b as D, i as Se, F as J, e as Ae, C as ot, x as G, s as H, I as rt, f as se, t as ce, q as at } from "./vendor-vue-DgWtLhNd.js";
-import { _ as it } from "./Launch-BILPOA7m.js";
+import { _ as it } from "./Launch-7xpxi1jD.js";
 const st = [
   { type: "banding", specKey: "bandingOptions", container: "sides", keys: Ye },
   { type: "finish", specKey: "finishOptions", container: "faces", keys: be },
@@ -808,7 +808,7 @@ const Dt = {
   },
   emits: ["hardware-result", "panel-result", "scene", "scene-error"],
   setup(n, { expose: e, emit: o }) {
-    const r = ot(() => import("./ObjectViewer-Cxeb4o8u.js")), t = n, a = o, i = tt("calculator"), c = G(() => i());
+    const r = ot(() => import("./ObjectViewer-Bb35l8LH.js")), t = n, a = o, i = tt("calculator"), c = G(() => i());
     let u = null;
     const s = H(null), f = H([]), m = H(!1), v = H(""), P = G(() => {
       const l = Object.entries(s.value?.inputs ?? {}), d = [];

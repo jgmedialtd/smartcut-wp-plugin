@@ -1,6 +1,6 @@
 import { j as v, s as g, k, o as r, c as l, d as c, g as w, E as y, A as C, u as d, b as S, t as b, F as x, e as O, f as V, x as B } from "./vendor-vue-DgWtLhNd.js";
 import { t as e } from "./i18n-CfU4hyQn.js";
-import { _ as f } from "./Launch-BILPOA7m.js";
+import { _ as f } from "./Launch-7xpxi1jD.js";
 const F = { class: "stock-filter-search" }, L = { class: "c-field-action search-input-wrapper" }, M = ["placeholder"], $ = /* @__PURE__ */ v({
   __name: "CatalogueSearch",
   props: {

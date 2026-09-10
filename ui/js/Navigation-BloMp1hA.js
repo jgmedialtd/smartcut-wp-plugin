@@ -1,6 +1,6 @@
 import { j as B, r as T, u as n, o as i, c as f, d as h, f as S, m as D, h as $, t as y, b as p, x as C, Q as U, s as A, F as w, e as R, i as K, J as z, M as O, n as J, C as W, L as Y } from "./vendor-vue-DgWtLhNd.js";
 import { t as I } from "./i18n-CfU4hyQn.js";
-import { j as Z, k as E, l as Q } from "./EcommerceCalculator-XURpPo_L.js";
+import { j as Z, k as E, l as Q } from "./EcommerceCalculator-D2h2EWJk.js";
 import { a0 as L, a1 as q } from "./NestingShape-DaCRF7Yh.js";
 const G = {
   key: 0,
@@ -199,7 +199,7 @@ const ne = (o) => ![
   },
   emits: ["show"],
   setup(o, { emit: t }) {
-    const { r: a, stackedStock: u, activeStock: d } = E(), { items: P } = Q("stockList"), _ = W(() => import("./Diagram-DcDorCCM.js")), e = W(() => import("./StockNavigation-CXBxbpkg.js")), r = A(null), k = A(null), v = A(null), c = o, b = A(0), { stop: l } = z(r, Y((s) => {
+    const { r: a, stackedStock: u, activeStock: d } = E(), { items: P } = Q("stockList"), _ = W(() => import("./Diagram-Bi8VM_Fk.js")), e = W(() => import("./StockNavigation-CXBxbpkg.js")), r = A(null), k = A(null), v = A(null), c = o, b = A(0), { stop: l } = z(r, Y((s) => {
       const g = s[0], { width: m } = g.contentRect;
       m > 0 && (b.value = m);
     }, 100)), x = C(() => {

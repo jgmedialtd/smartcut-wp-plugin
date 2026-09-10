@@ -1,7 +1,7 @@
 import { j as T, y as U, l as K, z as Q, o, c as i, d as r, t as l, b as y, u as c, F as k, e as b, A as X, w as Y, B as V, s as G, f as J } from "./vendor-vue-DgWtLhNd.js";
 import { v as W, c as Z, d as ee, f as se } from "./NestingShape-DaCRF7Yh.js";
 import { t as v } from "./i18n-CfU4hyQn.js";
-import { a as te } from "./EcommerceCalculator-XURpPo_L.js";
+import { a as te } from "./EcommerceCalculator-D2h2EWJk.js";
 const ne = { class: "inputs" }, oe = {
   key: 0,
   class: "shape-name"

@@ -1,12 +1,12 @@
 import { s as Q, k as tt, $ as tn, x as M, Q as lt, Z as bs, I as jt, j as xt, a0 as il, l as yn, M as Ci, o as D, c as ee, d as Pe, f as bt, u as A, i as _e, b as ge, t as Ce, q as Li, w as Jn, n as Yt, F as Ot, e as on, H as Pu, a1 as nn, p as cn, R as an, h as dn, z as Ti, g as Eo, E as ol, m as ft, r as wa, A as sl, C as Ht, D as Cu, a2 as en, O as ua, Y as Lu, a3 as Tu, v as Eu, K as hn } from "./vendor-vue-DgWtLhNd.js";
-import { Z as gt, a9 as rt, aa as Un, ab as Ei, ac as fn, n as ht, ad as Ou, E as _n, ae as Au, I as fo, Q as ca, af as Fu, ag as Nu, ah as ga, ai as ll, aj as rl, ak as ul, al as Mu, am as _u, an as cl, ao as Vn, ap as Ut, aq as Du, ar as $u, as as Ru, at as po, au as Ma, av as Vu, aw as Ki, ax as Bu, ay as Dn, az as vs, aA as ti, N as oa, M as un, aB as Yn, aC as En, T as qu, K as Uu, aD as dl, aE as ys, aF as ws, X as be, a7 as ni, t as fi, B as Ia, aG as Pa, F as Ca, a2 as La, aH as ks, aI as Ss, aJ as Oo, aK as fl, aL as ju, h as St, aM as Hi, z as Ao, aN as Gu, aO as Wu, aP as xs, aQ as Ku, aR as Hu, aS as zu, aT as Xu, aU as pl, a as Is, aV as Zu, W as da, a0 as Ju, w as ai, u as Ta, y as Ps, U as Yu, O as Qu, aW as T, aX as ec, aY as Cs, aZ as Fo, a_ as No, a$ as mo, A as tc, c as Ls, b0 as nc, d as ac, f as ic, b1 as oc, b2 as sc, b3 as ml, b4 as lc, b5 as zi, b6 as rc, a3 as uc, b7 as gl, b8 as cc, b9 as dc, ba as fc, bb as pc, bc as mc, bd as gc, be as hc, bf as go, bg as bc, bh as vc, bi as yc, bj as wc, bk as kc, bl as ha, bm as Xi, bn as Sc, bo as Ts, bp as Es, bq as xc, br as Zi, bs as Ic, _ as Pc } from "./NestingShape-DaCRF7Yh.js";
+import { Z as gt, a9 as rt, aa as Un, ab as Ei, ac as fn, n as ht, ad as Ou, E as _n, ae as Au, I as fo, Q as ca, af as Fu, ag as Nu, ah as ga, ai as ll, aj as rl, ak as ul, al as Mu, am as _u, an as cl, ao as Vn, ap as Ut, aq as Du, ar as $u, as as Ru, at as po, au as Ma, av as Vu, aw as Ki, ax as qu, ay as Dn, az as vs, aA as ti, N as oa, M as un, aB as Yn, aC as En, T as Bu, K as Uu, aD as dl, aE as ys, aF as ws, X as be, a7 as ni, t as fi, B as Ia, aG as Pa, F as Ca, a2 as La, aH as ks, aI as Ss, aJ as Oo, aK as fl, aL as ju, h as St, aM as Hi, z as Ao, aN as Gu, aO as Wu, aP as xs, aQ as Ku, aR as Hu, aS as zu, aT as Xu, aU as pl, a as Is, aV as Zu, W as da, a0 as Ju, w as ai, u as Ta, y as Ps, U as Yu, O as Qu, aW as T, aX as ec, aY as Cs, aZ as Fo, a_ as No, a$ as mo, A as tc, c as Ls, b0 as nc, d as ac, f as ic, b1 as oc, b2 as sc, b3 as ml, b4 as lc, b5 as zi, b6 as rc, a3 as uc, b7 as gl, b8 as cc, b9 as dc, ba as fc, bb as pc, bc as mc, bd as gc, be as hc, bf as go, bg as bc, bh as vc, bi as yc, bj as wc, bk as kc, bl as ha, bm as Xi, bn as Sc, bo as Ts, bp as Es, bq as xc, br as Zi, bs as Ic, _ as Pc } from "./NestingShape-DaCRF7Yh.js";
 import { o as E, n as m, q as K, h as l, C as Re, H as ii, i as xe, F as Zt, l as Le, j as Y, u as je, k as Ge, O as Cc, x as ut, y as Lc, J as ba, v as Tc, I as Os, K as Ec, Q as Oc, S as As, T as Ac, B as oi, L as Ji, M as Yi, N as Qi, t as Fc, U as yi } from "./vendor-wzjw4SH3.js";
 import { s as eo, t as wi, u as Nc, l as si, d as Mc } from "./i18n-tp40YXJo.js";
 import { g as _c, h as Dc, s as $c } from "./vendor-lodash-wbyiOdVF.js";
 import { Icon as ki } from "./index-Duz5V00l.js";
 import { t as le, tData as Jt } from "./i18n-CfU4hyQn.js";
 import { o as hl, f as bl, s as vl, a as yl, d as Rc } from "./vendor-floating-ui-CCq0hEoe.js";
-import { _ as pn } from "./Launch-BILPOA7m.js";
+import { _ as pn } from "./Launch-7xpxi1jD.js";
 import { b as ho } from "./environment-BCYVY3oS.js";
 import "./vendor-i18next-uO-ujSfZ.js";
 function Fs(e, n) {
@@ -41,7 +41,7 @@ function wl(e, n = []) {
   }
   return typeof e?.stack == "string" && n.find((a) => a.id === e.stack)?.stack?.number || 1;
 }
-function Bc() {
+function qc() {
   const e = document.documentElement;
   return "requestFullscreen" in e || "webkitRequestFullscreen" in e || "mozRequestFullScreen" in e || "msRequestFullscreen" in e;
 }
@@ -90,7 +90,7 @@ const kl = {
     defaultOrientationLock: (e) => e === "n" || e === "y" ? "" : "l"
   }
 };
-function qc(e) {
+function Bc(e) {
   return e !== 0 && e !== 1 && e !== 2 ? !1 : kl[e].sidesLMatchShapeL;
 }
 function Uc(e) {
@@ -189,10 +189,10 @@ function Wc(e, n = "cc") {
   }
   return o;
 }
-function Fv(e, n, t = "metric") {
+function Mv(e, n, t = "metric") {
   return n / (t === "imperial" ? 12 : 1e3) * e;
 }
-function Nv(e, n) {
+function _v(e, n) {
   return n / 1e6 * e;
 }
 const Aa = [
@@ -540,7 +540,7 @@ const ad = () => {
     getSelectOptions: i,
     onCustomNameAdded: o,
     onCustomNameDeleted: u
-  } = e, c = Q(""), p = M(() => a && c.value?.trim()), f = M(() => !a || !n.value || n.value.length === 0 || n.value.length === 1 && n.value[0] === !0 ? !0 : n.value.filter((j) => typeof j == "string").every((j) => t.value.includes(j))), v = M(() => {
+  } = e, c = Q(""), p = M(() => a && c.value?.trim()), f = M(() => !a || !n.value || n.value.length === 0 || n.value.length === 1 && n.value[0] === !0 ? !0 : n.value.filter((U) => typeof U == "string").every((U) => t.value.includes(U))), v = M(() => {
     const y = [];
     if (a && n.value && n.value.length > 0) {
       if (n.value.length === 1 && n.value[0] === !0)
@@ -577,13 +577,13 @@ const ad = () => {
     }
     o(y), c.value = "";
   }, k = (y) => {
-    const j = y.item || y;
-    if (j.id === "delete-all-custom-names") {
+    const U = y.item || y;
+    if (U.id === "delete-all-custom-names") {
       n.value.filter((z) => typeof z == "string").filter((z) => !(t.value?.includes(z) ?? !1)).forEach((z) => u(z));
       return;
     }
-    if (j.id?.startsWith("delete-")) {
-      const z = j.id.replace("delete-", "");
+    if (U.id?.startsWith("delete-")) {
+      const z = U.id.replace("delete-", "");
       if (t.value?.includes(z)) {
         console.warn(`Cannot delete ${e.extraType} type "${z}" - it is currently in use`);
         return;
@@ -614,20 +614,20 @@ const ad = () => {
     getInputConfig: I,
     getAllInputConfig: k,
     getInputConfigForLocation: y,
-    canDelete: j,
+    canDelete: U,
     getLocationLabel: z,
     shouldShowDeleteButton: ye
   } = e, pe = M(() => {
-    const W = [], q = c.value && c.value.length > 0, $ = /* @__PURE__ */ new Set();
-    if (q && c.value.forEach((R) => {
+    const G = [], B = c.value && c.value.length > 0, $ = /* @__PURE__ */ new Set();
+    if (B && c.value.forEach((R) => {
       R.hideIndividualLocations && R.locations.forEach((ie) => $.add(ie));
-    }), q && c.value.forEach((R) => W.push(R.id)), !q && o.value && W.push("all"), u.value && u.value.length > 0)
-      W.push(...u.value.filter((R) => R !== "all" && !$.has(R)));
+    }), B && c.value.forEach((R) => G.push(R.id)), !B && o.value && G.push("all"), u.value && u.value.length > 0)
+      G.push(...u.value.filter((R) => R !== "all" && !$.has(R)));
     else {
       const R = ga(n), ie = ll(n), Fe = rl(n), Ve = ul(n);
-      !q && (ie && Fe && Ve) && (Mu(n).length > 0 && W.push("faces"), _u(n).length > 0 && W.push("sides")), W.push(...R.filter((mt) => !$.has(mt)));
+      !B && (ie && Fe && Ve) && (Mu(n).length > 0 && G.push("faces"), _u(n).length > 0 && G.push("sides")), G.push(...R.filter((mt) => !$.has(mt)));
     }
-    let P = Array.from(new Set(W));
+    let P = Array.from(new Set(G));
     if ((f === 1 || f === 2) && p.value && p.value.w > p.value.l) {
       const R = ["side.l1", "side.l2", "side.w1", "side.w2"], ie = P.map((Fe, Ve) => ({ loc: Fe, i: Ve })).filter((Fe) => R.includes(Fe.loc));
       if (ie.length > 0) {
@@ -636,14 +636,14 @@ const ad = () => {
       }
     }
     return P;
-  }), ne = M(() => `1fr${i ? " max-content" : ""}`), he = (W, q) => `${n}-${W}-${t[q]}-${q}-${a}`, Ie = (W) => {
-    const q = z(W);
-    return `Delete ${n} for ${q}`;
-  }, C = (W) => ({
-    show: ye(W),
-    enabled: j(W),
-    ariaLabel: Ie(W)
-  }), O = (W, q) => v(W, q);
+  }), ne = M(() => `1fr${i ? " max-content" : ""}`), he = (G, B) => `${n}-${G}-${t[B]}-${B}-${a}`, Ie = (G) => {
+    const B = z(G);
+    return `Delete ${n} for ${B}`;
+  }, C = (G) => ({
+    show: ye(G),
+    enabled: U(G),
+    ariaLabel: Ie(G)
+  }), O = (G, B) => v(G, B);
   return {
     renderLocations: tn(pe),
     gridStyle: tn(ne),
@@ -656,7 +656,7 @@ const ad = () => {
     getInputType: v,
     getInputConfig: I,
     getAllInputConfig: k,
-    canDelete: j,
+    canDelete: U,
     shouldShowDeleteButton: ye,
     getLocationLabel: z
   };
@@ -684,7 +684,7 @@ const ad = () => {
     locations: I = Q([]),
     locationGroups: k = Q([]),
     orientationModel: y = 0,
-    getAvailablePricingOptions: j,
+    getAvailablePricingOptions: U,
     getPrice: z,
     findExtrasPrice: ye,
     formatPrice: pe
@@ -697,13 +697,13 @@ const ad = () => {
     (d) => {
       if (d) {
         const b = d?.sides || {}, _ = d?.options?.sides || {};
-        let B = !1;
+        let q = !1;
         for (const [Z, ae] of Object.entries(b))
           if (typeof ae == "string" && ae !== "" && !_[Z]) {
-            B = !0;
+            q = !0;
             break;
           }
-        B && Ie();
+        q && Ie();
       }
     },
     { immediate: !1 }
@@ -712,49 +712,49 @@ const ad = () => {
     const d = ne.value?.length ? ne.value : C.value?.options || [];
     if (d.length > 1)
       return "multiple";
-    const _ = (d[0] || []).filter((X) => typeof X == "string"), B = (c.value || []).filter((X) => typeof X == "string"), ae = Array.from(/* @__PURE__ */ new Set([..._, ...B])).length;
+    const _ = (d[0] || []).filter((X) => typeof X == "string"), q = (c.value || []).filter((X) => typeof X == "string"), ae = Array.from(/* @__PURE__ */ new Set([..._, ...q])).length;
     return ae === 0 ? "boolean" : ae === 1 ? "single" : "multiple";
-  }), W = M(() => ga(t)), q = M(() => I.value && I.value.length > 0 ? I.value.filter((d) => d !== "all" && d !== "faces" && d !== "sides") : W.value), $ = M(() => q.value.filter((d) => Ma(d) === "face")), P = M(() => q.value.filter((d) => Ma(d) === "side")), R = M(() => rl(t)), ie = M(() => ul(t)), Fe = M(() => ll(t)), Ve = () => {
+  }), G = M(() => ga(t)), B = M(() => I.value && I.value.length > 0 ? I.value.filter((d) => d !== "all" && d !== "faces" && d !== "sides") : G.value), $ = M(() => B.value.filter((d) => Ma(d) === "face")), P = M(() => B.value.filter((d) => Ma(d) === "side")), R = M(() => rl(t)), ie = M(() => ul(t)), Fe = M(() => ll(t)), Ve = () => {
     const d = ne.value?.length ? ne.value : C.value?.options;
     return !!d && d.length > 1;
   }, vt = (d, b, _) => {
-    const { singleOption: B = Bt(), operation: Z } = _;
+    const { singleOption: q = qt(), operation: Z } = _;
     switch (b) {
       case "boolean":
         return !!d;
       case "single":
-        return B ? Z === "process" || Z === "set" ? d && B ? B : "" : d === B ? B : "" : !!d;
+        return q ? Z === "process" || Z === "set" ? d && q ? q : "" : d === q ? q : "" : !!d;
       case "multiple":
         return d || "";
       default:
         return d;
     }
-  }, mt = (d, b, _) => vt(b, _, { operation: "process" }), ze = (d, b, _, B, Z, ae) => {
+  }, mt = (d, b, _) => vt(b, _, { operation: "process" }), ze = (d, b, _, q, Z, ae) => {
     switch (ae) {
       case "boolean":
-        ti(d, b, _, B, !!Z);
+        ti(d, b, _, q, !!Z);
         break;
       case "single": {
-        const X = Bt();
-        ti(d, b, _, B, Z ? X : "");
+        const X = qt();
+        ti(d, b, _, q, Z ? X : "");
         break;
       }
       case "multiple":
-        ti(d, b, _, B, Z || "");
+        ti(d, b, _, q, Z || "");
         break;
     }
   }, Ye = (d, b, _ = {}) => {
-    const B = _.singleOption || Bt();
+    const q = _.singleOption || qt();
     return _.allowCustomNames, vt(d, b, {
       operation: "get",
-      singleOption: B
+      singleOption: q
     });
-  }, ct = (d, b, _, B) => {
-    switch (B) {
+  }, ct = (d, b, _, q) => {
+    switch (q) {
       case "boolean":
         return !!d;
       case "single": {
-        const Z = Bt();
+        const Z = qt();
         if (Z) {
           const ae = b.map((Ee) => Dn(n.value, t, Ee, _)), X = ae.every((Ee) => Ee === Z || Ee === !0), fe = ae.every((Ee) => !Ee || Ee === "");
           return X ? Z : fe ? "" : null;
@@ -766,8 +766,8 @@ const ad = () => {
       default:
         return d;
     }
-  }, ce = (d, b, _, B = !1) => {
-    if (B)
+  }, ce = (d, b, _, q = !1) => {
+    if (q)
       d.forEach((Z) => me(Z, b, _));
     else {
       const Z = i[b] || "", ae = mt(Z, _, O.value);
@@ -777,37 +777,37 @@ const ad = () => {
     }
   }, ke = (d, b) => {
     if (Ve()) {
-      const _ = i[b] || "", B = d.map((fe) => {
+      const _ = i[b] || "", q = d.map((fe) => {
         const Ee = Dn(n.value, t, fe, _);
         return Ee === !0 ? Te(b)[0] || "" : String(Ee || "");
-      }), Z = B[0] || "";
-      return B.every((fe) => fe === Z) ? Z : null;
+      }), Z = q[0] || "";
+      return q.every((fe) => fe === Z) ? Z : null;
     } else {
       const _ = i[b] || "";
       if (O.value === "single") {
-        const Z = Bt();
+        const Z = qt();
         if (Z) {
           const ae = d.map((Ee) => Dn(n.value, t, Ee, _)), X = ae.every((Ee) => Ee === Z || Ee === !0), fe = ae.every((Ee) => !Ee || Ee === "");
           return X ? Z : fe ? "" : null;
         }
       }
-      const B = vs(n.value, t, d, _, O.value);
-      return O.value === "multiple" && B === !1 && d.every((ae) => {
+      const q = vs(n.value, t, d, _, O.value);
+      return O.value === "multiple" && q === !1 && d.every((ae) => {
         const X = Dn(n.value, t, ae, _, O.value);
         return X === "" || X === !1 || X === null || X === void 0;
-      }) ? "" : B;
+      }) ? "" : q;
     }
   }, Je = (d) => {
-    const { location: b, locationType: _ = "single", optionIndex: B, stateValue: Z, isAggregate: ae = !1 } = d, X = Te(B), fe = ae && b !== void 0 && Ut(b), Ee = fe && X.some((He) => typeof He == "string" && He.endsWith(`|${b}`)), qe = fe && (X.length <= 1 || Ee), Be = ae ? Tt(B, b && Ut(b) ? b : _) : Tt(B, b), at = p && X.length > 1 && Be.length === 0, De = (() => {
-      if (!at || B === 0 || !b) return !1;
-      for (let He = 0; He < B; He++) {
+    const { location: b, locationType: _ = "single", optionIndex: q, stateValue: Z, isAggregate: ae = !1 } = d, X = Te(q), fe = ae && b !== void 0 && Ut(b), Ee = fe && X.some((He) => typeof He == "string" && He.endsWith(`|${b}`)), Be = fe && (X.length <= 1 || Ee), qe = ae ? Tt(q, b && Ut(b) ? b : _) : Tt(q, b), at = p && X.length > 1 && qe.length === 0, De = (() => {
+      if (!at || q === 0 || !b) return !1;
+      for (let He = 0; He < q; He++) {
         let _t = null;
-        if (fe && typeof b == "string" ? _t = Nt(b, He) : ae ? b === "all" ? _t = U(He) : b === "faces" ? _t = se(He) : b === "sides" && (_t = Ze(He)) : _t = de(b, He), !_t) return !0;
+        if (fe && typeof b == "string" ? _t = Nt(b, He) : ae ? b === "all" ? _t = W(He) : b === "faces" ? _t = se(He) : b === "sides" && (_t = Ze(He)) : _t = de(b, He), !_t) return !0;
       }
       return !1;
-    })(), it = !qe && X.length > 1 ? "select" : "checkbox";
+    })(), it = !Be && X.length > 1 ? "select" : "checkbox";
     if (at && b && !De) {
-      const He = `${t}:${b}:${B}`;
+      const He = `${t}:${b}:${q}`;
       _s.has(He) || (_s.add(He), Oi().addNotice({
         type: "warning",
         message: Jt("ecommerce.extras.no_price_notice", {
@@ -816,17 +816,17 @@ const ad = () => {
         })
       }));
     }
-    const Ue = O.value === "multiple" && Be.length === 1 && p && B > 0;
-    if (Ue && Be[0]) {
+    const Ue = O.value === "multiple" && qe.length === 1 && p && q > 0;
+    if (Ue && qe[0]) {
       if (ae) {
         let He = [];
-        _ === "all" ? He = q.value : _ === "faces" ? He = $.value : _ === "sides" ? He = P.value : b && Ut(b) && (He = pt(b)), He.forEach((_t) => {
-          const ja = de(_t, B);
-          (!ja || ja !== Be[0]) && me(_t, B, Be[0]);
+        _ === "all" ? He = B.value : _ === "faces" ? He = $.value : _ === "sides" ? He = P.value : b && Ut(b) && (He = pt(b)), He.forEach((_t) => {
+          const ja = de(_t, q);
+          (!ja || ja !== qe[0]) && me(_t, q, qe[0]);
         });
       } else if (b) {
-        const He = de(b, B);
-        (!He || He !== Be[0]) && me(b, B, Be[0]);
+        const He = de(b, q);
+        (!He || He !== qe[0]) && me(b, q, qe[0]);
       }
     }
     let In = !1;
@@ -835,10 +835,10 @@ const ad = () => {
       const He = Ft.optionLocations[X[0]];
       He && !He.includes(b) && (In = !0);
     }
-    const Pn = at || O.value === "multiple" && (Be.length === 0 || Ue), gn = Z !== void 0 ? Z : b ? de(b, B) : null, na = it === "select" ? sn(b || _, B) : void 0, Gn = (He) => (he.value ?? C.value?.displayNames)?.[He] || He, Ai = it === "checkbox" ? qe ? d.customLabel : X.length === 1 ? Gn(X[0]) : void 0 : void 0;
+    const Pn = at || O.value === "multiple" && (qe.length === 0 || Ue), gn = Z !== void 0 ? Z : b ? de(b, q) : null, na = it === "select" ? sn(b || _, q) : void 0, Gn = (He) => (he.value ?? C.value?.displayNames)?.[He] || He, Ai = it === "checkbox" ? Be ? d.customLabel : X.length === 1 ? Gn(X[0]) : void 0 : void 0;
     let Cn, aa;
     if (it === "checkbox")
-      if (qe && X.length > 1) {
+      if (Be && X.length > 1) {
         const He = X.find((_t) => _t.endsWith(`|${b}`));
         He && (Cn = He, aa = "");
       } else X.length === 1 && (Cn = X[0], aa = "");
@@ -861,7 +861,7 @@ const ad = () => {
     stateValue: _,
     isAggregate: !0
   }), me = (d, b, _) => {
-    const B = i[b] || "";
+    const q = i[b] || "";
     if (Ve()) {
       const Z = nt(d, b);
       let ae;
@@ -870,37 +870,37 @@ const ad = () => {
         ae = _ ? fe : "";
       } else
         ae = _ || "";
-      ti(n.value, t, d, B, ae);
+      ti(n.value, t, d, q, ae);
     } else
-      ze(n.value, t, d, B, _, O.value);
+      ze(n.value, t, d, q, _, O.value);
   }, de = (d, b) => {
     const _ = i[b] || "";
     if (Ve()) {
-      const B = Dn(n.value, t, d, _);
+      const q = Dn(n.value, t, d, _);
       if (nt(d, b) === "checkbox") {
         const X = Te(b)[0];
-        return B === !0 || B === X ? X : "";
+        return q === !0 || q === X ? X : "";
       } else
-        return B || "";
+        return q || "";
     } else {
-      const B = Dn(n.value, t, d, _, O.value);
-      return Ye(B, O.value);
+      const q = Dn(n.value, t, d, _, O.value);
+      return Ye(q, O.value);
     }
   }, te = (d, b) => {
-    ce(q.value, d, b, Ve());
-  }, U = (d) => {
+    ce(B.value, d, b, Ve());
+  }, W = (d) => {
     if (Ve()) {
-      const b = i[d] || "", _ = q.value.map((ae) => {
+      const b = i[d] || "", _ = B.value.map((ae) => {
         const X = Dn(n.value, t, ae, b);
         return X === !0 ? Te(d)[0] || "" : String(X || "");
-      }), B = _[0] || "";
-      return _.every((ae) => ae === B) ? B : null;
+      }), q = _[0] || "";
+      return _.every((ae) => ae === q) ? q : null;
     } else {
-      const b = i[d] || "", _ = vs(n.value, t, q.value, b, O.value);
-      return ct(_, q.value, b, O.value);
+      const b = i[d] || "", _ = vs(n.value, t, B.value, b, O.value);
+      return ct(_, B.value, b, O.value);
     }
   }, re = () => {
-    Ki(n.value, t, q.value, O.value), lt(n);
+    Ki(n.value, t, B.value, O.value), lt(n);
   }, $e = (d) => d === "faces" ? {
     locations: $.value,
     isSupported: R.value
@@ -908,19 +908,19 @@ const ad = () => {
     locations: P.value,
     isSupported: ie.value
   }, Xe = (d, b, _) => {
-    const { locations: B, isSupported: Z } = $e(d);
-    Z && ce(B, b, _, Ve());
+    const { locations: q, isSupported: Z } = $e(d);
+    Z && ce(q, b, _, Ve());
   }, We = (d, b) => {
-    const { locations: _, isSupported: B } = $e(d);
-    return B ? ke(_, b) : null;
+    const { locations: _, isSupported: q } = $e(d);
+    return q ? ke(_, b) : null;
   }, Mt = (d) => {
     const { locations: b, isSupported: _ } = $e(d);
     _ && (Ki(n.value, t, b, O.value), lt(n));
   }, At = (d, b) => {
     const { isSupported: _ } = $e(d);
     if (!_) return { type: "checkbox", value: !1 };
-    const B = We(d, b);
-    return Se(d, b, B);
+    const q = We(d, b);
+    return Se(d, b, q);
   }, yt = (d, b) => {
     Xe("faces", d, b);
   }, ue = (d, b) => {
@@ -931,51 +931,51 @@ const ad = () => {
     Mt("sides");
   }, ot = (d) => k.value.find((b) => b.id === d), pt = (d) => {
     const b = ot(d);
-    return b ? b.locations.filter((_) => q.value.includes(_)) : [];
+    return b ? b.locations.filter((_) => B.value.includes(_)) : [];
   }, wt = (d, b, _) => {
-    const B = pt(d);
-    B.length !== 0 && (B.forEach((Z) => me(Z, b, _)), lt(n));
+    const q = pt(d);
+    q.length !== 0 && (q.forEach((Z) => me(Z, b, _)), lt(n));
   }, Nt = (d, b) => {
     const _ = pt(d);
     if (_.length === 0) return null;
     if (!Ve()) {
       const ae = Te(b).find((X) => X.endsWith(`|${d}`));
       if (ae) {
-        const X = i[b] || "", fe = _.map((Be) => Dn(n.value, t, Be, X)), Ee = fe.every((Be) => Be === ae), qe = fe.some((Be) => Be === ae);
-        return Ee ? ae : qe ? null : "";
+        const X = i[b] || "", fe = _.map((qe) => Dn(n.value, t, qe, X)), Ee = fe.every((qe) => qe === ae), Be = fe.some((qe) => qe === ae);
+        return Ee ? ae : Be ? null : "";
       }
     }
-    const B = ke(_, b);
-    return !Ve() && (B === null || B === !1 || B === "") ? "" : B;
+    const q = ke(_, b);
+    return !Ve() && (q === null || q === !1 || q === "") ? "" : q;
   }, Rt = (d) => {
     const b = pt(d);
     b.length !== 0 && (Ki(n.value, t, b, O.value), lt(n));
   }, kt = (d, b) => {
-    const _ = Nt(d, b), B = ot(d);
+    const _ = Nt(d, b), q = ot(d);
     return Je({
       location: d,
       optionIndex: b,
       stateValue: _,
       isAggregate: !0,
-      customLabel: B?.label
+      customLabel: q?.label
     });
   }, Vt = (d) => {
-    Bu(n.value, t, d, O.value), lt(n);
-  }, An = (d) => d === "all" ? q.value.some((b) => !!de(b, 0)) : d === "faces" && R.value ? $.value.some((b) => !!de(b, 0)) : d === "sides" && ie.value ? P.value.some((b) => !!de(b, 0)) : Ut(d) ? pt(d).some((_) => !!de(_, 0)) : q.value.includes(d) ? !!de(d, 0) : !1, mn = (d) => {
+    qu(n.value, t, d, O.value), lt(n);
+  }, An = (d) => d === "all" ? B.value.some((b) => !!de(b, 0)) : d === "faces" && R.value ? $.value.some((b) => !!de(b, 0)) : d === "sides" && ie.value ? P.value.some((b) => !!de(b, 0)) : Ut(d) ? pt(d).some((_) => !!de(_, 0)) : B.value.includes(d) ? !!de(d, 0) : !1, mn = (d) => {
     if (d === "all") return le("general.all");
     if (d === "faces") return `${le("general.all")} ${le("machining.face_other")}`;
     if (d === "sides") return `${le("general.all")} ${le("woodwork.edge_other")}`;
     if (Ut(d)) {
-      const B = ot(d);
-      if (B) return B.label;
+      const q = ot(d);
+      if (q) return q.label;
     }
     if (d.startsWith("face.")) {
       const Z = `faces.${d.replace("face.", "")}`;
       return le(Z);
     }
     if (d.startsWith("side.")) {
-      const B = !!(n.value && n.value.w > n.value.l);
-      return le(Vu(d, y, B));
+      const q = !!(n.value && n.value.w > n.value.l);
+      return le(Vu(d, y, q));
     }
     const b = `fields.${d}`, _ = le(b);
     return _ !== b ? _ : o?.[d] ? o[d] : d;
@@ -984,47 +984,47 @@ const ad = () => {
     optionIndex: b,
     isAggregate: !1
   }), wn = (d) => {
-    const b = U(d);
+    const b = W(d);
     return Se("all", d, b);
   }, Fn = (d) => At("faces", d), kn = (d) => At("sides", d), Lt = (d, b) => d === "all" ? wn(b) : d === "faces" ? Fn(b) : d === "sides" ? kn(b) : Ut(d) ? kt(d, b) : Qn(d, b), Tt = (d, b) => {
     const _ = vn(t), Z = (ne.value?.length ? ne.value : _?.options || [])[d];
     if (!Z || Z[0] === !0)
       return [];
     const ae = b && typeof b == "string" && (b.startsWith("face.") || b.startsWith("side.")), X = b && typeof b == "string" && Ut(b), fe = !ae && (b === "all" || b === "faces" || b === "sides" || X);
-    if (Array.isArray(Z) && Z.length === 1 && typeof Z[0] == "string" && !(p && j && (ae || fe) && d > 0))
+    if (Array.isArray(Z) && Z.length === 1 && typeof Z[0] == "string" && !(p && U && (ae || fe) && d > 0))
       return Z;
-    if (p && j && ae) {
-      const Be = [];
+    if (p && U && ae) {
+      const qe = [];
       if (d > 0)
         for (let at = 0; at < d; at++) {
           const De = de(b, at);
           if (typeof De == "string" && De)
-            Be.push(De);
+            qe.push(De);
           else if (typeof De == "boolean")
-            Be.push(De);
+            qe.push(De);
           else {
             const it = vn(t), Ue = po(n.value, t, b);
             return Ue && typeof Ue == "object" && !Array.isArray(Ue) && Object.keys(Ue).length > 1 && it?.options[d] ? it.options[d] : [];
           }
         }
-      return j(f, Be, d);
+      return U(f, qe, d);
     }
-    if (p && j && fe) {
-      const Be = [];
+    if (p && U && fe) {
+      const qe = [];
       if (d > 0)
         for (let at = 0; at < d; at++) {
           let De;
-          if (b === "all" ? De = U(at) : b === "faces" ? De = se(at) : b === "sides" ? De = Ze(at) : X && typeof b == "string" && (De = Nt(b, at)), typeof De == "string" && De)
-            Be.push(De);
+          if (b === "all" ? De = W(at) : b === "faces" ? De = se(at) : b === "sides" ? De = Ze(at) : X && typeof b == "string" && (De = Nt(b, at)), typeof De == "string" && De)
+            qe.push(De);
           else if (typeof De == "boolean")
-            Be.push(De);
+            qe.push(De);
           else
             return [];
         }
-      return j(f, Be, d);
+      return U(f, qe, d);
     }
-    const Ee = Z, qe = u ? (c.value || []).filter((Be) => typeof Be == "string") : [];
-    return [.../* @__PURE__ */ new Set([...Ee, ...qe])];
+    const Ee = Z, Be = u ? (c.value || []).filter((qe) => typeof qe == "string") : [];
+    return [.../* @__PURE__ */ new Set([...Ee, ...Be])];
   }, sn = (d, b) => {
     const _ = vn(t), Z = (ne.value?.length ? ne.value : _?.options)?.[b] || [], ae = u && c.value ? c.value.filter((Ue) => typeof Ue == "string") : [];
     let X = [.../* @__PURE__ */ new Set([...Z, ...ae])];
@@ -1032,13 +1032,13 @@ const ad = () => {
       const In = _.optionLocations[Ue];
       return In ? In.includes(d) : !0;
     }));
-    const fe = Tt(b, d), Ee = new Set(fe), qe = he.value ?? _?.displayNames, at = typeof d == "string" && (d.startsWith("face.") || d.startsWith("side.")) ? de(d, b) : null, De = typeof at == "string" ? at : null;
+    const fe = Tt(b, d), Ee = new Set(fe), Be = he.value ?? _?.displayNames, at = typeof d == "string" && (d.startsWith("face.") || d.startsWith("side.")) ? de(d, b) : null, De = typeof at == "string" ? at : null;
     return X.filter((Ue) => Ee.has(Ue) || Ue === De).map((Ue) => ({
       value: Ue,
-      label: qe?.[Ue] || Ue,
+      label: Be?.[Ue] || Ue,
       disabled: !Ee.has(Ue)
     }));
-  }, Bt = () => {
+  }, qt = () => {
     const d = Tt(0);
     return d.length === 1 ? d[0] : void 0;
   }, we = (d) => {
@@ -1046,23 +1046,23 @@ const ad = () => {
     return b.length === 1 ? b[0] : void 0;
   }, Te = (d) => {
     const b = vn(t), _ = ne.value?.length ? ne.value : b?.options;
-    let B = [];
+    let q = [];
     if (_ && _[d] && Array.isArray(_[d])) {
       const ae = _[d];
-      Array.isArray(ae) && ae.every((X) => typeof X == "string") && (B = ae);
+      Array.isArray(ae) && ae.every((X) => typeof X == "string") && (q = ae);
     }
     const Z = u && c.value ? c.value.filter((ae) => typeof ae == "string") : [];
-    return [.../* @__PURE__ */ new Set([...B, ...Z])];
+    return [.../* @__PURE__ */ new Set([...q, ...Z])];
   }, ea = (d, b = 0) => {
     if (d === "all" || d === "faces" || d === "sides")
       return "";
     if (Ut(d)) {
-      const B = ot(d);
-      return B?.price !== void 0 && Nt(d, b) ? pe ? pe(B.price) : B.price.toString() : "";
+      const q = ot(d);
+      return q?.price !== void 0 && Nt(d, b) ? pe ? pe(q.price) : q.price.toString() : "";
     }
     if (!p || !z)
       return "";
-    if (!q.value.includes(d))
+    if (!B.value.includes(d))
       return "N/A";
     const _ = z(n.value, t, d, ye);
     return _ ? pe ? pe(_) : _.toString() : "N/A";
@@ -1073,13 +1073,13 @@ const ad = () => {
       return typeof b?.price == "number" ? b.price : !1;
     }
     return z(n.value, t, d, ye);
-  }, Nn = M(() => q.value.length > 1), Pt = M(() => W.value.length > 1), Sn = () => O.value === "multiple", jn = () => {
-    const d = 1 + ne.value.length, b = O.value === "multiple", _ = p, B = d + (b ? 1 : 0) + (_ ? 1 : 0);
+  }, Nn = M(() => B.value.length > 1), Pt = M(() => G.value.length > 1), Sn = () => O.value === "multiple", jn = () => {
+    const d = 1 + ne.value.length, b = O.value === "multiple", _ = p, q = d + (b ? 1 : 0) + (_ ? 1 : 0);
     return {
-      columns: B,
-      style: `repeat(${B}, max-content)`
+      columns: q,
+      style: `repeat(${q}, max-content)`
     };
-  }, ln = (d) => d === "all" ? "all" : d === "faces" ? "faces" : d === "sides" ? "sides" : "individual", xn = (d) => Ma(d), Ba = (d) => {
+  }, ln = (d) => d === "all" ? "all" : d === "faces" ? "faces" : d === "sides" ? "sides" : "individual", xn = (d) => Ma(d), qa = (d) => {
     if (d === "all")
       return Nn.value;
     if (Ut(d))
@@ -1087,8 +1087,8 @@ const ad = () => {
     if (I.value && I.value.length > 0)
       return I.value.includes(d);
     const b = ln(d);
-    return b === "all" ? Nn.value : b === "faces" || b === "sides" ? b === "faces" && R.value && $.value.length > 0 || b === "sides" && ie.value && P.value.length > 0 ? Pt.value : !1 : W.value.includes(d);
-  }, qa = (d) => {
+    return b === "all" ? Nn.value : b === "faces" || b === "sides" ? b === "faces" && R.value && $.value.length > 0 || b === "sides" && ie.value && P.value.length > 0 ? Pt.value : !1 : G.value.includes(d);
+  }, Ba = (d) => {
     Ru(d, t, c);
   }, Ua = (d) => {
     $u([n.value], t, d, i);
@@ -1110,18 +1110,18 @@ const ad = () => {
       if (!Ve() && Z) {
         const ae = pt(d), X = new Set(ae);
         k.value && (k.value.forEach((fe) => {
-          fe.id !== d && pt(fe.id).filter((Be) => !X.has(Be)).forEach((Be) => {
-            me(Be, b, "");
+          fe.id !== d && pt(fe.id).filter((qe) => !X.has(qe)).forEach((qe) => {
+            me(qe, b, "");
           });
         }), lt(n));
       }
       wt(d, b, Z);
     } else
       me(d, b, _), Ve() || lt(n);
-    const B = i.length;
-    for (let Z = b + 1; Z < B; Z++) {
+    const q = i.length;
+    for (let Z = b + 1; Z < q; Z++) {
       let ae;
-      if (d === "all" ? ae = U(Z) : d === "faces" ? ae = se(Z) : d === "sides" ? ae = Ze(Z) : Ut(d) ? ae = Nt(d, Z) : ae = de(d, Z), !ae)
+      if (d === "all" ? ae = W(Z) : d === "faces" ? ae = se(Z) : d === "sides" ? ae = Ze(Z) : Ut(d) ? ae = Nt(d, Z) : ae = de(d, Z), !ae)
         continue;
       const X = Tt(Z, d);
       let fe = !1;
@@ -1136,7 +1136,7 @@ const ad = () => {
   })) ? !1 : (d === "all" ? re() : d === "faces" ? Ae() : d === "sides" ? Ke() : Ut(d) ? Rt(d) : Vt(d), !0), F = () => {
     const d = n.value[t], b = n.value[`${t}Options`];
     return !(!d || typeof d != "object" || !b || typeof b != "object" || R.value && (!("faces" in d) || !("faces" in b)) || ie.value && (!("sides" in d) || !("sides" in b)));
-  }, G = () => {
+  }, j = () => {
     const d = [], b = n.value[t], _ = n.value[`${t}Options`];
     return !b || typeof b != "object" ? d.push(`Missing or invalid ${t} property in shape`) : (R.value && !("faces" in b) && d.push(`Missing faces property in ${t}`), ie.value && !("sides" in b) && d.push(`Missing sides property in ${t}`)), !_ || typeof _ != "object" ? d.push(`Missing or invalid ${t}Options property in shape`) : (R.value && !("faces" in _) && d.push(`Missing faces property in ${t}Options`), ie.value && !("sides" in _) && d.push(`Missing sides property in ${t}Options`)), d;
   };
@@ -1144,7 +1144,7 @@ const ad = () => {
     // State - provide raw computed refs for other composables
     mode: O,
     // Raw computed ref (not readonly wrapped)
-    allLocations: tn(q),
+    allLocations: tn(B),
     faceLocations: tn($),
     sideLocations: tn(P),
     shouldShowAll: Nn,
@@ -1158,8 +1158,8 @@ const ad = () => {
     setValue: me,
     getValue: de,
     setAll: te,
-    getAll: U,
-    getAllState: U,
+    getAll: W,
+    getAllState: W,
     // Alias for backward compatibility
     deleteSingle: Vt,
     deleteAll: re,
@@ -1189,15 +1189,15 @@ const ad = () => {
     getGridConfig: jn,
     getLocationGroup: ln,
     getLocationScope: xn,
-    isLocationVisible: Ba,
+    isLocationVisible: qa,
     // Options management
     getAvailableOptions: Tt,
-    getSingleAvailableOption: Bt,
+    getSingleAvailableOption: qt,
     // Initialization & migration
     initialize: Ie,
     initializeExtra: Ie,
     // Alias for backward compatibility
-    initializeCustomNames: qa,
+    initializeCustomNames: Ba,
     migrateToSingle: Ua,
     migrateToBoolean: x,
     // Event handlers
@@ -1205,16 +1205,16 @@ const ad = () => {
     handleDelete: w,
     // Validation
     validateShape: F,
-    getValidationErrors: G,
+    getValidationErrors: j,
     // Debug helpers (development only)
     getDebugInfo: (d, b) => ({
       mode: O.value,
       location: d,
       optionIndex: b,
-      value: q.value.includes(d) ? de(d, b) : "N/A",
+      value: B.value.includes(d) ? de(d, b) : "N/A",
       inputType: nt(d, b),
       canDelete: An(d),
-      allState: U(b),
+      allState: W(b),
       availableOptions: Tt(b),
       locationGroup: ln(d),
       config: C.value,
@@ -1227,7 +1227,7 @@ const ad = () => {
       ...ie.value && {
         allSidesState: Ze(b)
       },
-      ...q.value.includes(d) && {
+      ...B.value.includes(d) && {
         locationScope: xn(d)
       }
     })
@@ -1331,7 +1331,7 @@ function ud(e = {}) {
         return [];
       const w = [];
       for (let F = 0; F < x.length; F++) {
-        const G = x[F], d = n(G);
+        const j = x[F], d = n(j);
         try {
           const b = {
             ...d,
@@ -1340,7 +1340,7 @@ function ud(e = {}) {
             isNew: !0
             // Treat restored shapes as new to avoid showing validation errors immediately
           };
-          G.autoId && (b.autoId = G.autoId), delete b.issues, delete b.warnings;
+          j.autoId && (b.autoId = j.autoId), delete b.issues, delete b.warnings;
           const _ = new oa(b, S);
           w.push(_);
         } catch (b) {
@@ -1352,7 +1352,7 @@ function ud(e = {}) {
       if (!Array.isArray(x)) return [];
       const w = [];
       for (let F = 0; F < x.length; F++) {
-        const G = x[F], d = n(G);
+        const j = x[F], d = n(j);
         try {
           const b = {
             ...d,
@@ -1361,7 +1361,7 @@ function ud(e = {}) {
             isNew: !0
             // Treat restored stock as new to avoid showing validation errors immediately
           };
-          G.autoId && (b.autoId = G.autoId);
+          j.autoId && (b.autoId = j.autoId);
           const _ = new ca(b, S);
           w.push(_);
         } catch (b) {
@@ -1393,8 +1393,8 @@ function ud(e = {}) {
             return b;
           },
           Yn
-        ).parse(x), isNew: !0 }, G = new oa(F, ct);
-        return G.createId(ce.value.length), ce.value.push(G), G;
+        ).parse(x), isNew: !0 }, j = new oa(F, ct);
+        return j.createId(ce.value.length), ce.value.push(j), j;
       } catch (S) {
         return S instanceof ii && (console.error("Shape validation failed:", S.issues), C("part", "validation.invalid_shape_data", S.issues)), null;
       }
@@ -1423,16 +1423,16 @@ function ud(e = {}) {
       const S = ce.value.findIndex((F) => F.autoId === x);
       if (S === -1) return null;
       const w = p(ce.value[S]);
-      return w ? (ce.value.splice(S + 1, 0, w), ce.value.forEach((F, G) => F.createId(G)), w) : null;
+      return w ? (ce.value.splice(S + 1, 0, w), ce.value.forEach((F, j) => F.createId(j)), w) : null;
     }, I = function(x) {
       const S = ke.value.findIndex((F) => F.autoId === x);
       if (S === -1) return null;
       const w = f(ke.value[S]);
-      return w ? (ke.value.splice(S + 1, 0, w), ke.value.forEach((F, G) => F.createId(G)), w) : null;
+      return w ? (ke.value.splice(S + 1, 0, w), ke.value.forEach((F, j) => F.createId(j)), w) : null;
     }, k = function(x, S) {
       const w = ce.value.findIndex((b) => b.autoId === x);
       if (w === -1) return !1;
-      const F = ce.value[w], G = { ...F.toData(), ...S }, d = Ea(Yn, G);
+      const F = ce.value[w], j = { ...F.toData(), ...S }, d = Ea(Yn, j);
       if (d.success && d.data) {
         if (F.update(d.data), !F.isNew) {
           const b = Object.keys(S);
@@ -1442,9 +1442,9 @@ function ud(e = {}) {
       } else {
         const b = d.errors ? Ds(d.errors) : [];
         console.error("Shape update validation failed:", b);
-        const _ = d.errors || [], B = Object.keys(S);
+        const _ = d.errors || [], q = Object.keys(S);
         for (let Z = F.issues.length - 1; Z >= 0; Z--)
-          F.issues[Z].field.some((ae) => B.includes(ae[0])) && F.issues.splice(Z, 1);
+          F.issues[Z].field.some((ae) => q.includes(ae[0])) && F.issues.splice(Z, 1);
         for (const Z of _) {
           const ae = yo(Z), X = Array.isArray(Z.path) ? Z.path.map((fe) => String(fe)) : [];
           new ht({
@@ -1458,28 +1458,28 @@ function ud(e = {}) {
         return !1;
       }
     }, y = function(x, S) {
-      const w = ce.value.findIndex((G) => G.autoId === x);
+      const w = ce.value.findIndex((j) => j.autoId === x);
       if (w === -1) return !1;
       const F = ce.value[w];
       return F.validate({ fields: [S], index: w }), F.issues.length === 0;
-    }, j = function(x, S) {
+    }, U = function(x, S) {
       const w = ke.value.find((d) => d.autoId === x);
       if (!w) return !1;
-      const F = { ...w.toData(), ...S }, G = Ea(En, F);
-      if (G.success && G.data)
-        return w.update(G.data), w.isNew || Ie(), !0;
+      const F = { ...w.toData(), ...S }, j = Ea(En, F);
+      if (j.success && j.data)
+        return w.update(j.data), w.isNew || Ie(), !0;
       {
-        const d = G.errors ? Ds(G.errors) : [];
+        const d = j.errors ? Ds(j.errors) : [];
         console.error("Stock update validation failed:", d);
-        const b = G.errors || [], _ = Object.keys(S);
-        for (let B = w.issues.length - 1; B >= 0; B--)
-          w.issues[B].field.some((Z) => _.includes(Z[0])) && w.issues.splice(B, 1);
-        for (const B of b) {
-          const Z = yo(B), ae = Array.isArray(B.path) ? B.path.map((X) => String(X)) : [];
+        const b = j.errors || [], _ = Object.keys(S);
+        for (let q = w.issues.length - 1; q >= 0; q--)
+          w.issues[q].field.some((Z) => _.includes(Z[0])) && w.issues.splice(q, 1);
+        for (const q of b) {
+          const Z = yo(q), ae = Array.isArray(q.path) ? q.path.map((X) => String(X)) : [];
           new ht({
             item: w,
             category: ["stock"],
-            message: B.message,
+            message: q.message,
             params: Z,
             field: ae.length > 0 ? [ae] : []
           });
@@ -1487,7 +1487,7 @@ function ud(e = {}) {
         return lt(ke), !1;
       }
     }, z = function(x, S) {
-      const w = ke.value.findIndex((G) => G.autoId === x);
+      const w = ke.value.findIndex((j) => j.autoId === x);
       if (w === -1) return !1;
       const F = ke.value[w];
       return F.validate({ fields: [S], index: w }), lt(ke), F.issues.length === 0;
@@ -1513,15 +1513,15 @@ function ud(e = {}) {
       const S = ke.value.findIndex((w) => w.autoId === x);
       return S === -1 ? !1 : (ke.value.splice(S, 1), !0);
     }, he = function(x) {
-      U.value = !0;
+      W.value = !0;
       const S = [];
       try {
         ce.value.forEach((F) => F.issues.length = 0);
         for (let F = 0; F < ce.value.length; F++) {
-          const G = ce.value[F];
-          if (G.isNew || G.multiEdit)
+          const j = ce.value[F];
+          if (j.isNew || j.multiEdit)
             continue;
-          const d = G.validate({
+          const d = j.validate({
             inputStockList: ke.value,
             index: F,
             stockType: x?.stockType ?? null,
@@ -1538,10 +1538,10 @@ function ud(e = {}) {
         });
         const w = Number(x?.bladeWidth);
         if (Number.isFinite(w) && w > 0) {
-          const F = ce.value.filter((G) => !G.multiEdit).map((G) => Math.min(Number(G.l), Number(G.w))).filter((G) => Number.isFinite(G) && G > 0).sort((G, d) => G - d);
+          const F = ce.value.filter((j) => !j.multiEdit).map((j) => Math.min(Number(j.l), Number(j.w))).filter((j) => Number.isFinite(j) && j > 0).sort((j, d) => j - d);
           if (F.length) {
-            const G = F[Math.floor(F.length / 2)];
-            w / G > Il && new ht({
+            const j = F[Math.floor(F.length / 2)];
+            w / j > Il && new ht({
               category: ["saw"],
               type: "warning",
               message: "errors.validation.blade_width_units",
@@ -1551,11 +1551,11 @@ function ud(e = {}) {
           }
         }
       } finally {
-        U.value = !1;
+        W.value = !1;
       }
       return te.value = S, S;
     }, Ie = function(x) {
-      U.value = !0;
+      W.value = !0;
       const S = [];
       try {
         ke.value.forEach((w) => w.issues.length = 0);
@@ -1563,8 +1563,8 @@ function ud(e = {}) {
           const F = ke.value[w];
           if (F.multiEdit)
             continue;
-          const G = F.validate({ saw: x }, w);
-          S.push(...G);
+          const j = F.validate({ saw: x }, w);
+          S.push(...j);
         }
         ke.value.some((w) => Number(w.q) > 0 || w.autoAdd) || new ht({
           category: ["stock"],
@@ -1572,7 +1572,7 @@ function ud(e = {}) {
           issues: S
         });
       } finally {
-        U.value = !1;
+        W.value = !1;
       }
       return te.value = S, S;
     }, C = function(x, S, w) {
@@ -1583,27 +1583,27 @@ function ud(e = {}) {
       }), w && console.log("Validation details:", w);
     }, O = function() {
       te.value = [], ce.value.forEach((x) => x.issues.length = 0), ke.value.forEach((x) => x.issues.length = 0);
-    }, W = function(x = {}) {
+    }, G = function(x = {}) {
       const S = [], w = [], F = x.inputShapesOverride ?? ce.value;
       if (!F.length)
         return { shapeList: [], issues: [] };
-      for (let G = 0; G < F.length; G++) {
-        const d = F[G];
+      for (let j = 0; j < F.length; j++) {
+        const d = F[j];
         if (!d.q) continue;
-        d.createId(G), d.applyPartTrim(x.trim, x.stockType);
+        d.createId(j), d.applyPartTrim(x.trim, x.stockType);
         const b = d.toShape();
         S.push(b), w.push(...b.issues);
       }
       return { shapeList: S, issues: w };
-    }, q = function(x) {
+    }, B = function(x) {
       if (!ke.value.length)
         return { stockList: [], issues: [] };
       const S = [], w = [];
       for (let F = 0; F < ke.value.length; F++) {
-        const G = ke.value[F];
-        if (!G.q && !G.autoAdd) continue;
-        G.createId(F), G.saw = x;
-        const d = G.toStock();
+        const j = ke.value[F];
+        if (!j.q && !j.autoAdd) continue;
+        j.createId(F), j.saw = x;
+        const d = j.toStock();
         S.push(d), w.push(...d.issues);
       }
       return { stockList: S, issues: w };
@@ -1617,21 +1617,21 @@ function ud(e = {}) {
       if (de.value = [], x.saw) {
         const F = Ea(fn, n(x.saw));
         if (F.success && F.data) {
-          const G = { ...F.data };
-          x.saw?.autoId && (G.autoId = x.saw.autoId), Je.value = new un(G), w.saw.success = !0;
+          const j = { ...F.data };
+          x.saw?.autoId && (j.autoId = x.saw.autoId), Je.value = new un(j), w.saw.success = !0;
         } else
           console.error("Failed to parse input saw:", F.errors), w.saw.failed = !0;
       }
       if (x.shapes) {
         const F = t(x.shapes, S);
         w.shapes.success = F.length, w.shapes.failed = x.shapes.length - F.length, ce.value = F, te.value = te.value.filter(
-          (G) => !G.category.includes("part")
+          (j) => !j.category.includes("part")
         );
       }
       if (x.stock) {
         const F = a(x.stock, S);
         w.stock.success = F.length, w.stock.failed = x.stock.length - F.length, ke.value = F, te.value = te.value.filter(
-          (G) => !G.category.includes("stock")
+          (j) => !j.category.includes("stock")
         );
       }
       if (x.groups) {
@@ -1650,18 +1650,18 @@ function ud(e = {}) {
     }, R = function() {
       ce.value = [], ke.value = [], Se.value = [], O();
     }, ie = function(x, S = {}) {
-      const w = S.numberFormat ?? ct, F = (b, _) => (ce.value.forEach((B, Z) => B.createId(Z)), { created: b, failed: _ });
+      const w = S.numberFormat ?? ct, F = (b, _) => (ce.value.forEach((q, Z) => q.createId(Z)), { created: b, failed: _ });
       if (S.replace) {
         const b = $({ shapes: x }, w);
         return F([...ce.value], b.shapes.failed);
       }
-      const G = [];
+      const j = [];
       let d = 0;
       for (const b of x) {
         const _ = u(b);
-        _ ? G.push(_) : d++;
+        _ ? j.push(_) : d++;
       }
-      return F(G, d);
+      return F(j, d);
     }, Fe = function(x) {
       try {
         const S = (x.shapeIds ?? []).filter(Boolean);
@@ -1672,14 +1672,14 @@ function ud(e = {}) {
           shapeIds: S,
           positions: x.positions ?? [],
           ...x.name ? { name: x.name } : {}
-        }), F = w.validateWithShapes(ce.value).filter((G) => G.type === "error");
+        }), F = w.validateWithShapes(ce.value).filter((j) => j.type === "error");
         return F.length ? (C("group", F[0].message), null) : (Se.value = [...Se.value, w], w);
       } catch (S) {
         return console.error("Group creation failed:", S), C("group", "validation.invalid_group_data"), null;
       }
     }, Ve = function(x, S) {
       if (!(!x || !S?.length)) {
-        x.machining || (x.machining = new qu());
+        x.machining || (x.machining = new Bu());
         for (const w of S)
           x.machining.addHole(new Uu({
             x: w.x,
@@ -1692,39 +1692,39 @@ function ud(e = {}) {
           }));
       }
     }, vt = function(x, S = {}) {
-      const w = S.replace ?? !1, F = S.numberFormat ?? ct, G = [...x.warnings];
+      const w = S.replace ?? !1, F = S.numberFormat ?? ct, j = [...x.warnings];
       w || (ce.value = ce.value.filter((fe) => fe.l && fe.w && fe.q));
       let d = 0;
       for (const fe of x.merges) {
-        const Ee = fe.autoId ? ce.value.find((qe) => qe.autoId === fe.autoId) : ce.value[fe.index];
+        const Ee = fe.autoId ? ce.value.find((Be) => Be.autoId === fe.autoId) : ce.value[fe.index];
         if (!Ee) {
-          G.push("A matching part could not be found to merge into, so its quantity was not added.");
+          j.push("A matching part could not be found to merge into, so its quantity was not added.");
           continue;
         }
         Ee.q = (Number(Ee.q) || 0) + fe.addQuantity, d++;
       }
-      const b = x.shapes.map(({ machiningHoles: fe, ...Ee }) => Ee), { created: _, failed: B } = ie(b, { replace: w, numberFormat: F }), Z = _.length === x.shapes.length;
-      Z ? x.shapes.forEach((fe, Ee) => Ve(_[Ee], fe.machiningHoles)) : x.shapes.some((fe) => fe.machiningHoles?.length) && G.push("Some parts could not be created, so their drilling was left off.");
+      const b = x.shapes.map(({ machiningHoles: fe, ...Ee }) => Ee), { created: _, failed: q } = ie(b, { replace: w, numberFormat: F }), Z = _.length === x.shapes.length;
+      Z ? x.shapes.forEach((fe, Ee) => Ve(_[Ee], fe.machiningHoles)) : x.shapes.some((fe) => fe.machiningHoles?.length) && j.push("Some parts could not be created, so their drilling was left off.");
       let ae = [];
       x.stock.length && (ae = Yc(x.stock, F), w && (ke.value.length = 0), ke.value.push(...ae));
       const X = [];
       if (Z)
         for (const fe of x.groups) {
-          const Ee = fe.members.map((Be) => _[Be.rowIndex]);
-          if (Ee.some((Be) => !Be)) continue;
-          const qe = Fe({
+          const Ee = fe.members.map((qe) => _[qe.rowIndex]);
+          if (Ee.some((qe) => !qe)) continue;
+          const Be = Fe({
             name: fe.name,
             q: fe.q,
-            shapeIds: Ee.map((Be) => Be.autoId),
-            positions: fe.members.map((Be, at) => ({
+            shapeIds: Ee.map((qe) => qe.autoId),
+            positions: fe.members.map((qe, at) => ({
               autoId: Ee[at].autoId,
-              x: Be.x,
-              y: Be.y
+              x: qe.x,
+              y: qe.y
             }))
           });
-          qe ? X.push(qe) : G.push(`Group "${fe.name ?? ""}" could not be created, so its parts were imported ungrouped.`);
+          Be ? X.push(Be) : j.push(`Group "${fe.name ?? ""}" could not be created, so its parts were imported ungrouped.`);
         }
-      return lt(ce), lt(ke), { shapes: _, failed: B, merged: d, stock: ae, groups: X, warnings: G };
+      return lt(ce), lt(ke), { shapes: _, failed: q, merged: d, stock: ae, groups: X, warnings: j };
     }, mt = function(x) {
       const S = { ...Je.value.toData(), ...x }, w = Ea(fn, S);
       return w.success && w.data ? (Je.value.update(w.data), !0) : (console.error("InputSaw update validation failed:", w.errors), C("saw", "validation.invalid_saw_update", w.errors), !1);
@@ -1747,7 +1747,7 @@ function ud(e = {}) {
           return t(S, ct);
         },
         write: (x) => {
-          const w = x.filter((G) => !G?.multiEdit).map((G) => G.toData());
+          const w = x.filter((j) => !j?.multiEdit).map((j) => j.toData());
           return JSON.stringify(w);
         }
       },
@@ -1765,7 +1765,7 @@ function ud(e = {}) {
           return a(S, ct);
         },
         write: (x) => {
-          const w = x.filter((G) => !G?.multiEdit).map((G) => G.toData());
+          const w = x.filter((j) => !j?.multiEdit).map((j) => j.toData());
           return JSON.stringify(w);
         }
       },
@@ -1824,7 +1824,7 @@ function ud(e = {}) {
         write: (x) => JSON.stringify(x)
       },
       listenToStorageChanges: !1
-    }), te = Q([]), U = Q(!1);
+    }), te = Q([]), W = Q(!1);
     ce.value.length === 0 && (ce.value = [new oa({ isNew: !0 })]), ke.value.length === 0 && (ke.value = [new ca({ isNew: !0 })]);
     const re = M(() => Si(ce.value)), $e = M(() => Si(ke.value)), Xe = M(() => ce.value.reduce((x, S) => S?.multiEdit ? x : x + 1, 0)), We = M(() => ke.value.reduce((x, S) => S?.multiEdit ? x : x + 1, 0)), Mt = M(() => te.value.length > 0), At = () => [
       {
@@ -1873,36 +1873,36 @@ function ud(e = {}) {
       const S = (x?.inputShapesOverride ?? ce.value).filter((F) => !F.multiEdit), w = he(x?.saw || void 0);
       if (S.length) {
         dl(S, ke.value, x?.saw || Je.value);
-        const F = S.flatMap((G) => G.issues);
+        const F = S.flatMap((j) => j.issues);
         return [...w, ...F];
       }
       return w;
     }, Ke = async (x, S = "decimal") => {
-      const w = x?.inputSaw, F = x?.inputShapes, G = x?.inputStock, d = x?.inputUserGroups, b = $({
+      const w = x?.inputSaw, F = x?.inputShapes, j = x?.inputStock, d = x?.inputUserGroups, b = $({
         saw: w,
         shapes: F,
-        stock: G,
+        stock: j,
         groups: d,
         materials: x?.materials
       }, S);
       return lt(ce), lt(ke), await jt(), b;
-    }, ot = (x, S = "decimal") => $({ shapes: x }, S).shapes.success > 0, pt = (x, S = "decimal") => $({ stock: x }, S).stock.success > 0, wt = (x, S, w, F, G) => {
+    }, ot = (x, S = "decimal") => $({ shapes: x }, S).shapes.success > 0, pt = (x, S = "decimal") => $({ stock: x }, S).stock.success > 0, wt = (x, S, w, F, j) => {
       S[0]?.length > 0 && (me.value[x] || (me.value[x] = { options: [] }), me.value[x].options = [...S[0]]), w && F && S.length > 0 ? vo(x, {
         options: S,
         // Use all columns extracted from pricing
         labels: w,
         pricing: F,
-        displayNames: G
+        displayNames: j
       }) : S.length > 0 && console.warn("[setExtrasOptionsFromPricing] Missing data for centralized config:", { labels: w, pricingData: F, pricingOptionsLength: S.length });
     }, Nt = () => {
       if (!Object.values(me.value).some(
         (w) => w.options.length > 0
       )) return;
       const S = (w, F) => {
-        const G = {};
+        const j = {};
         for (const d of F)
-          G[d] = [...w];
-        return G;
+          j[d] = [...w];
+        return j;
       };
       return {
         banding: me.value.banding.options.length > 0 ? {
@@ -1927,10 +1927,10 @@ function ud(e = {}) {
       const S = x.material, w = x.t, F = ke.value.filter((_) => _.material === S && _.t === w);
       if (!F.length)
         return "n";
-      let G = !1, d = !1, b = !1;
+      let j = !1, d = !1, b = !1;
       for (const _ of F)
-        _.grain === "l" ? (G = !0, d = !0) : _.grain === "w" && (G = !0, b = !0);
-      return G ? d && b ? "y" : d ? "l" : b ? "w" : "n" : "n";
+        _.grain === "l" ? (j = !0, d = !0) : _.grain === "w" && (j = !0, b = !0);
+      return j ? d && b ? "y" : d ? "l" : b ? "w" : "n" : "n";
     }, kt = ({ stock: x = !0, shapes: S = !0 } = {}) => {
       x && (ke.value = [new ca({ l: 2440, w: 1220, q: 1 })]), S && (ce.value = [
         new oa({ l: 500, w: 500, q: 1 }),
@@ -1947,22 +1947,22 @@ function ud(e = {}) {
       An || !x.length || jt(() => {
         const S = ["banding", "finish", "planing"], w = [];
         S.forEach((F) => {
-          const G = /* @__PURE__ */ new Set();
+          const j = /* @__PURE__ */ new Set();
           if (x.forEach((d) => {
             const b = d.extras?.[F];
             b && (b.faces && Object.values(b.faces).forEach((_) => {
-              typeof _ == "string" && _.trim() && _ !== "Y" && G.add(_);
+              typeof _ == "string" && _.trim() && _ !== "Y" && j.add(_);
             }), b.sides && Object.values(b.sides).forEach((_) => {
-              typeof _ == "string" && _.trim() && _ !== "Y" && G.add(_);
+              typeof _ == "string" && _.trim() && _ !== "Y" && j.add(_);
             }));
-          }), G.size > 0) {
+          }), j.size > 0) {
             const d = vn(F);
             if (d) {
               const b = d.options[0];
               if (Array.isArray(b) && (b.length === 0 || typeof b[0] == "string")) {
-                const _ = new Set(b), B = Array.from(G).filter((Z) => !_.has(Z));
-                if (B.length > 0) {
-                  const Z = [...b, ...B];
+                const _ = new Set(b), q = Array.from(j).filter((Z) => !_.has(Z));
+                if (q.length > 0) {
+                  const Z = [...b, ...q];
                   vo(F, {
                     ...d,
                     options: [Z, ...d.options.slice(1)]
@@ -1972,9 +1972,9 @@ function ud(e = {}) {
             }
           }
         }), S.forEach((F) => {
-          const G = id(F, x);
-          G.cleanedCount > 0 && w.push(
-            `${F}: ${G.invalidOptions.join(", ")}`
+          const j = id(F, x);
+          j.cleanedCount > 0 && w.push(
+            `${F}: ${j.invalidOptions.join(", ")}`
           );
         }), w.length > 0 && (console.warn(
           `Some extras options no longer exist and have been reset:
@@ -2008,21 +2008,21 @@ function ud(e = {}) {
     }, Fn = (x) => wn(x)?.saw ?? Je.value.toData(), kn = (x) => Fn(x).stockType, Lt = (x) => Fn(x).cutType === "nesting", Tt = M(() => {
       const x = [...ce.value, ...ke.value].filter((d) => !d.multiEdit), S = /* @__PURE__ */ new Set();
       let w = 0, F = 0;
-      const G = (d) => {
+      const j = (d) => {
         S.add(d.stockType ?? "sheet"), d.cutType === "nesting" ? w++ : F++;
       };
       if (!x.length)
-        G(Je.value);
+        j(Je.value);
       else
         for (const d of x)
-          G(wn(d)?.saw ?? Je.value);
+          j(wn(d)?.saw ?? Je.value);
       return {
         hasNesting: w > 0,
         allNesting: w > 0 && F === 0,
         hasRect: F > 0,
         typesInPlay: S
       };
-    }), sn = M(() => Je.value?.cutType === "nesting" ? "nesting" : "rectangular"), Bt = (x = {}) => {
+    }), sn = M(() => Je.value?.cutType === "nesting" ? "nesting" : "rectangular"), qt = (x = {}) => {
       const S = fa.parse({
         id: ws(),
         colorIndex: de.value.length % mn,
@@ -2034,8 +2034,8 @@ function ud(e = {}) {
         if (w.materialId !== x) continue;
         const F = w.t;
         if (F == null || F === "") continue;
-        const G = be({ v: F });
-        G != null && S.some((d) => ni.equalTo(d, G)) && (w.t = null);
+        const j = be({ v: F });
+        j != null && S.some((d) => ni.equalTo(d, j)) && (w.t = null);
       }
     }, Te = (x, S) => {
       for (const w of ke.value)
@@ -2044,35 +2044,35 @@ function ud(e = {}) {
       const w = de.value.findIndex((Z) => Z.id === x);
       if (w === -1) return;
       const F = de.value[w];
-      let G = S;
+      let j = S;
       if ("saw" in S && S.saw !== void 0) {
         const Z = F.saw ?? Je.value.toData();
-        G = { ...S, saw: Qc({ ...Z, ...S.saw }) };
+        j = { ...S, saw: Qc({ ...Z, ...S.saw }) };
       }
-      const d = fa.parse({ ...F, ...G, id: x }), b = F.thicknesses.filter(
+      const d = fa.parse({ ...F, ...j, id: x }), b = F.thicknesses.filter(
         (Z) => !d.thicknesses.some((ae) => ni.equalTo(ae, Z))
-      ), _ = F.grain !== d.grain, B = [...de.value];
-      B[w] = d, de.value = B, b.length && we(x, b), _ && Te(x, d.grain), lt(ke), lt(ce);
+      ), _ = F.grain !== d.grain, q = [...de.value];
+      q[w] = d, de.value = q, b.length && we(x, b), _ && Te(x, d.grain), lt(ke), lt(ce);
     }, ta = (x) => {
       de.value = de.value.filter((S) => S.id !== x);
       for (const S of [...ke.value, ...ce.value])
         S.materialId === x && (S.materialId = void 0, S.material = "", S.t = null);
       lt(ke), lt(ce);
     }, Nn = (x, S, w = {}) => {
-      const F = new Set(w.stock ?? []), G = new Set(w.shapes ?? []), d = x ? de.value.find((B) => B.id === x) : void 0, b = (B) => {
+      const F = new Set(w.stock ?? []), j = new Set(w.shapes ?? []), d = x ? de.value.find((q) => q.id === x) : void 0, b = (q) => {
         if (!d) return null;
         if (S != null) return S;
         if (d.thicknesses.length === 1) return d.thicknesses[0];
-        const Z = B.t == null || B.t === "" ? null : be({ v: B.t });
+        const Z = q.t == null || q.t === "" ? null : be({ v: q.t });
         return Z != null && d.thicknesses.some((ae) => ni.equalTo(ae, Z)) ? Z : null;
-      }, _ = (B, Z) => {
-        d ? (B.materialId = d.id, B.material = nt(d.name), B.t = b(B), Z && (B.grain = d.grain), B.isNew = !1) : (B.materialId = void 0, B.material = "", B.t = null);
+      }, _ = (q, Z) => {
+        d ? (q.materialId = d.id, q.material = nt(d.name), q.t = b(q), Z && (q.grain = d.grain), q.isNew = !1) : (q.materialId = void 0, q.material = "", q.t = null);
       };
-      for (const B of ke.value) F.has(B.autoId) && _(B, !0);
-      for (const B of ce.value) G.has(B.autoId) && _(B, !1);
+      for (const q of ke.value) F.has(q.autoId) && _(q, !0);
+      for (const q of ce.value) j.has(q.autoId) && _(q, !1);
       lt(ke), lt(ce);
     }, Pt = (x) => {
-      const S = nt(x), w = de.value.find((G) => nt(G.name) === S);
+      const S = nt(x), w = de.value.find((j) => nt(j.name) === S);
       if (w) return w;
       const F = fa.parse({
         id: ws(),
@@ -2081,13 +2081,13 @@ function ud(e = {}) {
       });
       return de.value = [...de.value, F], F;
     }, Sn = (x, S, w = !1) => {
-      const F = w ? ke : ce, G = F.value.find((d) => d.autoId === x);
-      if (G) {
+      const F = w ? ke : ce, j = F.value.find((d) => d.autoId === x);
+      if (j) {
         if (!nt(S))
-          G.materialId = void 0, G.material = "";
+          j.materialId = void 0, j.material = "";
         else {
           const d = Pt(S);
-          G.materialId = d.id, G.material = d.name;
+          j.materialId = d.id, j.material = d.name;
         }
         lt(F);
       }
@@ -2095,11 +2095,11 @@ function ud(e = {}) {
       const x = [...ke.value, ...ce.value].filter((F) => !F.multiEdit);
       let S = 0, w = 0;
       for (const F of x) {
-        const G = Qn(F.material), d = nt(G.name);
+        const j = Qn(F.material), d = nt(j.name);
         if (!d) continue;
         const b = de.value.length, _ = Pt(d);
         de.value.length !== b && S++;
-        const B = F.t, Z = B == null || B === "" ? G.thickness : be({ v: B });
+        const q = F.t, Z = q == null || q === "" ? j.thickness : be({ v: q });
         Z != null && Z > 0 && Number.isFinite(Z) && !_.thicknesses.some((ae) => ni.equalTo(ae, Z)) && (_.thicknesses = [..._.thicknesses, Z].sort((ae, X) => ae - X)), F.materialId !== _.id && (F.materialId = _.id, w++), F.material = _.name;
       }
       return lt(de), lt(ke), lt(ce), { created: S, mapped: w };
@@ -2120,8 +2120,8 @@ function ud(e = {}) {
                 w.materialId = void 0, S = !0;
                 continue;
               }
-              const G = nt(F.name);
-              w.material !== G && (w.material = G, S = !0);
+              const j = nt(F.name);
+              w.material !== j && (w.material = j, S = !0);
             }
             S && (lt(ke), lt(ce));
           } finally {
@@ -2160,7 +2160,7 @@ function ud(e = {}) {
       currentInputShape: yt,
       selectedSaw: ue,
       validationIssues: te,
-      isValidating: U,
+      isValidating: W,
       // Computed
       totalInputShapes: re,
       totalInputStock: $e,
@@ -2178,7 +2178,7 @@ function ud(e = {}) {
       duplicateInputShape: v,
       duplicateInputStock: I,
       updateInputShape: k,
-      updateInputStock: j,
+      updateInputStock: U,
       updateInputSaw: mt,
       removeInputShape: pe,
       removeInputStock: ne,
@@ -2194,8 +2194,8 @@ function ud(e = {}) {
       validateInputSaw: Ye,
       clearValidationIssues: O,
       // Conversion
-      createShapeList: W,
-      createStockList: q,
+      createShapeList: G,
+      createStockList: B,
       // Import/Export/Update
       importData: $,
       exportData: P,
@@ -2213,7 +2213,7 @@ function ud(e = {}) {
       getCentralizedOptions: Nt,
       // Materials list (CLE)
       materials: de,
-      addMaterial: Bt,
+      addMaterial: qt,
       updateMaterial: ea,
       removeMaterial: ta,
       assignMaterialToRows: Nn,
@@ -2636,7 +2636,7 @@ function Ll(e) {
       e.enable[a.new] = a.map === "reverse" ? !e[t] : e[t], delete e[t];
     }
 }
-function Mv(e) {
+function Dv(e) {
   if (!(!e || typeof e != "object")) {
     if (vd(e), e.parts && Array.isArray(e.parts) && (e.parts = e.parts.map((n) => (n.extras?.banding?.sides && (n.extras.banding.sides = Tn(n.extras.banding.sides)), n.extras?.finish?.sides && (n.extras.finish.sides = Tn(n.extras.finish.sides)), n.extras?.planing?.sides && (n.extras.planing.sides = Tn(n.extras.planing.sides)), n))), e.stock && Array.isArray(e.stock) && (e.stock = e.stock.map((n) => n?.trim ? {
       ...n,
@@ -3412,7 +3412,7 @@ E({
 });
 const _l = fn.extend({
   id: l().min(1).describe("Identifier materials reference via sawId. The FIRST element of the saw array is the job's default saw")
-}), Bd = je([
+}), qd = je([
   fn,
   K(_l).min(1)
 ]), Dl = E({
@@ -3447,7 +3447,7 @@ E({
   metadata: Ml.describe("Complete analysis and metrics")
 });
 E({
-  saw: Bd.describe("Saw configuration — a single saw (every stock cut on it; today's behaviour, unchanged) OR a non-empty ARRAY of identified saws for a mixed job. Array form: the FIRST element is the job's default saw; materials bind stock/parts to the others via sawId"),
+  saw: qd.describe("Saw configuration — a single saw (every stock cut on it; today's behaviour, unchanged) OR a non-empty ARRAY of identified saws for a mixed job. Array form: the FIRST element is the job's default saw; materials bind stock/parts to the others via sawId"),
   stock: K(En).describe("Stock items"),
   parts: K(Yn).describe("Parts to cut"),
   // Mixed jobs: materials with saw associations. Stock/parts attach to a material via
@@ -3475,7 +3475,7 @@ E({
   example: Zt().optional().describe("Example of correct format"),
   docs: l().url().optional().describe("Link to V3 documentation")
 });
-function qd(e) {
+function Bd(e) {
   if (!e) return null;
   const {
     fitsAll: n,
@@ -3501,7 +3501,7 @@ function Ud(e, n) {
     cost: e.cost ?? 0,
     notes: e.notes ?? "",
     code: e.code,
-    analysis: qd(e.analysis),
+    analysis: Bd(e.analysis),
     stack: e.stack?.number ?? 1,
     customData: Qt(e.customData),
     // Mixed-job attribution — see the `saws` / `materials` echoes on the response
@@ -3704,9 +3704,9 @@ function Qd(e, n, t, a, i = Da) {
   const p = t > 0 ? o : a > 0 ? u : 0, f = a > 0 ? o : t > 0 ? u : 0, v = e < p, I = n < f;
   if (!v && !I)
     return { allowed: !0, recut: !1, cutLength: e, cutWidth: n, finalLength: e, finalWidth: n, sequence: [{ step: "band", edges: "all" }] };
-  const k = v ? p : e, y = I ? f : n, j = [];
-  v && j.push(`L${e}`), I && j.push(`W${n}`);
-  const z = `**RC ${j.join(" ")}**`, ye = t === 2 && I, pe = a === 2 && v, ne = [{ step: "cutBlank", length: k, width: y }];
+  const k = v ? p : e, y = I ? f : n, U = [];
+  v && U.push(`L${e}`), I && U.push(`W${n}`);
+  const z = `**RC ${U.join(" ")}**`, ye = t === 2 && I, pe = a === 2 && v, ne = [{ step: "cutBlank", length: k, width: y }];
   return a > 0 && !pe && ne.push({ step: "band", edges: "width" }), t > 0 && !ye && ne.push({ step: "band", edges: "length" }), ye ? (ne.push({ step: "recut", dimension: "width", to: n }), ne.push({ step: "band", edges: "length" }), v && ne.push({ step: "recut", dimension: "length", to: e })) : pe ? (ne.push({ step: "recut", dimension: "length", to: e }), ne.push({ step: "band", edges: "width" }), I && ne.push({ step: "recut", dimension: "width", to: n })) : (I && ne.push({ step: "recut", dimension: "width", to: n }), v && ne.push({ step: "recut", dimension: "length", to: e })), { allowed: !0, recut: !0, cutLength: k, cutWidth: y, finalLength: e, finalWidth: n, tag: z, sequence: ne };
 }
 const li = (e) => e != null && e !== !1 && e !== "";
@@ -3956,8 +3956,8 @@ class Ro {
           y.set(z, a[ye]);
         } else
           y.set(z, c(z));
-      const j = this.evaluateFormulaWithDeps(I.formula, y, a);
-      return o.set(p, j), u.delete(p), j;
+      const U = this.evaluateFormulaWithDeps(I.formula, y, a);
+      return o.set(p, U), u.delete(p), U;
     };
     for (const p of n.nodes.keys())
       c(p);
@@ -4385,7 +4385,7 @@ function cf(e, n) {
 function Vs(e, n) {
   return Vo(n, e);
 }
-const Bo = {
+const qo = {
   stockL: 0,
   stockW: 0,
   stockCost: 0,
@@ -4401,7 +4401,7 @@ function df(e, n, t, a) {
     partW: t.partW,
     partT: t.partT,
     partQuantity: t.partQuantity,
-    ...Bo,
+    ...qo,
     ...a
   };
 }
@@ -4413,11 +4413,11 @@ function ff(e, n, t, a) {
     partW: t.partW,
     partT: t.partT,
     partQuantity: t.partQuantity,
-    ...Bo,
+    ...qo,
     ...a
   };
 }
-function Bs(e, n, t, a, i, o) {
+function qs(e, n, t, a, i, o) {
   return {
     area: n,
     length: t,
@@ -4427,7 +4427,7 @@ function Bs(e, n, t, a, i, o) {
     partW: i.partW,
     partT: i.partT,
     partQuantity: i.partQuantity,
-    ...Bo,
+    ...qo,
     ...o
   };
 }
@@ -4454,23 +4454,23 @@ function mf(e) {
   const n = e.shape ?? {};
   return Object.entries(n).filter(([, t]) => pf(t) instanceof ba).map(([t]) => t);
 }
-function qs(e) {
+function Bs(e) {
   const t = (e.split(".").pop() ?? e).replace(/([a-z0-9])([A-Z])/g, "$1 $2");
   return t.charAt(0).toUpperCase() + t.slice(1).toLowerCase();
 }
 mf(Ra);
-function qo(e) {
+function Bo(e) {
   const n = (o) => {
     const u = e.meta[o];
     return {
       name: o,
-      label: u?.label ?? qs(o),
+      label: u?.label ?? Bs(o),
       description: u?.description,
       group: u?.group ?? e.defaultGroup
     };
   }, t = e.handCuratedNames.map(n), a = e.relevantOrderKeys.map((o) => ({
     name: `order.${o}`,
-    label: qs(o),
+    label: Bs(o),
     group: "Order"
   })), i = [...t, ...a];
   return { variables: i, variableNames: i.map((o) => o.name) };
@@ -4508,7 +4508,7 @@ const gf = {
   "totalStockCost",
   "totalStockArea",
   "totalPartArea"
-], { variableNames: vf } = qo({
+], { variableNames: vf } = Bo({
   handCuratedNames: hf,
   meta: gf,
   relevantOrderKeys: bf,
@@ -4543,7 +4543,7 @@ const gf = {
   "totalStockCost",
   "totalStockArea",
   "totalPartArea"
-], { variableNames: xf } = qo({
+], { variableNames: xf } = Bo({
   handCuratedNames: kf,
   meta: wf,
   relevantOrderKeys: Sf,
@@ -4582,7 +4582,7 @@ const gf = {
   "totalStockCost",
   "totalStockArea",
   "totalPartArea"
-], { variableNames: Tf } = qo({
+], { variableNames: Tf } = Bo({
   handCuratedNames: Cf,
   meta: Pf,
   relevantOrderKeys: Lf,
@@ -4647,7 +4647,7 @@ const Ff = { class: "action-menu" }, Nf = ["textContent"], Mf = {
         bl(),
         vl({ padding: 8 })
       ]
-    }), j = (P) => {
+    }), U = (P) => {
       if (!P) return ["fas", "question"];
       if (typeof P == "function" && (P = P(t)), Array.isArray(P))
         return P;
@@ -4660,7 +4660,7 @@ const Ff = { class: "action-menu" }, Nf = ["textContent"], Mf = {
         return ["fas", P.replace("fa-", "")];
       }
       return ["fas", "question"];
-    }, z = M(() => j(k.value)), ye = (P) => typeof P.active == "function" ? P.active(t) : typeof P.active == "boolean" ? P.active : !1, pe = (P) => {
+    }, z = M(() => U(k.value)), ye = (P) => typeof P.active == "function" ? P.active(t) : typeof P.active == "boolean" ? P.active : !1, pe = (P) => {
       if (!P.href) return !1;
       try {
         const R = typeof P.href == "function" ? P.href(t) : P.href;
@@ -4700,7 +4700,7 @@ const Ff = { class: "action-menu" }, Nf = ["textContent"], Mf = {
         id: P.id,
         item: P
       }), P.href && t.closeOnLinkClick ? o() : P.href || o();
-    }, W = (P) => {
+    }, G = (P) => {
       const R = [];
       if (P.variant) {
         const Fe = typeof P.variant == "function" ? P.variant(t) : P.variant;
@@ -4711,16 +4711,16 @@ const Ff = { class: "action-menu" }, Nf = ["textContent"], Mf = {
         R.push(Fe);
       }
       return R.join(" ");
-    }, q = (P) => {
+    }, B = (P) => {
       const R = P.target;
       i.value && c.value && p.value && !c.value.contains(R) && !p.value.contains(R) && o();
     }, $ = (P) => {
       P.key === "Escape" && i.value && o();
     };
     return yn(() => {
-      document.addEventListener("click", q), document.addEventListener("keydown", $);
+      document.addEventListener("click", B), document.addEventListener("keydown", $);
     }), Ci(() => {
-      document.removeEventListener("click", q), document.removeEventListener("keydown", $);
+      document.removeEventListener("click", B), document.removeEventListener("keydown", $);
     }), (P, R) => (D(), ee("div", Ff, [
       Pe("div", {
         ref_key: "trigger",
@@ -4757,13 +4757,13 @@ const Ff = { class: "action-menu" }, Nf = ["textContent"], Mf = {
             }, he(ie), {
               onClick: (Ve) => O(ie, Ve),
               id: ie.id,
-              class: ["menu-item", W(ie)],
+              class: ["menu-item", G(ie)],
               disabled: ie.disabled && !ie.href
             }), {
               default: cn(() => [
                 ie.icon || ye(ie) ? (D(), _e(A(ki), {
                   key: 0,
-                  icon: ye(ie) ? ["fass", "check"] : j(ie.icon)
+                  icon: ye(ie) ? ["fass", "check"] : U(ie.icon)
                 }, null, 8, ["icon"])) : ge("", !0),
                 Pe("span", null, Ce(ie.label), 1)
               ]),
@@ -4783,10 +4783,10 @@ const Ff = { class: "action-menu" }, Nf = ["textContent"], Mf = {
 }), $f = {
   key: 0,
   class: "extras-price-display"
-}, Rf = { class: "extras-price-breakdown" }, Vf = { class: "extras-price-rate" }, Bf = {
+}, Rf = { class: "extras-price-breakdown" }, Vf = { class: "extras-price-rate" }, qf = {
   key: 0,
   class: "extras-price-label"
-}, qf = {
+}, Bf = {
   key: 1,
   class: "extras-price-op"
 }, Uf = {
@@ -4806,8 +4806,8 @@ const Ff = { class: "action-menu" }, Nf = ["textContent"], Mf = {
     return (i, o) => e.pricePerUnit !== void 0 ? (D(), ee("span", $f, [
       Pe("span", Rf, [
         Pe("strong", Vf, Ce(a(e.pricePerUnit)), 1),
-        e.priceLabel ? (D(), ee("span", Bf, Ce(e.priceLabel), 1)) : ge("", !0),
-        t.value ? (D(), ee("span", qf, " × " + Ce(e.quantity.toFixed(2)) + Ce(e.quantityUnit ? " " + e.quantityUnit : "") + " = ", 1)) : ge("", !0)
+        e.priceLabel ? (D(), ee("span", qf, Ce(e.priceLabel), 1)) : ge("", !0),
+        t.value ? (D(), ee("span", Bf, " × " + Ce(e.quantity.toFixed(2)) + Ce(e.quantityUnit ? " " + e.quantityUnit : "") + " = ", 1)) : ge("", !0)
       ]),
       t.value ? (D(), ee("strong", Uf, Ce(a(e.pricePerUnit * e.quantity)), 1)) : ge("", !0)
     ])) : ge("", !0);
@@ -4837,7 +4837,7 @@ function Uo(e) {
   }
   return null;
 }
-function _v(e, n) {
+function $v(e, n) {
   const t = Uo(e);
   return t ? (0.299 * t.r + 0.587 * t.g + 0.114 * t.b) / 255 > 0.55 ? "#000000" : "#ffffff" : "#000000";
 }
@@ -4849,7 +4849,7 @@ function Wf(e, n = 30, t = 75) {
   const u = Math.min(t, Math.max(n, i.l)), c = i.s < 25 ? 60 : i.s, [p, f, v] = zf(i.h, c, u);
   return "#" + [p, f, v].map((I) => I.toString(16).padStart(2, "0")).join("");
 }
-function Dv(e) {
+function Rv(e) {
   const n = Kf(e);
   return n === null ? "white" : n > 0.55 ? "#cc1f8c" : "white";
 }
@@ -5010,8 +5010,8 @@ function Xf({
               valid: !1,
               message: "zero_not_allowed"
             };
-          let y = !0, j;
-          return typeof e.min == "number" && k < e.min && (k = e.min, y = !1, j = "below_min"), typeof e.max == "number" && k > e.max && (k = e.max, y = !1, j = "above_max"), { value: k, valid: y, message: j };
+          let y = !0, U;
+          return typeof e.min == "number" && k < e.min && (k = e.min, y = !1, U = "below_min"), typeof e.max == "number" && k > e.max && (k = e.max, y = !1, U = "above_max"), { value: k, valid: y, message: U };
         } catch {
           return {
             value: null,
@@ -5361,11 +5361,11 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       u,
       c,
       {
-        sizeApply({ rects: Ie, availableWidth: C, availableHeight: O, elements: W }) {
-          const q = Ie.reference.width, $ = Math.min(C, Math.max(q, 400));
-          Object.assign(W.floating.style, {
+        sizeApply({ rects: Ie, availableWidth: C, availableHeight: O, elements: G }) {
+          const B = Ie.reference.width, $ = Math.min(C, Math.max(B, 400));
+          Object.assign(G.floating.style, {
             maxHeight: `${Math.max(200, O)}px`,
-            minWidth: `${q}px`,
+            minWidth: `${B}px`,
             maxWidth: `${$}px`
           });
         }
@@ -5374,15 +5374,15 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
     ), y = M(() => {
       const Ie = t.value;
       return Ie ? Array.isArray(Ie) ? new Set(Ie.map(String)) : new Set(String(Ie).split(",").filter(Boolean)) : /* @__PURE__ */ new Set();
-    }), j = M(() => t.options.map((Ie) => ({
+    }), U = M(() => t.options.map((Ie) => ({
       value: Ie.value,
       label: Ie.label ?? String(Ie.value),
       hidden: Ie.hidden ?? !1,
       disabled: Ie.disabled ?? !1
     }))), z = M(() => {
-      if (!f.value) return j.value;
+      if (!f.value) return U.value;
       const Ie = f.value.toLowerCase();
-      return j.value.filter(
+      return U.value.filter(
         (C) => (C.label ?? String(C.value)).toLowerCase().includes(Ie)
       );
     }), ye = M(() => {
@@ -5390,7 +5390,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       if (Ie === 0) return t.placeholder || le("general.all");
       if (Ie === 1) {
         const C = [...y.value][0];
-        return j.value.find((W) => String(W.value) === C)?.label || C;
+        return U.value.find((G) => String(G.value) === C)?.label || C;
       }
       return le("general.selected_count", { count: Ie });
     });
@@ -5457,7 +5457,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
                 type: "checkbox",
                 checked: y.value.has(String(O.value)),
                 disabled: O.disabled,
-                onChange: (W) => ne(O.value)
+                onChange: (G) => ne(O.value)
               }, null, 40, sp),
               Pe("span", lp, Ce(O.label), 1)
             ], 2))), 128)),
@@ -5574,7 +5574,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       handleKeydown: I,
       handleCompositionStart: k,
       handleCompositionEnd: y,
-      handlePaste: j
+      handlePaste: U
     } = Xf({
       props: t,
       emit: a,
@@ -5619,7 +5619,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       onCompositionend: pe[5] || (pe[5] = //@ts-ignore
       (...ne) => A(y) && A(y)(...ne)),
       onPaste: pe[6] || (pe[6] = //@ts-ignore
-      (...ne) => A(j) && A(j)(...ne)),
+      (...ne) => A(U) && A(U)(...ne)),
       onMousedown: pe[7] || (pe[7] = //@ts-ignore
       (...ne) => A(c) && A(c)(...ne)),
       onMouseup: pe[8] || (pe[8] = //@ts-ignore
@@ -5695,25 +5695,25 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
   },
   emits: ["update:value", "validation", "blur"],
   setup(e, { emit: n }) {
-    const t = n, a = e, i = Q(null), o = Q(null), u = Q(!0), c = Q(a.numberFormat), p = Q(!1), f = M(() => a.custom ? "custom-" + a.id : a.id), v = M(() => `${f.value}-error`), I = M(() => a.label || a.placeholder), k = M(() => ke(a.type, a.numberFormat, p.value)), y = M(() => Je(a.type, a.numberFormat)), j = M(() => typeof a.value == "string" && a.value.length > 0), z = (te) => a.clampColor ? Wf(te) : te, ye = M(() => j.value ? z(a.value) : "#ffffff"), pe = (te) => {
-      const U = te.target.value;
-      t("update:value", z(U));
+    const t = n, a = e, i = Q(null), o = Q(null), u = Q(!0), c = Q(a.numberFormat), p = Q(!1), f = M(() => a.custom ? "custom-" + a.id : a.id), v = M(() => `${f.value}-error`), I = M(() => a.label || a.placeholder), k = M(() => ke(a.type, a.numberFormat, p.value)), y = M(() => Je(a.type, a.numberFormat)), U = M(() => typeof a.value == "string" && a.value.length > 0), z = (te) => a.clampColor ? Wf(te) : te, ye = M(() => U.value ? z(a.value) : "#ffffff"), pe = (te) => {
+      const W = te.target.value;
+      t("update:value", z(W));
     }, ne = () => {
       t("update:value", null);
     }, he = M(() => {
       const te = a.value;
       if (typeof te == "number" && Number.isFinite(te)) return te;
-      const U = parseFloat(te);
-      return Number.isFinite(U) ? U : typeof a.min == "number" ? a.min : 0;
+      const W = parseFloat(te);
+      return Number.isFinite(W) ? W : typeof a.min == "number" ? a.min : 0;
     }), Ie = (te) => {
-      const U = te.target.value, re = parseFloat(U);
+      const W = te.target.value, re = parseFloat(W);
       t("update:value", Number.isFinite(re) ? re : null);
     }, C = M(() => ["string", "integer", "float", "unitDependent", "password", "email", "tel"].includes(a.type)), O = M(() => a.value !== null && a.value !== void 0 && a.value !== "");
-    function W() {
+    function G() {
       const te = C.value && ["integer", "float", "unitDependent"].includes(a.type) ? null : "";
       t("update:value", te);
     }
-    const q = M(() => {
+    const B = M(() => {
       let te = a.value;
       if (a.multiEdit && (te === 0 || te === 1)) return null;
       if (a.type !== "unitDependent" || !te) return te;
@@ -5728,11 +5728,11 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       hidden: te.hidden || !1,
       disabled: te.disabled || !1
     }))), P = M(() => $.value.map((te) => {
-      const U = te.label ? le(te.label) : te.value?.toString();
+      const W = te.label ? le(te.label) : te.value?.toString();
       return {
         ...te,
         // Translate the label key first, then uppercase the translated result
-        label: U?.toUpperCase() || te.value?.toString().toUpperCase()
+        label: W?.toUpperCase() || te.value?.toString().toUpperCase()
       };
     })), R = M(() => ({
       input: !0,
@@ -5782,13 +5782,13 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       output: a.output
     })), mt = M(() => (a.text?.select || le("actions.select")).toUpperCase()), ze = M(() => (a.text?.delete || le("actions.delete")).toUpperCase()), Ye = (te) => {
       o.value = te;
-    }, ct = M(() => a.labelPosition ?? (a.type === "checkbox" ? "last" : "first")), ce = (te) => a.label && a.enableLabel && ct.value === te, ke = (te, U, re) => {
+    }, ct = M(() => a.labelPosition ?? (a.type === "checkbox" ? "last" : "first")), ce = (te) => a.label && a.enableLabel && ct.value === te, ke = (te, W, re) => {
       switch (te) {
         case "integer":
         case "float":
           return "number";
         case "unitDependent":
-          return U === "fraction" ? "text" : "number";
+          return W === "fraction" ? "text" : "number";
         case "password":
           return re ? "text" : "password";
         case "email":
@@ -5798,9 +5798,9 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
         default:
           return "text";
       }
-    }, Je = (te, U) => {
+    }, Je = (te, W) => {
       if (te === "unitDependent")
-        return U === "fraction" ? "text" : "decimal";
+        return W === "fraction" ? "text" : "decimal";
       switch (te) {
         case "integer":
           return "numeric";
@@ -5817,14 +5817,14 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       }
     }, Se = (te) => {
       t("update:value", te);
-    }, me = (te, U) => {
-      te.valid === void 0 || te.valid === !0 ? (u.value = !0, t("validation", i.value, te)) : te.valid === !1 && te.message && (u.value = !1, console.warn(`Field validation error for field ${U} - ${te.message}`), t("validation", i.value, te));
+    }, me = (te, W) => {
+      te.valid === void 0 || te.valid === !0 ? (u.value = !0, t("validation", i.value, te)) : te.valid === !1 && te.message && (u.value = !1, console.warn(`Field validation error for field ${W} - ${te.message}`), t("validation", i.value, te));
     }, de = () => {
       t("blur");
     };
-    return tt(() => a.numberFormat, (te, U) => {
+    return tt(() => a.numberFormat, (te, W) => {
       if (a.shouldConvertNumberFormat !== !1) {
-        if (a.type === "unitDependent" && te !== U && a.value !== null && a.value !== void 0 && a.value !== "")
+        if (a.type === "unitDependent" && te !== W && a.value !== null && a.value !== void 0 && a.value !== "")
           try {
             const re = be({ v: a.value, nf: te });
             t("update:value", re);
@@ -5833,7 +5833,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
           }
         c.value = te;
       }
-    }), (te, U) => (D(), ee("div", {
+    }), (te, W) => (D(), ee("div", {
       ref_key: "fieldRef",
       ref: i,
       class: bt(["input-wrapper", [R.value, te.$attrs.class]]),
@@ -5859,7 +5859,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
           type: "checkbox"
         }, Ve.value, {
           value: e.value,
-          "onUpdate:value": U[0] || (U[0] = (re) => t("update:value", re))
+          "onUpdate:value": W[0] || (W[0] = (re) => t("update:value", re))
         }), null, 16, ["value"])) : ge("", !0),
         ce("last") ? (D(), _e(Fa, {
           key: 2,
@@ -5893,7 +5893,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
             name: a.name,
             "input-type": k.value,
             "input-mode": y.value,
-            value: q.value,
+            value: B.value,
             "disable-required-validation": e.disableRequiredValidation,
             onValidation: me,
             "onUpdate:value": Se,
@@ -5903,14 +5903,14 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
             type: "button",
             class: "password-toggle c-btn--unstyled",
             "aria-label": p.value ? A(le)("general.hide_password") : A(le)("general.show_password"),
-            onClick: U[1] || (U[1] = (re) => p.value = !p.value)
+            onClick: W[1] || (W[1] = (re) => p.value = !p.value)
           }, Ce(p.value ? "🙈" : "👁"), 9, wp)
         ])) : C.value && e.clearable ? (D(), ee("div", kp, [
           ft(bi, nn({ ref: Ye }, Fe.value, {
             name: a.name,
             "input-type": k.value,
             "input-mode": y.value,
-            value: q.value,
+            value: B.value,
             "disable-required-validation": e.disableRequiredValidation,
             onValidation: me,
             "onUpdate:value": Se,
@@ -5922,7 +5922,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
             class: "c-btn c-btn--xs c-btn--unstyled field-clear-btn clearable-input__clear",
             "aria-label": A(le)("actions.clear"),
             title: A(le)("actions.clear"),
-            onClick: W
+            onClick: G
           }, "×", 8, Sp)) : ge("", !0)
         ])) : C.value ? (D(), _e(bi, nn({
           key: 3,
@@ -5931,7 +5931,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
           name: a.name,
           "input-type": k.value,
           "input-mode": y.value,
-          value: q.value,
+          value: B.value,
           "disable-required-validation": e.disableRequiredValidation,
           onValidation: me,
           "onUpdate:value": Se,
@@ -5941,7 +5941,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
           ref: Ye
         }, vt.value, {
           name: a.name,
-          "onUpdate:value": U[2] || (U[2] = (re) => t("update:value", re))
+          "onUpdate:value": W[2] || (W[2] = (re) => t("update:value", re))
         }), {
           default: cn(() => [
             Pe("option", {
@@ -5970,7 +5970,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
           "aria-label": I.value,
           placeholder: e.placeholder,
           searchable: a.searchable,
-          "onUpdate:value": U[3] || (U[3] = (re) => t("update:value", re))
+          "onUpdate:value": W[3] || (W[3] = (re) => t("update:value", re))
         }, null, 8, ["id", "name", "value", "options", "disabled", "readonly", "aria-label", "placeholder", "searchable"])) : e.type === "color" ? (D(), ee("input", {
           key: 6,
           id: f.value,
@@ -5978,7 +5978,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
           ref: Ye,
           type: "color",
           value: ye.value,
-          class: bt({ "color-input--empty": !j.value }),
+          class: bt({ "color-input--empty": !U.value }),
           disabled: e.disabled,
           onChange: pe,
           onContextmenu: Jn(ne, ["prevent"])
@@ -6013,7 +6013,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
             required: e.required,
             rows: e.rows,
             autocomplete: e.autocomplete,
-            onInput: U[4] || (U[4] = (re) => t("update:value", re.target.value)),
+            onInput: W[4] || (W[4] = (re) => t("update:value", re.target.value)),
             onBlur: de
           }, null, 40, Ap),
           O.value && !e.disabled && !e.readonly ? (D(), ee("button", {
@@ -6022,7 +6022,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
             class: "c-btn c-btn--xs c-btn--unstyled field-clear-btn clearable-input__clear",
             "aria-label": A(le)("actions.clear"),
             title: A(le)("actions.clear"),
-            onClick: W
+            onClick: G
           }, "×", 8, Fp)) : ge("", !0)
         ])) : e.type === "textarea" ? (D(), ee("textarea", {
           key: 9,
@@ -6036,7 +6036,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
           required: e.required,
           rows: e.rows,
           autocomplete: e.autocomplete,
-          onInput: U[5] || (U[5] = (re) => t("update:value", re.target.value)),
+          onInput: W[5] || (W[5] = (re) => t("update:value", re.target.value)),
           onBlur: de
         }, null, 40, Np)) : ge("", !0),
         ce("last") ? (D(), _e(Fa, {
@@ -6090,7 +6090,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
 }), Vl = /* @__PURE__ */ pn($p, [["__scopeId", "data-v-ef6d8370"]]), Rp = {
   key: 0,
   class: "action-bar"
-}, Vp = { class: "add-custom" }, Bp = ["disabled"], qp = {
+}, Vp = { class: "add-custom" }, qp = ["disabled"], Bp = {
   key: 0,
   class: "extras-row"
 }, Up = { class: "c-field-action extras-field-group" }, jp = ["disabled", "title", "onClick"], Gp = {
@@ -6143,17 +6143,17 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
   emits: ["update-all", "set", "custom-name-added", "custom-name-deleted"],
   setup(e, { emit: n }) {
     const t = Ht({
-      loader: () => import("./CatalogueBandingExtra-BxGfEY_U.js"),
+      loader: () => import("./CatalogueBandingExtra-DAOduTTJ.js"),
       loadingComponent: () => Cu(Vl, { size: "small", label: le("ecommerce.extras.loading_banding") }),
       delay: 200
-    }), a = Ht(() => import("./ObjectViewer-Cxeb4o8u.js")), i = !1, o = e, u = M(() => (o.extraType === "banding" || o.extraType === "finish" || o.extraType === "planing") && !!o.catalogueKey), c = n, {
+    }), a = Ht(() => import("./ObjectViewer-Bb35l8LH.js")), i = !1, o = e, u = M(() => (o.extraType === "banding" || o.extraType === "finish" || o.extraType === "planing") && !!o.catalogueKey), c = n, {
       mode: p,
       shouldShowAll: f,
       supportsFaces: v,
       supportsSides: I,
       canDelete: k,
       getLocationLabel: y,
-      getInputType: j,
+      getInputType: U,
       getInputConfigForLocation: z,
       getSelectOptions: ye,
       getPriceDisplay: pe,
@@ -6162,7 +6162,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       getLocationGroup: Ie,
       isLocationVisible: C,
       handleInputChange: O,
-      handleDelete: W
+      handleDelete: G
     } = rd({
       shape: en(o, "shape"),
       extraType: o.extraType,
@@ -6183,7 +6183,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       locations: en(o, "locations"),
       locationGroups: en(o, "locationGroups")
     }), {
-      newCustomName: q,
+      newCustomName: B,
       canAddCustomName: $,
       isActionMenuDisabled: P,
       customNameActions: R,
@@ -6208,7 +6208,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       shapeIndex: o.shapeIndex || 0,
       enablePricing: o.enablePricing,
       shouldShowAll: f,
-      getInputType: j,
+      getInputType: U,
       getInputConfig: (ue, se) => z(ue, se),
       getAllInputConfig: (ue) => z("all", ue),
       getInputConfigForLocation: z,
@@ -6245,7 +6245,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       const se = pe(ue);
       return !!se && se !== "N/A";
     };
-    function U(ue) {
+    function W(ue) {
       const Ze = o.shape?.extras?.[o.extraType];
       if (!Ze) return null;
       if (ue.startsWith("side.")) {
@@ -6259,7 +6259,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       return null;
     }
     const re = (ue) => {
-      const se = U(ue);
+      const se = W(ue);
       if (!se) return null;
       const Ze = o.formulas?.[se];
       if (!Ze) return null;
@@ -6277,11 +6277,11 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
       if (o.extraType === "planing") {
         if (ue.startsWith("face.")) {
           const kt = ue.replace(/^face\./, "");
-          return Vs(Bs(`face.${kt}`, Ae * Ke, 0, 1, wt, Nt), Ze);
+          return Vs(qs(`face.${kt}`, Ae * Ke, 0, 1, wt, Nt), Ze);
         }
         if (ue.startsWith("side.")) {
           const kt = ue.replace(/^side\./, ""), Vt = kt === "l1" || kt === "l2" ? Ae : Ke;
-          return Vs(Bs(`side.${kt}`, 0, Vt, 0, wt, Nt), Ze);
+          return Vs(qs(`side.${kt}`, 0, Vt, 0, wt, Nt), Ze);
         }
       }
       return null;
@@ -6323,10 +6323,10 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
               id: `${e.extraType}-custom-input-${e.shapeIndex}`,
               type: "string",
               "input-type": "text",
-              value: A(q),
+              value: A(B),
               placeholder: A(Jt)("ecommerce.extras.add_type", { type: A(_a)(e.extraType) }),
               style: { flex: "1" },
-              "onUpdate:value": se[0] || (se[0] = (Ae) => q.value = Ae || ""),
+              "onUpdate:value": se[0] || (se[0] = (Ae) => B.value = Ae || ""),
               onKeydown: sl(A(ie), ["enter"])
             }, null, 8, ["id", "value", "placeholder", "onKeydown"]),
             Pe("button", {
@@ -6335,7 +6335,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
               disabled: !A($),
               onClick: se[1] || (se[1] = //@ts-ignore
               (...Ae) => A(ie) && A(ie)(...Ae))
-            }, Ce(A(le)("actions.add")), 9, Bp)
+            }, Ce(A(le)("actions.add")), 9, qp)
           ]),
           ft(Df, {
             "menu-items": A(R),
@@ -6371,7 +6371,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
           style: Yt({ "--extras-label-w": ct.value })
         }, [
           (D(!0), ee(Ot, null, on(A(Ve), (Ae) => (D(), ee(Ot, { key: Ae }, [
-            A(C)(Ae) ? (D(), ee("div", qp, [
+            A(C)(Ae) ? (D(), ee("div", Bp, [
               Pe("div", Up, [
                 Pe("label", {
                   class: bt(["extras-location-label", {
@@ -6396,7 +6396,7 @@ const np = ["id", "disabled", "aria-label"], ap = { class: "multiselect__text" }
                   class: "c-btn c-btn--delete",
                   disabled: !A(mt)(Ae).enabled,
                   title: A(mt)(Ae).ariaLabel,
-                  onClick: (Ke) => A(W)(Ae)
+                  onClick: (Ke) => A(G)(Ae)
                 }, [
                   ft(Ze, { icon: ["fass", "trash"] })
                 ], 8, jp)) : ge("", !0)
@@ -6452,7 +6452,7 @@ function Xp(e) {
   const t = (Array.isArray(e.availableThicknesses) && e.availableThicknesses.length > 0 ? e.availableThicknesses : Array.isArray(e.t) ? e.t : e.t != null ? [e.t] : []).map((a) => typeof a == "number" ? a : Number(a)).filter((a) => Number.isFinite(a));
   return [...new Set(t)].sort((a, i) => a - i);
 }
-function Bl(e, n, t, a, i) {
+function ql(e, n, t, a, i) {
   const o = [], f = (!!i && !!e && e.toUpperCase() === i.toUpperCase() ? "" : e) || (n && !!i ? "" : a);
   if (n && o.push(n), f) {
     const v = n.toLowerCase(), I = f.toLowerCase();
@@ -6467,13 +6467,13 @@ function Bl(e, n, t, a, i) {
 function Zp(e, n, t, a, i, o, u, c) {
   const p = [];
   n && p.push(n);
-  const f = Bl(e, t, a, i, o);
+  const f = ql(e, t, a, i, o);
   for (const v of f)
     (!n || !n.toLowerCase().includes(v.toLowerCase())) && p.push(v);
   return p.length > 0 ? p.join(" ") : u || c;
 }
 function Jp(e, n, t, a, i, o, u) {
-  const c = Bl(e, n, t, a, i);
+  const c = ql(e, n, t, a, i);
   return c.length > 0 ? c.join(" ") : o || u;
 }
 function $a(e) {
@@ -6514,7 +6514,7 @@ function va(e, n = {}) {
     p,
     f,
     t
-  ), j = Jp(
+  ), U = Jp(
     a,
     u,
     c,
@@ -6523,7 +6523,7 @@ function va(e, n = {}) {
     f,
     t
   ), z = (() => {
-    if (p && !(!a && p.toUpperCase() === k.toUpperCase()) && p.toUpperCase() !== j.toUpperCase())
+    if (p && !(!a && p.toUpperCase() === k.toUpperCase()) && p.toUpperCase() !== U.toUpperCase())
       return p;
   })(), ye = `${i.toUpperCase()}|${u.toUpperCase()}|${(a || o).toUpperCase()}`, pe = $t(e.shortDescription) || $t(e.description) || void 0, ne = $t(e.imageUrl) || void 0;
   return {
@@ -6531,7 +6531,7 @@ function va(e, n = {}) {
     name: k,
     code: z,
     fullLabel: y,
-    productLabel: j,
+    productLabel: U,
     groupKey: ye,
     brand: i || void 0,
     material: o || void 0,
@@ -6561,61 +6561,61 @@ function Qp(e) {
     setItemsPerPage: (n) => zt.setItemsPerPage(e, n)
   };
 }
-function $v(e, n) {
+function Vv(e, n) {
   const t = Qp(e);
   return t.setItemsPerPage(n), t;
 }
 function em(e, n) {
   const t = /* @__PURE__ */ new Map(), a = Q({}), i = (C, O) => {
     if ("value" in O) {
-      const W = n[C]?.alwaysInclude;
+      const G = n[C]?.alwaysInclude;
       tt(
         () => {
-          const q = O.value;
-          return W ? q.filter(($) => !W($)).length : q.length;
+          const B = O.value;
+          return G ? B.filter(($) => !G($)).length : B.length;
         },
-        (q, $) => {
+        (B, $) => {
           const P = a.value[C];
           if (!P) return;
-          const R = Math.ceil(q / P.itemsPerPage);
-          if (q > $) {
-            const ie = Math.ceil(q / P.itemsPerPage), Fe = P.currentPage * P.itemsPerPage;
-            q > Fe && P.currentPage < ie && (P.currentPage = ie);
-          } else q < $ && P.currentPage > R && (P.currentPage = Math.max(1, R));
+          const R = Math.ceil(B / P.itemsPerPage);
+          if (B > $) {
+            const ie = Math.ceil(B / P.itemsPerPage), Fe = P.currentPage * P.itemsPerPage;
+            B > Fe && P.currentPage < ie && (P.currentPage = ie);
+          } else B < $ && P.currentPage > R && (P.currentPage = Math.max(1, R));
         },
         { immediate: !1 }
       );
     }
   };
   Object.entries(e).forEach(([C, O]) => {
-    const W = n[C];
-    if (!W)
+    const G = n[C];
+    if (!G)
       throw new Error(`Missing pagination options for array: ${C}`);
     t.set(C, O), a.value[C] = {
-      currentPage: W.initialPage || 1,
-      itemsPerPage: W.itemsPerPage
+      currentPage: G.initialPage || 1,
+      itemsPerPage: G.itemsPerPage
     }, i(C, O);
   });
   const o = (C, O) => {
-    const W = a.value[C];
-    if (!W) return;
-    const q = u(C);
-    W.currentPage = Math.max(1, Math.min(O, q));
+    const G = a.value[C];
+    if (!G) return;
+    const B = u(C);
+    G.currentPage = Math.max(1, Math.min(O, B));
   }, u = (C) => {
     const O = t.get(C);
     if (!O) return 0;
-    const W = A(O), q = a.value[C];
-    if (!q) return 0;
-    const $ = n[C], P = $?.alwaysInclude ? W.filter((R) => !$.alwaysInclude(R)) : W;
-    return Math.max(1, Math.ceil(P.length / q.itemsPerPage));
+    const G = A(O), B = a.value[C];
+    if (!B) return 0;
+    const $ = n[C], P = $?.alwaysInclude ? G.filter((R) => !$.alwaysInclude(R)) : G;
+    return Math.max(1, Math.ceil(P.length / B.itemsPerPage));
   }, c = M(() => {
     const C = /* @__PURE__ */ new Map();
-    return t.forEach((O, W) => {
-      const q = A(O), $ = Array.isArray(q) ? q : [], P = a.value[W], R = n[W], ie = R?.alwaysInclude ? $.filter(R.alwaysInclude) : [], Fe = R?.alwaysInclude ? $.filter((Ye) => !R.alwaysInclude(Ye)) : $, Ve = Math.ceil(Fe.length / P.itemsPerPage), vt = (P.currentPage - 1) * P.itemsPerPage, mt = vt + P.itemsPerPage, ze = [
+    return t.forEach((O, G) => {
+      const B = A(O), $ = Array.isArray(B) ? B : [], P = a.value[G], R = n[G], ie = R?.alwaysInclude ? $.filter(R.alwaysInclude) : [], Fe = R?.alwaysInclude ? $.filter((Ye) => !R.alwaysInclude(Ye)) : $, Ve = Math.ceil(Fe.length / P.itemsPerPage), vt = (P.currentPage - 1) * P.itemsPerPage, mt = vt + P.itemsPerPage, ze = [
         ...ie,
         ...Fe.slice(vt, mt)
       ];
-      C.set(W, {
+      C.set(G, {
         items: ze,
         currentPage: P.currentPage,
         totalPages: Ve,
@@ -6627,11 +6627,11 @@ function em(e, n) {
   });
   return {
     paginatedArrays: c,
-    addArray: (C, O, W) => {
+    addArray: (C, O, G) => {
       t.set(C, O), a.value[C] = {
-        currentPage: W.initialPage || 1,
-        itemsPerPage: W.itemsPerPage
-      }, n[C] = W, i(C, O);
+        currentPage: G.initialPage || 1,
+        itemsPerPage: G.itemsPerPage
+      }, n[C] = G, i(C, O);
     },
     removeArray: (C) => {
       t.delete(C);
@@ -6671,8 +6671,8 @@ function em(e, n) {
       return O.itemsPerPage;
     },
     setItemsPerPage: (C, O) => {
-      const W = a.value[C];
-      W && (W.itemsPerPage = O, o(C, W.currentPage));
+      const G = a.value[C];
+      G && (G.itemsPerPage = O, o(C, G.currentPage));
     },
     getStartIndex: (C) => {
       const O = a.value[C];
@@ -6689,7 +6689,7 @@ const js = Q({
   resultCount: 0,
   complete: !1
 });
-function ql() {
+function Bl() {
   return {
     progress: js,
     reset: () => {
@@ -6704,8 +6704,22 @@ function ql() {
     }
   };
 }
+function tm(e) {
+  const n = e.parentId;
+  if (n && n !== "clone" && !n.startsWith("clone.")) return n;
+  const t = e.autoId ?? "", a = t.indexOf(".");
+  return `auto:${a === -1 ? t : t.slice(0, a)}`;
+}
+function nm(e, n = null) {
+  const t = e.filter((o) => !o?.unusable && (n === null || o.used === n)), a = /* @__PURE__ */ new Map();
+  for (const o of t) {
+    const u = tm(o);
+    a.has(u) || a.set(u, o);
+  }
+  return Array.from(a.values());
+}
 let ri = null;
-function tm() {
+function am() {
   const e = Q(null), n = Q(null), t = Q(null), a = ua([]), i = ua([]), o = ua([]), u = ua([]), c = Q([]), p = Q(null), f = ua([]), v = Q(null), I = Q(null), k = Q({});
   return {
     // All state
@@ -6738,61 +6752,61 @@ function tm() {
     }
   };
 }
-function nm() {
+function im() {
   if (ri) return ri;
-  const e = tm(), n = M(() => e.activeStockAutoId.value ? ct(e.activeStockAutoId.value) : []), t = M(() => !e.activeStockAutoId.value || !e.stockList.value?.length ? null : Ye(e.activeStockAutoId.value)), a = M(() => !t.value || !e.cutList.value?.length ? [] : ke(t.value.autoId)), i = M(() => !t.value || !e.segmentList.value?.length ? [] : ce(e.activeStockAutoId.value)), o = M(() => e.stockList.value?.length ? Je(e.stockList.value) : []), u = M(() => e.shapeList.value.filter((U) => U.added)), c = M(() => e.shapeList.value?.length ? e.shapeList.value.filter((U) => !U.added) : []), p = M(() => e.shapeList.value?.length ? Vc(e.shapeList.value) : []), f = M(() => e.shapeList.value?.length ? e.shapeList.value.filter((U) => !U.duplicate) : []), v = M(() => f.value.filter((U) => U.added)), I = M(() => e.stockList.value?.length ? e.stockList.value.filter((U) => U.used && !U.duplicate) : []), k = M(() => I.value.filter((U) => U.used)), y = M(() => e.cutList.value?.length ? a.value.reduce((U, re) => U + re.area, 0) : 0), j = M(() => !e.stockList.value?.length || !t.value ? 0 : t.value ? t.value.area : 0), z = M(() => !e.shapeList.value?.length || !n.value ? 0 : n.value ? n.value.reduce((U, re) => U + re.area, 0) : 0), ye = M(() => !e.cutList.value?.length || !t.value ? null : t.value.cutType), pe = M(() => e.stockList.value?.length ? e.stockList.value.filter((re) => re.used && !re.isStacked) : []), ne = M(() => e.stockList.value?.length ? wl(t.value, e.stockList.value) : 0), he = M(() => {
+  const e = am(), n = M(() => e.activeStockAutoId.value ? ct(e.activeStockAutoId.value) : []), t = M(() => !e.activeStockAutoId.value || !e.stockList.value?.length ? null : Ye(e.activeStockAutoId.value)), a = M(() => !t.value || !e.cutList.value?.length ? [] : ke(t.value.autoId)), i = M(() => !t.value || !e.segmentList.value?.length ? [] : ce(e.activeStockAutoId.value)), o = M(() => e.stockList.value?.length ? Je(e.stockList.value) : []), u = M(() => e.shapeList.value.filter((W) => W.added)), c = M(() => e.shapeList.value?.length ? e.shapeList.value.filter((W) => !W.added) : []), p = M(() => e.shapeList.value?.length ? Vc(e.shapeList.value) : []), f = M(() => e.shapeList.value?.length ? e.shapeList.value.filter((W) => !W.duplicate) : []), v = M(() => f.value.filter((W) => W.added)), I = M(() => e.stockList.value?.length ? nm(e.stockList.value, !0) : []), k = I, y = M(() => e.cutList.value?.length ? a.value.reduce((W, re) => W + re.area, 0) : 0), U = M(() => !e.stockList.value?.length || !t.value ? 0 : t.value ? t.value.area : 0), z = M(() => !e.shapeList.value?.length || !n.value ? 0 : n.value ? n.value.reduce((W, re) => W + re.area, 0) : 0), ye = M(() => !e.cutList.value?.length || !t.value ? null : t.value.cutType), pe = M(() => e.stockList.value?.length ? e.stockList.value.filter((re) => re.used && !re.isStacked) : []), ne = M(() => e.stockList.value?.length ? wl(t.value, e.stockList.value) : 0), he = M(() => {
     if (!e.stockList.value?.length) return 0;
-    let U = j.value ? (y.value + z.value) / j.value : null;
-    return U > 1 && (U = 1), U;
-  }), Ie = M(() => e.activeStockAutoId.value && e.cuttingPlans.value?.[e.activeStockAutoId.value] || null), C = (U) => U?.saw ?? e.saw.value, O = (U) => C(U)?.cutType === "nesting", W = M(() => {
-    const U = o.value, re = U.some((yt) => O(yt)), $e = U.length > 0 && U.every((yt) => O(yt)), Xe = U.length > 0 && !$e, We = U.some((yt) => C(yt)?.cutType === "beam"), Mt = U.some((yt) => {
+    let W = U.value ? (y.value + z.value) / U.value : null;
+    return W > 1 && (W = 1), W;
+  }), Ie = M(() => e.activeStockAutoId.value && e.cuttingPlans.value?.[e.activeStockAutoId.value] || null), C = (W) => W?.saw ?? e.saw.value, O = (W) => C(W)?.cutType === "nesting", G = M(() => {
+    const W = o.value, re = W.some((yt) => O(yt)), $e = W.length > 0 && W.every((yt) => O(yt)), Xe = W.length > 0 && !$e, We = W.some((yt) => C(yt)?.cutType === "beam"), Mt = W.some((yt) => {
       const ue = C(yt);
       return ue?.cutType !== "nesting" && (ue?.stockType ?? "sheet") === "sheet";
     });
     return { someNesting: re, everyNesting: $e, someRect: Xe, someBeam: We, someSheetRect: Mt, isMixed: re && Xe };
-  }), q = M(() => C(t.value)?.cutType === "nesting"), $ = M(() => C(t.value)?.stockType ?? "sheet"), P = M(() => {
-    const U = {};
+  }), B = M(() => C(t.value)?.cutType === "nesting"), $ = M(() => C(t.value)?.stockType ?? "sheet"), P = M(() => {
+    const W = {};
     for (const $e of o.value) {
       const Xe = C($e)?.stockType ?? "sheet";
-      U[Xe] = (U[Xe] ?? 0) + 1;
+      W[Xe] = (W[Xe] ?? 0) + 1;
     }
-    return Object.entries(U).sort(($e, Xe) => Xe[1] - $e[1])[0]?.[0] ?? "sheet";
+    return Object.entries(W).sort(($e, Xe) => Xe[1] - $e[1])[0]?.[0] ?? "sheet";
   }), R = () => {
     e.saw.value = null, e.shapeList.value.length = 0, e.stockList.value.length = 0, e.cutList.value.length = 0, e.segmentList.value.length = 0, e.offcuts.value.length = 0, e.unusableShapes.value.length = 0, e.currentCutIndex.value = null;
   }, ie = () => {
     e.saw.value = null, e.activeStockAutoId.value = null, e.activeShape.value = null, e.metadata.value = null, e.shapeList.value = [], e.stockList.value = [], e.cutList.value = [], e.segmentList.value = [], e.offcuts.value = [], e.currentCutIndex.value = null, e.unusableShapes.value = [], e.cuttingPlans.value = {};
-  }, Fe = (U, re) => {
-    U in this && this[U]?.sort(Ju[re]);
-  }, Ve = (U) => {
-    lt(U);
+  }, Fe = (W, re) => {
+    W in this && this[W]?.sort(Ju[re]);
+  }, Ve = (W) => {
+    lt(W);
   }, vt = () => {
     lt(e.shapeList);
   }, mt = () => {
     lt(e.stockList);
-  }, ze = (U) => {
-    if (!U?.shapeList?.some((re) => re.added)) {
+  }, ze = (W) => {
+    if (!W?.shapeList?.some((re) => re.added)) {
       ie();
       return;
     }
-    e.metadata.value = U.metadata, e.unusableShapes.value = U.unusableShapes || [];
+    e.metadata.value = W.metadata, e.unusableShapes.value = W.unusableShapes || [];
     try {
-      U?.saw && (e.saw.value = new da(U.saw));
-      const re = zc(U, {
+      W?.saw && (e.saw.value = new da(W.saw));
+      const re = zc(W, {
         preventAutoRotation: !0
       });
-      e.stockList.value = re.stockList, e.shapeList.value = re.shapeList, e.cutList.value = re.cutList, e.segmentList.value = re.segmentList, e.offcuts.value = re.offcuts, e.cuttingPlans.value = U.cuttingPlans || {}, ["saw", "stockList", "shapeList", "cutList", "segmentList"].forEach((Xe) => lt(e[Xe])), e.activeStockAutoId.value = Je(e.stockList.value)?.[0]?.autoId || null;
+      e.stockList.value = re.stockList, e.shapeList.value = re.shapeList, e.cutList.value = re.cutList, e.segmentList.value = re.segmentList, e.offcuts.value = re.offcuts, e.cuttingPlans.value = W.cuttingPlans || {}, ["saw", "stockList", "shapeList", "cutList", "segmentList"].forEach((Xe) => lt(e[Xe])), e.activeStockAutoId.value = Je(e.stockList.value)?.[0]?.autoId || null;
     } catch (re) {
       console.error("Error updating from result", re);
     }
-  }, Ye = (U) => e.stockList.value?.length ? e.stockList.value.find((re) => re.autoId === U) : null, ct = (U) => e.shapeList.value?.length ? e.shapeList.value.filter((re) => re.added && re?.stock?.autoId === U) : [], ce = (U) => e.segmentList.value?.length ? e.segmentList.value.filter(($e) => $e?.stock?.autoId === U) : [], ke = (U) => {
+  }, Ye = (W) => e.stockList.value?.length ? e.stockList.value.find((re) => re.autoId === W) : null, ct = (W) => e.shapeList.value?.length ? e.shapeList.value.filter((re) => re.added && re?.stock?.autoId === W) : [], ce = (W) => e.segmentList.value?.length ? e.segmentList.value.filter(($e) => $e?.stock?.autoId === W) : [], ke = (W) => {
     const re = e?.cutList?.value;
-    return !re && !re.length ? [] : re.filter(($e) => $e?.stock?.autoId === U).sort(($e, Xe) => $e?.guillotineState?.order - Xe?.guillotineState?.order);
-  }, Je = (U) => U?.length ? U.filter((re) => re.used === !0) : [], Se = (U) => {
-    e.activeStockAutoId.value !== U && (e.activeShape.value = null, e.activeStockAutoId.value = U);
-  }, me = (U) => {
-    if (U.id.endsWith(".0")) return U.autoId;
-    const re = U.parentId || Zu(U.id);
-    return e.shapeList.value.find((Xe) => Xe.parentId === re && Xe.id.endsWith(".0"))?.autoId || U.autoId;
+    return !re && !re.length ? [] : re.filter(($e) => $e?.stock?.autoId === W).sort(($e, Xe) => $e?.guillotineState?.order - Xe?.guillotineState?.order);
+  }, Je = (W) => W?.length ? W.filter((re) => re.used === !0) : [], Se = (W) => {
+    e.activeStockAutoId.value !== W && (e.activeShape.value = null, e.activeStockAutoId.value = W);
+  }, me = (W) => {
+    if (W.id.endsWith(".0")) return W.autoId;
+    const re = W.parentId || Zu(W.id);
+    return e.shapeList.value.find((Xe) => Xe.parentId === re && Xe.id.endsWith(".0"))?.autoId || W.autoId;
   }, de = () => {
     e.saw.value = new da({
       bladeWidth: 3,
@@ -6800,14 +6814,14 @@ function nm() {
       cutType: "beam",
       cutPreference: "l"
     });
-    const U = {
+    const W = {
       autoId: "1.0",
       l: 2440,
       w: 1220,
       t: 18,
       q: 1,
       used: !0
-    }, re = new ai(U), $e = new Ta({
+    }, re = new ai(W), $e = new Ta({
       l: 500,
       w: 500,
       t: 18,
@@ -6856,7 +6870,7 @@ function nm() {
     }
     e.stockList.value = [re], e.shapeList.value = [$e, Xe], e.cutList.value = At, e.offcuts.value = [yt], e.activeStockAutoId.value = re.autoId;
   }, te = () => {
-    const U = new da({
+    const W = new da({
       bladeWidth: 3,
       stockType: "sheet",
       cutType: "guillotine",
@@ -6870,7 +6884,7 @@ function nm() {
       stockType: "linear",
       cutType: "efficiency"
     });
-    e.saw.value = U;
+    e.saw.value = W;
     const Xe = new ai({
       autoId: "1.0",
       l: 2440,
@@ -6878,7 +6892,7 @@ function nm() {
       t: 18,
       q: 1,
       used: !0,
-      saw: U
+      saw: W
     }), We = new Ta({
       l: 500,
       w: 500,
@@ -7012,14 +7026,14 @@ function nm() {
     activeCutType: ye,
     usedStock: o,
     stackedStock: pe,
-    activeStockArea: j,
+    activeStockArea: U,
     activeShapeArea: z,
     activeStockStackCount: ne,
     activeTotalArea: he,
     activeSegments: i,
     cuttingPlan: Ie,
-    resultComposition: W,
-    activeStockIsNesting: q,
+    resultComposition: G,
+    activeStockIsNesting: B,
     activeStockType: $,
     majorityStockType: P,
     // methods
@@ -7041,7 +7055,7 @@ function nm() {
     getInputAutoId: me
   }, ri;
 }
-const am = Tc(() => E({
+const om = Tc(() => E({
   // Full stock - purchase entire sheet without cutting (first field after ID)
   fullStock: T(
     Y().default(!1),
@@ -7180,8 +7194,8 @@ const am = Tc(() => E({
   	}
   ) */
 }));
-function im(e) {
-  const n = am._def.getter();
+function sm(e) {
+  const n = om._def.getter();
   return e === "linear" ? n.omit({
     orientationLock: !0,
     banding: !0,
@@ -7193,7 +7207,7 @@ function im(e) {
     planing: !0
   }) : n;
 }
-class om {
+class lm {
   /**
    * Generate field metadata from a Zod schema
    * @param schema - The Zod schema to extract fields from
@@ -7498,11 +7512,11 @@ class om {
     return t;
   }
 }
-const Gs = new om();
-function sm(e, n = {}) {
+const Gs = new lm();
+function rm(e, n = {}) {
   const t = Q([]), a = Q([]), i = Q(/* @__PURE__ */ new Map()), o = Q(/* @__PURE__ */ new Map()), u = (y) => {
-    let j = Gs.generateFields(e);
-    n.overrides && (j = j.map((ye) => {
+    let U = Gs.generateFields(e);
+    n.overrides && (U = U.map((ye) => {
       const pe = n.overrides[ye.name];
       if (pe) {
         const ne = { ...ye, ...pe };
@@ -7510,37 +7524,37 @@ function sm(e, n = {}) {
       }
       return ye;
     })), o.value.clear();
-    for (const ye of j)
+    for (const ye of U)
       o.value.set(ye.name, ye);
     const z = y || n.allowedFieldIds;
     if (z && z.length > 0) {
       const ye = z, pe = /* @__PURE__ */ new Map();
-      for (const he of j)
+      for (const he of U)
         pe.set(he.name, he);
       const ne = [];
       for (const he of ye) {
         const Ie = pe.get(he);
         Ie && ne.push(Ie);
       }
-      j = ne;
+      U = ne;
     }
-    n.filter && (j = j.filter(n.filter)), t.value = j, i.value.clear();
-    for (const ye of j)
+    n.filter && (U = U.filter(n.filter)), t.value = U, i.value.clear();
+    for (const ye of U)
       i.value.set(ye.name, ye);
-    n.grouped && (a.value = Gs.groupFields(j));
+    n.grouped && (a.value = Gs.groupFields(U));
   };
   u();
-  const c = (y) => i.value.get(y), p = (y) => o.value.get(y), f = () => o.value, v = (y, j) => {
+  const c = (y) => i.value.get(y), p = (y) => o.value.get(y), f = () => o.value, v = (y, U) => {
     const z = i.value.get(y);
-    z && Object.assign(z, j);
+    z && Object.assign(z, U);
   }, I = (y) => {
-    const j = c(y);
-    return !(!j || j.hidden);
+    const U = c(y);
+    return !(!U || U.hidden);
   }, k = (y) => {
-    const j = c(y);
-    if (!j) return {};
+    const U = c(y);
+    if (!U) return {};
     const z = {};
-    return j.required && (z.required = !0), j.type === "number" && (j.min !== void 0 && (z.min = j.min), j.max !== void 0 && (z.max = j.max)), z;
+    return U.required && (z.required = !0), U.type === "number" && (U.min !== void 0 && (z.min = U.min), U.max !== void 0 && (z.max = U.max)), z;
   };
   return {
     fields: M(() => t.value),
@@ -7556,8 +7570,8 @@ function sm(e, n = {}) {
     regenerateFields: u
   };
 }
-function lm(e) {
-  const { stockType: n, materials: t = [], minDimension: a = 0 } = e, i = im(n), o = {
+function um(e) {
+  const { stockType: n, materials: t = [], minDimension: a = 0 } = e, i = sm(n), o = {
     // Add minimum dimensions for length/width
     l: {
       min: a,
@@ -7610,12 +7624,12 @@ function lm(e) {
     type: "enum",
     options: t.map((u) => ({ value: u.name, label: u.name })),
     defaultValue: t[0]?.name
-  }), e.orientationModel === 0 && (o.l = { ...o.l, label: "fields.long", placeholder: "fields.long" }, o.w = { ...o.w, label: "fields.short", placeholder: "fields.short" }), sm(i, {
+  }), e.orientationModel === 0 && (o.l = { ...o.l, label: "fields.long", placeholder: "fields.long" }, o.w = { ...o.w, label: "fields.short", placeholder: "fields.short" }), rm(i, {
     ...e,
     overrides: { ...o, ...e.overrides }
   });
 }
-const { progress: dt, reset: ui } = ql(), jo = "sc:inflight-job", rm = 2 * 3600 * 1e3;
+const { progress: dt, reset: ui } = Bl(), jo = "sc:inflight-job", cm = 2 * 3600 * 1e3;
 function Ws(e, n) {
   try {
     localStorage.setItem(jo, JSON.stringify({ jobId: e, socketId: n, queuedAt: Date.now() }));
@@ -7633,12 +7647,12 @@ function la() {
     const e = localStorage.getItem(jo);
     if (!e) return null;
     const n = JSON.parse(e);
-    return !n?.jobId || Date.now() - n.queuedAt > rm ? (pa(), null) : n;
+    return !n?.jobId || Date.now() - n.queuedAt > cm ? (pa(), null) : n;
   } catch {
     return null;
   }
 }
-function um(e) {
+function dm(e) {
   const n = "https://api.cutlistevo.com/", t = "https://api.cutlistevo.com/";
   let a, i = null;
   const o = /* @__PURE__ */ new Set([
@@ -7707,7 +7721,7 @@ function um(e) {
     const k = la(), y = i ?? k?.jobId;
     if (y) {
       try {
-        const j = k?.socketId ?? a?.id ?? "", z = j ? `?socketId=${encodeURIComponent(j)}` : "";
+        const U = k?.socketId ?? a?.id ?? "", z = U ? `?socketId=${encodeURIComponent(U)}` : "";
         navigator.sendBeacon?.(`${t}v3/job/${y}/cancel${z}`);
       } catch {
       }
@@ -7722,11 +7736,11 @@ function um(e) {
     cancel: I
   };
 }
-const cm = new Ro({});
+const fm = new Ro({});
 function zn(e) {
   return e != null && e !== !1 && e !== "";
 }
-function dm(e, n) {
+function pm(e, n) {
   if (e.grain) return String(e.grain);
   if (!n) return "";
   const t = e.orientationLock;
@@ -7744,7 +7758,7 @@ function Go(e, n) {
     // Basic properties
     material: e.material || e.selectedMaterial?.name || "",
     name: e.name || "",
-    grain: dm(e, n?.stockGrain),
+    grain: pm(e, n?.stockGrain),
     fullStock: !!e.fullStock,
     // Banded-side counts (the feasibility surface)
     bandedLongSides: c,
@@ -7791,7 +7805,7 @@ function Wo(e, n) {
   const a = t.startsWith("=") ? t.substring(1).trim() : t;
   if (!a) return !0;
   try {
-    return !!cm.evaluateExpression(a, n);
+    return !!fm.evaluateExpression(a, n);
   } catch (i) {
     return console.warn("[part-predicate] formula evaluation failed (passing fail-open):", { formula: e, err: i }), !0;
   }
@@ -7799,7 +7813,7 @@ function Wo(e, n) {
 const On = E({
   min: m().min(0).optional(),
   max: m().min(0).optional()
-}).optional(), fm = E({
+}).optional(), mm = E({
   // Location identifier (e.g., 'side.l1', 'face.a')
   location: l().min(1),
   // Dimension constraints for this location
@@ -7823,13 +7837,13 @@ const On = E({
   // Custom validation message (optional)
   message: l().optional(),
   // Location-specific rules (override type-level rules for specific locations)
-  locations: K(fm).optional()
-}), pm = E({
+  locations: K(mm).optional()
+}), gm = E({
   banding: so.optional(),
   finish: so.optional(),
   planing: so.optional()
 }).optional();
-function mm(e) {
+function hm(e) {
   return e.formula ? "" : Fo({
     dimensionName: No(e.dimension),
     constraint: e.constraint,
@@ -7837,7 +7851,7 @@ function mm(e) {
     value: e.value
   });
 }
-function gm(e, n, t) {
+function bm(e, n, t) {
   const a = n.charAt(0).toUpperCase() + n.slice(1);
   return e.formula ? `${a} does not meet the validation requirements` : Fo({
     dimensionName: No(e.dimension),
@@ -7848,7 +7862,7 @@ function gm(e, n, t) {
     location: e.location
   });
 }
-function hm(e, n, t) {
+function vm(e, n, t) {
   if (e?.locations?.length) {
     const a = e.locations.find((i) => i.location === n);
     if (a)
@@ -7861,8 +7875,8 @@ function hm(e, n, t) {
   }
   return { rule: e || {}, message: e?.message, source: "type" };
 }
-function bm(e, n, t, a, i) {
-  const { rule: o, message: u, source: c } = hm(n, t, a), p = [], f = (I, k, y) => {
+function ym(e, n, t, a, i) {
+  const { rule: o, message: u, source: c } = vm(n, t, a), p = [], f = (I, k, y) => {
     k == null || y === void 0 || (y.min !== void 0 && k < y.min && p.push({
       valid: !1,
       dimension: I,
@@ -7899,19 +7913,19 @@ function bm(e, n, t, a, i) {
 }
 const { addNotice: ra } = Oi();
 let lo = null;
-function vm() {
+function wm() {
   return lo || (lo = Pl()), lo;
 }
 function Ks(e) {
   return e.filter((n) => n?.l || n?.w);
 }
-function ym(e) {
+function km(e) {
   return !!e && "locations" in e && Array.isArray(e.locations);
 }
-async function wm(e) {
+async function Sm(e) {
   const n = e.t, t = [];
   try {
-    const { inputs: a, validateInputShapes: i, validateInputStock: o } = vm(), u = e.inputShapes ?? a.inputShapes.value, c = e.inputStock ?? a.inputStock.value, p = e.inputUserGroups ?? a.inputUserGroups?.value ?? [], f = Ks(u), v = Ks(c);
+    const { inputs: a, validateInputShapes: i, validateInputStock: o } = wm(), u = e.inputShapes ?? a.inputShapes.value, c = e.inputStock ?? a.inputStock.value, p = e.inputUserGroups ?? a.inputUserGroups?.value ?? [], f = Ks(u), v = Ks(c);
     f.forEach((O) => O.isNew = !1), v.forEach((O) => O.isNew = !1);
     let I;
     if (e.useInventory && e.selectedSaw)
@@ -7924,9 +7938,9 @@ async function wm(e) {
       const O = new da(I);
       t.push(...O.issues);
     }
-    const k = "__default", y = new Map((e.materials ?? []).map((O) => [O.id, O])), j = (O) => e.sawFor?.(O) ?? (O.materialId ? y.get(O.materialId)?.saw : void 0) ?? I, z = (O) => j(O)?.cutType === "nesting", ye = (O) => O.materialId && y.get(O.materialId)?.saw ? O.materialId : k, pe = [...f, ...v].some((O) => ye(O) !== k);
+    const k = "__default", y = new Map((e.materials ?? []).map((O) => [O.id, O])), U = (O) => e.sawFor?.(O) ?? (O.materialId ? y.get(O.materialId)?.saw : void 0) ?? I, z = (O) => U(O)?.cutType === "nesting", ye = (O) => O.materialId && y.get(O.materialId)?.saw ? O.materialId : k, pe = [...f, ...v].some((O) => ye(O) !== k);
     if (!e.isAdmin && !e.shared) {
-      const O = Si(f.filter((ie) => !z(ie))), W = Si(f.filter((ie) => z(ie))), q = e.maxRect ?? e.maxShapes ?? 1 / 0, $ = e.maxNesting ?? e.maxShapes ?? 1 / 0, P = q !== 1 / 0 && O > q, R = $ !== 1 / 0 && W > $;
+      const O = Si(f.filter((ie) => !z(ie))), G = Si(f.filter((ie) => z(ie))), B = e.maxRect ?? e.maxShapes ?? 1 / 0, $ = e.maxNesting ?? e.maxShapes ?? 1 / 0, P = B !== 1 / 0 && O > B, R = $ !== 1 / 0 && G > $;
       if (P || R)
         return ra({
           type: "error",
@@ -7934,8 +7948,8 @@ async function wm(e) {
           // Name the bucket(s) that tripped so a mixed job isn't left
           // guessing which count to reduce.
           additional: [
-            ...P ? [`Parts: ${O} / ${q}`] : [],
-            ...R ? [`Nesting parts: ${W} / ${$}`] : []
+            ...P ? [`Parts: ${O} / ${B}`] : [],
+            ...R ? [`Nesting parts: ${G} / ${$}`] : []
           ]
         }), e.onLimit?.(), { valid: !1, issues: t };
     }
@@ -7951,24 +7965,24 @@ async function wm(e) {
       }), { valid: !1, issues: t };
     if (e.materials?.length) {
       const O = new Set(
-        [...f, ...v].map((W) => W.materialId).filter((W) => !!W)
+        [...f, ...v].map((G) => G.materialId).filter((G) => !!G)
       );
-      for (const W of e.materials) {
-        if (!W.saw || !O.has(W.id)) continue;
-        const q = W.name || W.id;
+      for (const G of e.materials) {
+        if (!G.saw || !O.has(G.id)) continue;
+        const B = G.name || G.id;
         try {
-          const $ = new un(W.saw), P = [...$.validate(), ...$.warnings ?? []];
+          const $ = new un(G.saw), P = [...$.validate(), ...$.warnings ?? []];
           for (const R of P)
             t.push(new ht({
               category: ["saw"],
               type: R.type,
-              message: `Material "${q}": ${n(R.message)}`,
+              message: `Material "${B}": ${n(R.message)}`,
               shouldTranslate: !1
             }));
         } catch ($) {
           t.push(new ht({
             category: ["saw"],
-            message: `Material "${q}": invalid saw configuration — ${$?.message ?? "could not be parsed"}`,
+            message: `Material "${B}": invalid saw configuration — ${$?.message ?? "could not be parsed"}`,
             shouldTranslate: !1
           }));
         }
@@ -7976,9 +7990,9 @@ async function wm(e) {
     }
     const ne = (O) => O.outline;
     for (const O of f) {
-      const W = ne(O);
-      if (!(Array.isArray(W) && W.length >= 3)) continue;
-      const $ = j(O)?.cutType;
+      const G = ne(O);
+      if (!(Array.isArray(G) && G.length >= 3)) continue;
+      const $ = U(O)?.cutType;
       if (!$ || $ === "nesting") continue;
       const P = O.materialId ? y.get(O.materialId) : void 0;
       t.push(new ht({
@@ -7991,18 +8005,18 @@ async function wm(e) {
     if (!e.useInventory && e.materials) {
       const O = new Set(
         v.map((P) => P.materialId).filter((P) => !!P)
-      ), W = new Set(
+      ), G = new Set(
         v.map((P) => String(P.material ?? "").trim().toLowerCase()).filter((P) => !!P)
-      ), q = v.some((P) => !P.materialId || !y.get(P.materialId)?.saw), $ = /* @__PURE__ */ new Set();
+      ), B = v.some((P) => !P.materialId || !y.get(P.materialId)?.saw), $ = /* @__PURE__ */ new Set();
       for (const P of f) {
         const R = P.materialId || null;
         if (!R) {
-          q || $.add(null);
+          B || $.add(null);
           continue;
         }
         if (O.has(R)) continue;
         const ie = (y.get(R)?.name || String(P.material ?? "")).trim().toLowerCase();
-        ie && W.has(ie) || $.add(R);
+        ie && G.has(ie) || $.add(R);
       }
       for (const P of $) {
         const R = P ? y.get(P)?.name || "this material" : null;
@@ -8014,37 +8028,37 @@ async function wm(e) {
       }
     }
     if (pe) {
-      u.forEach((q) => {
-        q.issues.length = 0;
-      }), c.forEach((q) => {
-        q.issues = [];
+      u.forEach((B) => {
+        B.issues.length = 0;
+      }), c.forEach((B) => {
+        B.issues = [];
       });
-      const O = /* @__PURE__ */ new Map(), W = (q) => {
-        const $ = ye(q);
+      const O = /* @__PURE__ */ new Map(), G = (B) => {
+        const $ = ye(B);
         let P = O.get($);
         if (!P) {
-          const R = $ === k ? I : j(q);
+          const R = $ === k ? I : U(B);
           P = { saw: R, inputSaw: new un(R), shapes: [], stock: [] }, O.set($, P);
         }
         return P;
       };
-      f.forEach((q) => W(q).shapes.push(q)), v.forEach((q) => W(q).stock.push(q));
-      for (const q of O.values()) {
-        for (const P of q.shapes)
+      f.forEach((B) => G(B).shapes.push(B)), v.forEach((B) => G(B).stock.push(B));
+      for (const B of O.values()) {
+        for (const P of B.shapes)
           P.validate({
-            inputStockList: q.stock,
+            inputStockList: B.stock,
             index: f.indexOf(P),
-            stockType: q.saw.stockType ?? null,
+            stockType: B.saw.stockType ?? null,
             partTrim: 0,
             useInventory: e.useInventory ?? !1,
-            saw: q.inputSaw
+            saw: B.inputSaw
           });
-        if (q.shapes.length && dl(q.shapes, q.stock, q.inputSaw), !e.useInventory)
-          for (const P of q.stock)
-            P.validate({ saw: q.saw }, v.indexOf(P));
-        const $ = Number(q.saw?.bladeWidth);
-        if (Number.isFinite($) && $ > 0 && q.shapes.length) {
-          const P = q.shapes.map((R) => Math.min(Number(R.l), Number(R.w))).filter((R) => Number.isFinite(R) && R > 0).sort((R, ie) => R - ie);
+        if (B.shapes.length && dl(B.shapes, B.stock, B.inputSaw), !e.useInventory)
+          for (const P of B.stock)
+            P.validate({ saw: B.saw }, v.indexOf(P));
+        const $ = Number(B.saw?.bladeWidth);
+        if (Number.isFinite($) && $ > 0 && B.shapes.length) {
+          const P = B.shapes.map((R) => Math.min(Number(R.l), Number(R.w))).filter((R) => Number.isFinite(R) && R > 0).sort((R, ie) => R - ie);
           if (P.length) {
             const R = P[Math.floor(P.length / 2)];
             $ / R > Il && t.push(new ht({
@@ -8056,7 +8070,7 @@ async function wm(e) {
           }
         }
       }
-      t.push(...f.flatMap((q) => q.issues)), t.push(...v.flatMap((q) => q.issues)), !e.useInventory && !v.some((q) => Number(q.q) > 0 || q.autoAdd) && t.push(new ht({
+      t.push(...f.flatMap((B) => B.issues)), t.push(...v.flatMap((B) => B.issues)), !e.useInventory && !v.some((B) => Number(B.q) > 0 || B.autoAdd) && t.push(new ht({
         category: ["stock"],
         message: "errors.validation.no_stock"
       }));
@@ -8068,8 +8082,8 @@ async function wm(e) {
         inputShapesOverride: f
       });
       if (t.push(...O), !e.useInventory) {
-        const W = o(I);
-        t.push(...W);
+        const G = o(I);
+        t.push(...G);
       }
     }
     if (e.useInventory && e.materialStore)
@@ -8080,25 +8094,25 @@ async function wm(e) {
           message: "errors.validation.business.no_material"
         }));
     if (p.length > 0) {
-      p.forEach((W) => W.populateParentID(f));
+      p.forEach((G) => G.populateParentID(f));
       const O = Jc(p, f);
       t.push(...O);
     }
-    await Sm(f, e, t);
+    await Im(f, e, t);
     const he = mo(t);
     if (he.length > 0) {
       const O = {
-        saw: he.filter((W) => W.category?.includes("saw")),
-        stock: he.filter((W) => W.category?.includes("stock")),
-        part: he.filter((W) => W.category?.includes("part") && !W.category?.includes("extras")),
-        extras: he.filter((W) => W.category?.includes("extras")),
-        group: he.filter((W) => W.category?.includes("group"))
+        saw: he.filter((G) => G.category?.includes("saw")),
+        stock: he.filter((G) => G.category?.includes("stock")),
+        part: he.filter((G) => G.category?.includes("part") && !G.category?.includes("extras")),
+        extras: he.filter((G) => G.category?.includes("extras")),
+        group: he.filter((G) => G.category?.includes("group"))
       };
-      for (const [W, q] of Object.entries(O))
-        q.length > 0 && ra({
+      for (const [G, B] of Object.entries(O))
+        B.length > 0 && ra({
           type: "error",
-          message: n("errors.validation.inputs_issue", { 0: W }),
-          additional: q.map(($) => n($.message))
+          message: n("errors.validation.inputs_issue", { 0: G }),
+          additional: B.map(($) => n($.message))
         });
       return { valid: !1, issues: t };
     }
@@ -8129,7 +8143,7 @@ async function wm(e) {
     }), { valid: !1, issues: t };
   }
 }
-function km(e, n) {
+function xm(e, n) {
   const t = [], a = e.extras;
   if (!a) return t;
   if (n === "banding" && a.banding?.sides)
@@ -8148,7 +8162,7 @@ function km(e, n) {
   }
   return t;
 }
-async function Sm(e, n, t) {
+async function Im(e, n, t) {
   if (!n.findExtrasPrice)
     return;
   const a = [
@@ -8160,15 +8174,15 @@ async function Sm(e, n, t) {
     for (const { type: o, pricing: u } of a) {
       const c = n.getShapeExtrasPricing?.(i, o) ?? u;
       if (n.extrasValidationRules && tc.hasExtras(i, o)) {
-        const I = n.extrasValidationRules?.[o], k = n.extrasLocationGroups?.[o], y = ym(I) && I.locations.length > 0, j = k?.some((z) => z.rules);
-        if (y || j) {
-          const z = km(i, o), ye = (k || []).map((he) => ({
+        const I = n.extrasValidationRules?.[o], k = n.extrasLocationGroups?.[o], y = km(I) && I.locations.length > 0, U = k?.some((z) => z.rules);
+        if (y || U) {
+          const z = xm(i, o), ye = (k || []).map((he) => ({
             id: he.id,
             locations: he.locations,
             rules: he.rules
           })), pe = I || {}, ne = /* @__PURE__ */ new Set();
           for (const he of z) {
-            const Ie = bm(
+            const Ie = ym(
               i,
               pe,
               he,
@@ -8188,21 +8202,21 @@ async function Sm(e, n, t) {
                 const C = new ht({
                   item: i,
                   category: ["part", "extras"],
-                  message: Ls(Ie.violations.map(mm), Ie.message),
+                  message: Ls(Ie.violations.map(hm), Ie.message),
                   field: [["extras", o, he]],
                   shouldTranslate: !1
                 });
                 t.push(C);
               } else
                 Ie.violations.forEach((C) => {
-                  const O = gm(C, o), W = new ht({
+                  const O = bm(C, o), G = new ht({
                     item: i,
                     category: ["part", "extras"],
                     message: O,
                     field: [["extras", o, he]],
                     shouldTranslate: !1
                   });
-                  t.push(W);
+                  t.push(G);
                 });
             }
           }
@@ -8242,29 +8256,29 @@ async function Sm(e, n, t) {
       });
     }
 }
-const xm = ["decor", "width", "thickness", "boardThickness"];
-new Set(xm);
-const Im = ["banding", "finish", "planing", "machining"], Pm = /* @__PURE__ */ new Set(["st", "p", "mm", "mb", "tm", "sm", "pm", "pa", "li", "ro", "r2"]), Cm = 15;
+const Pm = ["decor", "width", "thickness", "boardThickness"];
+new Set(Pm);
+const Cm = ["banding", "finish", "planing", "machining"], Lm = /* @__PURE__ */ new Set(["st", "p", "mm", "mb", "tm", "sm", "pm", "pa", "li", "ro", "r2"]), Tm = 15;
 function Io(e) {
   return e.trim().toLowerCase().split(/[\s_-]+/).filter(Boolean);
 }
-function Lm(e) {
+function Em(e) {
   return /[a-z]/.test(e) && /\d/.test(e);
 }
 function Hs(e) {
-  return Io(e).filter((n) => !Pm.has(n) && n.length > 1);
+  return Io(e).filter((n) => !Lm.has(n) && n.length > 1);
 }
-function Tm(e, n) {
+function Om(e, n) {
   let t = 0;
   const a = Math.min(e.length, n.length);
   for (; t < a && e[t] === n[t]; ) t++;
   return t;
 }
-function Em(e) {
+function Am(e) {
   return e ? typeof e == "string" ? { name: e } : e : {};
 }
-function Rv(e, n) {
-  const t = Em(n);
+function qv(e, n) {
+  const t = Am(n);
   if (!t.name && !t.code && !t.material && !t.description || e.decors.length === 0) return null;
   if (t.name) {
     const p = t.name.trim().toLowerCase();
@@ -8284,24 +8298,24 @@ function Rv(e, n) {
     let v = 0;
     const I = [];
     if (t.name) {
-      const y = t.name.trim().toLowerCase(), j = p.value.toLowerCase();
-      y && (y.includes(j) || j.includes(y)) && (v += 200, I.push("name-substring"));
+      const y = t.name.trim().toLowerCase(), U = p.value.toLowerCase();
+      y && (y.includes(U) || U.includes(y)) && (v += 200, I.push("name-substring"));
     }
     let k = 0;
     for (const y of f)
-      a.has(y) && (v += Lm(y) ? 20 : 5, k++);
+      a.has(y) && (v += Em(y) ? 20 : 5, k++);
     if (k > 0 && I.push("tokens"), t.color && p.color && t.color.trim().toLowerCase() === p.color.trim().toLowerCase() && (v += 30, I.push("color")), i.length > 0) {
       let y = 0;
-      for (const j of e.rows) {
-        if ((j.decor?.name ?? "") !== p.value) continue;
-        const z = Tm(i, Io(j.code));
+      for (const U of e.rows) {
+        if ((U.decor?.name ?? "") !== p.value) continue;
+        const z = Om(i, Io(U.code));
         z > y && (y = z);
       }
       y >= 2 && (v += y * 15, I.push("code-prefix"));
     }
     v > u && (u = v, o = p, c = I);
   }
-  return !o || u < Cm ? null : { value: o.value, score: u, matchedOn: c };
+  return !o || u < Tm ? null : { value: o.value, score: u, matchedOn: c };
 }
 const ka = {
   // ============================================================
@@ -8880,19 +8894,19 @@ const ka = {
     libraryOverridable: !0,
     importable: !1
   }
-}, Ul = Object.entries(ka).filter(([, e]) => e.inheritable).map(([e]) => e), Om = Ul.filter((e) => ka[e].storeDefault), Am = Object.fromEntries(
-  Om.map((e) => [e, ka[e].storeDefault])
+}, Ul = Object.entries(ka).filter(([, e]) => e.inheritable).map(([e]) => e), Fm = Ul.filter((e) => ka[e].storeDefault), Nm = Object.fromEntries(
+  Fm.map((e) => [e, ka[e].storeDefault])
 );
 new Set(
-  Object.values(Am).map((e) => e.split(".")[0])
+  Object.values(Nm).map((e) => e.split(".")[0])
 );
 new Set(
   Ul.filter((e) => ka[e].blankIsValue)
 );
 Object.entries(ka).filter(([, e]) => e.queryable && Object.values(e.queryable).some(Boolean)).map(([e]) => e);
-const Fm = Object.entries(ka).filter(([, e]) => e.libraryOverridable).map(([e]) => e);
-new Set(Fm);
-const Nm = [
+const Mm = Object.entries(ka).filter(([, e]) => e.libraryOverridable).map(([e]) => e);
+new Set(Mm);
+const _m = [
   "name",
   "code",
   "material",
@@ -8909,16 +8923,16 @@ const Nm = [
   "discount",
   "weight"
 ];
-new Set(Nm);
-const Mm = Im, _m = (e) => e.charAt(0).toUpperCase() + e.slice(1), Dm = Mm.map((e) => ({
+new Set(_m);
+const Dm = Cm, $m = (e) => e.charAt(0).toUpperCase() + e.slice(1), Rm = Dm.map((e) => ({
   key: `extras.${e}`,
-  label: _m(e),
+  label: $m(e),
   extrasType: e
 }));
-new Set(Dm.map((e) => e.key));
-const $m = 4;
+new Set(Rm.map((e) => e.key));
+const Vm = 4;
 Array.from(
-  { length: $m },
+  { length: Vm },
   (e, n) => n + 1
 );
 function jl(e) {
@@ -8931,16 +8945,16 @@ function Po(e) {
   const [t, a] = n;
   return !Number.isFinite(t) || !Number.isFinite(a) || t <= 0 || a <= 0 ? null : { base: t, double: a };
 }
-const Rm = "bondedLayers";
+const qm = "bondedLayers";
 function ma(e) {
   const n = e?.customData?.bondedThickness;
   return Po(n) ? n : jl(e?.t) && Po(e?.t) ? e.t : null;
 }
-function Vm(e) {
+function Bm(e) {
   const n = Po(ma(e));
   return n ? n.base : null;
 }
-function Bm(e, n, t, a = (i) => Number(i)) {
+function Um(e, n, t, a = (i) => Number(i)) {
   if (!(!n.length || !t.length))
     for (const i of e) {
       if (i.t === void 0 || i.t === null || i.t === "") continue;
@@ -8951,7 +8965,7 @@ function Bm(e, n, t, a = (i) => Number(i)) {
       const p = Math.min(...c.map((f) => a(n[f])));
       if (o > p) {
         const f = o / p;
-        i.q = a(i.q) * f, i.notes = `Bond to form ${o}`, i.t = p, i.customData = { ...i.customData ?? {}, [Rm]: f };
+        i.q = a(i.q) * f, i.notes = `Bond to form ${o}`, i.t = p, i.customData = { ...i.customData ?? {}, [qm]: f };
       }
     }
 }
@@ -8986,7 +9000,7 @@ const Gl = {
   productNumber: ["ptx", "mayer-may"],
   // job-level — PTX JOBS.CUSTOMER; no Mayer MA-record home yet.
   customer: ["ptx"]
-}, qm = [
+}, jm = [
   "barcode1",
   "barcode2",
   "order",
@@ -9008,7 +9022,7 @@ const Gl = {
   "productNumber"
 ], Wl = [
   "customer"
-], Um = "label", Ko = [
+], Gm = "label", Ko = [
   {
     id: "zipcodebase",
     label: "Zipcodebase (worldwide, your own API key)",
@@ -9023,7 +9037,7 @@ const Gl = {
     needsApiKey: !1,
     countries: ["NL", "BE"]
   }
-], jm = Ko.map((e) => e.id), Gm = Ko.map((e) => ({ value: e.id, label: e.label })), Kl = Ge([
+], Wm = Ko.map((e) => e.id), Km = Ko.map((e) => ({ value: e.id, label: e.label })), Kl = Ge([
   "full_stock",
   "part_area",
   "cut_length",
@@ -9098,7 +9112,7 @@ E({
     order: 8
   })
 });
-const Wm = E({
+const Hm = E({
   button: T(l().nullish().default("#0e7fa6"), {
     label: "Button Color",
     info: "Primary button background color",
@@ -9167,17 +9181,17 @@ E({
     info: "Shown when someone shares a link to your shop. Use 1200 × 630 pixels.",
     order: 3
   }),
-  colors: Wm.nullish(),
+  colors: Hm.nullish(),
   // Stored on every live store; no admin form control here.
   showCredit: Y().nullish()
 });
-const Km = Ge(["none", "flat", "per_sheet"]), Ho = Ge(["metric", "imperial"]), Hm = Ge(["percentage", "free", "fixed"]), zm = Ge(["vat", "gst", "sales_tax", "none"]), Xm = Ge(["exclusive", "inclusive"]), Zm = E({
+const zm = Ge(["none", "flat", "per_sheet"]), Ho = Ge(["metric", "imperial"]), Xm = Ge(["percentage", "free", "fixed"]), Zm = Ge(["vat", "gst", "sales_tax", "none"]), Jm = Ge(["exclusive", "inclusive"]), Ym = E({
   enabled: T(Oe(!1), {
     label: "Enable Tax",
     info: "Apply tax to orders",
     order: 1
   }),
-  type: T(zm.default("vat"), {
+  type: T(Zm.default("vat"), {
     label: "Tax Type",
     info: "Type of tax to apply",
     options: [
@@ -9196,7 +9210,7 @@ const Km = Ge(["none", "flat", "per_sheet"]), Ho = Ge(["metric", "imperial"]), H
     max: 100,
     order: 3
   }),
-  display: T(Xm.default("exclusive"), {
+  display: T(Jm.default("exclusive"), {
     label: "Price Display",
     info: "How prices are displayed to customers",
     options: [
@@ -9276,7 +9290,7 @@ E({
     placeholder: "e.g. usedFraction > 0.5 ? 150 : 100",
     order: 4.5
   }),
-  surchargeType: T(Km.default("none"), {
+  surchargeType: T(zm.default("none"), {
     label: "Surcharge Type",
     info: "Type of additional surcharge to apply",
     options: [
@@ -9307,7 +9321,7 @@ E({
     info: "Minimum width for sellable offcuts",
     order: 9
   }),
-  offcutPricingMode: T(Hm.default("percentage"), {
+  offcutPricingMode: T(Xm.default("percentage"), {
     label: "Offcut Pricing Mode",
     info: "How to calculate the price for sellable offcuts",
     options: [
@@ -9366,11 +9380,11 @@ E({
     ],
     order: 18
   }),
-  tax: Zm.nullish(),
+  tax: Ym.nullish(),
   // Legacy key still present on three live stores (the unit system now lives in options).
   unitSystem: Ho.nullish()
 });
-const Jm = Ge(["km", "miles"]), Ym = Ge(["kg", "lbs"]), Qm = [
+const Qm = Ge(["km", "miles"]), eg = Ge(["kg", "lbs"]), tg = [
   { value: "", label: "Select region..." },
   { value: "US", label: "United States" },
   { value: "CA", label: "Canada" },
@@ -9406,7 +9420,7 @@ const Jm = Ge(["km", "miles"]), Ym = Ge(["kg", "lbs"]), Qm = [
   { value: "MX", label: "Mexico" },
   { value: "ZA", label: "South Africa" },
   { value: "IN", label: "India" }
-], eg = Ge(jm);
+], ng = Ge(Wm);
 E({
   enabled: T(Oe(!1), {
     label: "Enable Shipping",
@@ -9422,10 +9436,10 @@ E({
   originCountry: T(l().nullish(), {
     label: "Origin Country",
     info: "Your shipping origin country",
-    options: Qm,
+    options: tg,
     order: 3
   }),
-  distanceUnit: T(Jm.default("km"), {
+  distanceUnit: T(Qm.default("km"), {
     label: "Distance Unit",
     info: "Unit for distance calculations",
     options: [
@@ -9434,7 +9448,7 @@ E({
     ],
     order: 4
   }),
-  weightUnit: T(Ym.default("kg"), {
+  weightUnit: T(eg.default("kg"), {
     label: "Weight Unit",
     info: "Unit for weight calculations",
     options: [
@@ -9460,10 +9474,10 @@ E({
     order: 8
   }),
   // Absent = the manifest's default (what every store had before the choice existed).
-  distanceProvider: T(eg.nullish(), {
+  distanceProvider: T(ng.nullish(), {
     label: "Distance Lookup",
     info: "Which service turns postcodes into distances for distance-priced shipping. " + Ko.map((e) => `${e.label.split(" (")[0]}: ${e.info}`).join(" "),
-    options: Gm,
+    options: Km,
     order: 9
   }),
   // Server-managed (stored encrypted by the shipping route); no admin form control.
@@ -9473,7 +9487,7 @@ const Hl = Ge(["decimal", "fraction"]), Xs = je([
   ut(0),
   ut(1),
   ut(2)
-]), tg = E({
+]), ag = E({
   locale: T(l().default("en-US"), {
     label: "Locale",
     info: "Language and region for formatting",
@@ -9688,7 +9702,7 @@ const Hl = Ge(["decimal", "fraction"]), Xs = je([
   imageUpload: Oe(!1),
   diagramNav: Oe(!1)
 });
-tg.extend({
+ag.extend({
   enable: zl.nullish()
 });
 E({
@@ -9742,7 +9756,7 @@ E({
     order: 4
   })
 });
-const ng = Ge(["postmark", "gmail"]), ag = E({
+const ig = Ge(["postmark", "gmail"]), og = E({
   pending: T(Oe(!1), {
     label: "Status: Pending",
     info: 'Notify the customer when the order is set to "pending"',
@@ -9768,7 +9782,7 @@ const ng = Ge(["postmark", "gmail"]), ag = E({
     info: "Notify the customer when the order is cancelled",
     order: 5
   })
-}), ig = E({
+}), sg = E({
   orderPlaced: T(Oe(!0), {
     label: "Order Placed",
     info: "Send the customer a confirmation when an order is placed (recommended)",
@@ -9789,7 +9803,7 @@ const ng = Ge(["postmark", "gmail"]), ag = E({
     info: "Notify the customer when a refund is issued",
     order: 4
   }),
-  statusChanges: ag.default({
+  statusChanges: og.default({
     pending: !1,
     cut: !1,
     complete: !0,
@@ -9803,7 +9817,7 @@ E({
     info: "Enable email notifications for orders",
     order: 1
   }),
-  provider: T(ng.default("postmark"), {
+  provider: T(ig.default("postmark"), {
     label: "Email Provider",
     info: "Select your email service provider",
     options: [
@@ -9854,7 +9868,7 @@ E({
     info: "Display name for the sender",
     order: 8
   }),
-  notifications: ig.default({
+  notifications: sg.default({
     orderPlaced: !0,
     companyOrderNotification: !0,
     quoteSent: !0,
@@ -9868,7 +9882,7 @@ E({
     }
   })
 });
-const Xl = Ge(["select", "multiselect", "range", "boolean", "search"]), Zl = Ge(["grid", "list"]), Jl = Ge(["asc", "desc"]), og = E({
+const Xl = Ge(["select", "multiselect", "range", "boolean", "search"]), Zl = Ge(["grid", "list"]), Jl = Ge(["asc", "desc"]), lg = E({
   field: T(l(), {
     label: "Field",
     info: "Property name to filter on (e.g., material, t, cost, color)",
@@ -9932,7 +9946,7 @@ const Xl = Ge(["select", "multiselect", "range", "boolean", "search"]), Zl = Ge(
     // a bare z.unknown() key is REQUIRED since Zod 4.4
   })).nullish(),
   collapsible: Oe(!0)
-}), sg = E({
+}), rg = E({
   field: T(l().default("cost"), {
     label: "Sort Field",
     info: "Default field to sort by",
@@ -9949,9 +9963,9 @@ const Xl = Ge(["select", "multiselect", "range", "boolean", "search"]), Zl = Ge(
   }),
   label: l().nullish()
 }), Va = E({
-  availableFilters: K(og).default([]),
+  availableFilters: K(lg).default([]),
   sortOptions: K(l()).default(["cost", "material", "t"]),
-  defaultSort: sg.default({ field: "cost", order: "asc" }),
+  defaultSort: rg.default({ field: "cost", order: "asc" }),
   displayMode: T(Zl.default("grid"), {
     label: "Display Mode",
     info: "Default display mode for stock items",
@@ -10009,11 +10023,11 @@ const Xl = Ge(["select", "multiselect", "range", "boolean", "search"]), Zl = Ge(
   }),
   // Present on live stores; the storefront reads it. No admin control.
   mode: l().nullish()
-}), lg = () => Va.parse({});
+}), ug = () => Va.parse({});
 E({
   // The default IS the section's own defaults — a hand-written literal drifts the moment a key
   // gains a default (zod v4 types `.default()` against the OUTPUT, so it also stopped compiling).
-  config: Va.default(lg),
+  config: Va.default(ug),
   // Present on live stores alongside `config`.
   enabled: Y().nullish(),
   serverMode: Y().nullish()
@@ -10054,7 +10068,7 @@ const Zs = E({
     min: 0,
     order: 2
   })
-}).nullish(), rg = E({
+}).nullish(), cg = E({
   primaryMin: T(m().min(0).nullish(), {
     label: "Primary Min",
     info: "At least one side must be ≥ this value",
@@ -10076,7 +10090,7 @@ E({
   }),
   longSide: Zs,
   shortSide: Zs,
-  crossDimensionalRule: rg.nullish(),
+  crossDimensionalRule: cg.nullish(),
   formula: T(l().nullish(), {
     label: "Validation Formula",
     placeholder: "(l * w) > 100",
@@ -10090,7 +10104,7 @@ E({
     order: 2
   })
 });
-const ug = Ge(["string", "float", "integer", "select", "checkbox"]);
+const dg = Ge(["string", "float", "integer", "select", "checkbox"]);
 E({
   // `required: true` is the form hint; a freshly added row autosaves with '' before it is typed.
   id: T(l(), {
@@ -10107,7 +10121,7 @@ E({
     required: !0,
     order: 2
   }),
-  type: T(ug.default("string"), {
+  type: T(dg.default("string"), {
     label: "Field Type",
     info: "Type of input control",
     options: [
@@ -10161,7 +10175,7 @@ E({
     order: 1
   })
 });
-const cg = E({
+const fg = E({
   id: T(l(), {
     label: "Rule ID",
     info: "Unique identifier for this rule",
@@ -10200,7 +10214,7 @@ E({
     info: "Enable formula-based validation rules for parts",
     order: 1
   }),
-  rules: K(cg).default([])
+  rules: K(fg).default([])
 });
 E({
   enabled: T(Oe(!1), {
@@ -10241,7 +10255,7 @@ E({
   platformGoogleSiteVerification: l().nullish()
 });
 l().nullish(), l().nullish(), m().nonnegative().nullish(), m().nonnegative().nullish();
-const dg = E({
+const pg = E({
   longSide: On,
   shortSide: On,
   t: On,
@@ -10263,20 +10277,20 @@ const dg = E({
   hideIndividualLocations: Y().optional().default(!1),
   // Validation rules that apply when using this group
   // These rules apply when any location in the group is selected
-  rules: dg
-}), fg = E({
+  rules: pg
+}), mg = E({
   banding: K(vi).optional(),
   finish: K(vi).optional(),
   planing: K(vi).optional()
-}).optional(), pg = Ge(["decimal", "fraction"]), mg = Ge(["metric", "imperial"]), et = (e) => e ?? void 0, Bn = (e) => {
+}).optional(), gg = Ge(["decimal", "fraction"]), hg = Ge(["metric", "imperial"]), et = (e) => e ?? void 0, qn = (e) => {
   if (e == null) return;
   if (typeof e != "string" || e.trim() === "") return e;
   const n = Number(e);
   return Number.isFinite(n) ? n : e;
-}, gg = (e) => {
+}, bg = (e) => {
   if (e != null)
     return typeof e == "string" ? e.split(",").map((n) => n.trim()).filter(Boolean) : e;
-}, Js = 50, hg = Re(
+}, Js = 50, vg = Re(
   // A bare string is the common case — `labelFields: [ 'room', 'order' ]`.
   (e) => typeof e == "string" ? { id: e } : e,
   E({
@@ -10286,11 +10300,11 @@ const dg = E({
     ),
     label: Re(et, l().optional())
   })
-), bg = Ge(lc), Ys = Re(Bn, je([
+), yg = Ge(lc), Ys = Re(qn, je([
   ut(0),
   ut(1),
   ut(2)
-]).catch(0)), vg = E({
+]).catch(0)), wg = E({
   // Base diagram colors (these would come from @FE/diagram/main).
   // Stored nulls clear to "unset" — see the read-side leniency note above.
   partA: Re(et, l().optional()),
@@ -10310,28 +10324,28 @@ const dg = E({
   // wholly-falsy-colors backfill exactly.
   button: Re(et, l().default("#0e7fa6")),
   buttonText: Re(et, l().default("#ffffff"))
-}), yg = E({
+}), kg = E({
   // Localization
   locale: Re(et, l().default("en-US")),
   currency: Re(et, l().default("USD")),
-  apiVersion: Re(Bn, m().min(2).default(3)),
+  apiVersion: Re(qn, m().min(2).default(3)),
   // Unit system (metric or imperial)
-  unitSystem: Re(et, mg.default("metric")),
+  unitSystem: Re(et, hg.default("metric")),
   // Number formatting
-  numberFormat: Re(et, pg.default("decimal")),
-  decimalPlaces: Re(Bn, m().min(0).max(10).default(2)),
-  fractionRoundTo: Re(Bn, m().default(0)),
+  numberFormat: Re(et, gg.default("decimal")),
+  decimalPlaces: Re(qn, m().min(0).max(10).default(2)),
+  fractionRoundTo: Re(qn, m().default(0)),
   // Stock configuration
-  stockSelection: Re(et, bg.optional()),
+  stockSelection: Re(et, yg.optional()),
   stockGrain: Re(et, Ei.optional()),
   // Part configuration
   minSpacing: Re(et, ml.optional()),
-  maxParts: Re(Bn, m().min(0).default(0)),
+  maxParts: Re(qn, m().min(0).default(0)),
   orientationModel: Ys.default(0),
   resultOrientationModel: Ys.default(0),
-  minDimension: Re(Bn, m().min(0).default(0)),
-  partTrim: Re(Bn, m().min(0).optional()),
-  partsPerPage: Re(Bn, m().min(1).default(10)),
+  minDimension: Re(qn, m().min(0).default(0)),
+  partTrim: Re(qn, m().min(0).optional()),
+  partsPerPage: Re(qn, m().min(1).default(10)),
   // UI configuration
   debug: Re(et, Y().default(!1)),
   enable: Re(et, zl.default({
@@ -10357,15 +10371,15 @@ const dg = E({
     projectReference: !1,
     debug: !1
   })),
-  colors: Re(et, vg.default({
+  colors: Re(et, wg.default({
     button: "#0e7fa6",
     buttonText: "#ffffff"
   })),
   // Custom fields
   customFields: Re(et, K(Le()).optional()),
-  fieldOrder: Re(gg, K(l()).optional()),
+  fieldOrder: Re(bg, K(l()).optional()),
   // Saw label-printer fields offered as per-part columns
-  labelFields: Re(et, K(hg).optional()),
+  labelFields: Re(et, K(vg).optional()),
   /**
    * JOB-level saw label-printer fields — the host sets these, the customer
    * never types them, so they belong here rather than in `labelFields` (which
@@ -10379,9 +10393,9 @@ const dg = E({
   finishLocations: Re(et, K(zi).optional()),
   planingLocations: Re(et, K(zi).optional()),
   // Extras location groups
-  extrasLocationGroups: Re(et, fg),
+  extrasLocationGroups: Re(et, mg),
   // Extras validation rules
-  extrasValidationRules: Re(et, pm),
+  extrasValidationRules: Re(et, gm),
   /**
    * Store-wide "customers may buy whole/uncut sheets"
    * (`stockFilter.config.allowFullStockPurchase`), shipped to the calculator
@@ -10392,7 +10406,7 @@ const dg = E({
 }), Oa = E({
   min: m().min(0).nullable().optional(),
   max: m().min(0).nullable().optional()
-}).nullable().optional(), wg = E({
+}).nullable().optional(), Sg = E({
   // Master toggle for the feature. Server gates on this; consumers don't need to.
   // The write contract stores `flag( false )` = `boolean().nullish()` — a cleared
   // admin toggle is `null` and must read as unset (consumers use `=== true` /
@@ -10421,7 +10435,7 @@ const dg = E({
   // Custom validation message (optional)
   message: l().nullable().optional()
 });
-function kg(e, n, t) {
+function xg(e, n, t) {
   const a = [], i = e.l || 0, o = e.w || 0, u = e.longSide ?? Math.max(i, o), c = e.shortSide ?? Math.min(i, o), p = (f, v, I) => {
     I != null && (I.min !== void 0 && I.min !== null && v < I.min && a.push({
       valid: !1,
@@ -10440,8 +10454,8 @@ function kg(e, n, t) {
   if (p("longSide", u, n.longSide), p("shortSide", c, n.shortSide), p("longSide", i, n.l), p("shortSide", o, n.w), p("t", Number(e.t) || 0, n.t), n.crossDimensionalRule) {
     const { primaryMin: f, secondaryMin: v } = n.crossDimensionalRule, I = e.l || 0, k = e.w || 0;
     if (f != null && v != null) {
-      const y = I >= f && k >= v, j = k >= f && I >= v;
-      !y && !j && a.push({
+      const y = I >= f && k >= v, U = k >= f && I >= v;
+      !y && !U && a.push({
         valid: !1,
         dimension: "crossDimensional",
         constraint: "crossDimensional",
@@ -10461,7 +10475,7 @@ function kg(e, n, t) {
     violations: a
   };
 }
-function Sg(e) {
+function Ig(e) {
   if (e.message)
     return e.message;
   if (e.constraint === "crossDimensional")
@@ -10475,15 +10489,15 @@ function Sg(e) {
     subject: "Part"
   });
 }
-const xg = xe(
+const Pg = xe(
   l(),
   m().min(0)
-).default({}), Ig = E({
+).default({}), Cg = E({
   banding: l().optional(),
   finish: l().optional(),
   planing: l().optional(),
   machining: l().optional()
-}).optional(), Pg = E({
+}).optional(), Lg = E({
   name: l().trim().min(1),
   db_id: l().optional(),
   code: l().optional(),
@@ -10526,7 +10540,7 @@ const xg = xe(
     l: m(),
     w: m()
   })).optional(),
-  extras: Ig,
+  extras: Cg,
   fullSizeOnly: Y().optional()
 }), ro = E({
   labels: K(l()).default([]),
@@ -10588,7 +10602,7 @@ E({
   warnings: K(l())
 });
 E({
-  pricing: xg,
+  pricing: Pg,
   labels: K(l()),
   options: K(K(l())),
   // Simplified to string arrays only
@@ -10618,12 +10632,12 @@ const ci = E({
     thicknesses: K(m()).optional(),
     price: m()
   })).optional()
-}), Cg = E({
+}), Tg = E({
   banding: ci.optional(),
   finish: ci.optional(),
   planing: ci.optional(),
   machining: ci.optional()
-}).optional(), Lg = E({
+}).optional(), Eg = E({
   enabled: Y(),
   price: m(),
   description: l().optional(),
@@ -10635,9 +10649,9 @@ const ci = E({
 }), Ql = E({
   label: l(),
   url: l().url()
-}), Tg = Ge(["row", "material", "entry", "category"]);
+}), Og = Ge(["row", "material", "entry", "category"]);
 Ql.extend({
-  origin: Tg
+  origin: Og
 });
 E({
   name: l(),
@@ -10646,9 +10660,9 @@ E({
   description: l().nullish(),
   categoryDescription: l().nullish()
 }).strict();
-const Eg = Ge(["own", "library"]);
+const Ag = Ge(["own", "library"]);
 E({
-  source: Eg,
+  source: Ag,
   catalogue: E({
     key: l(),
     displayName: l()
@@ -10664,9 +10678,9 @@ E({
   allowFullStockPurchase: Y(),
   materialPagesIndexable: Y()
 }).strict();
-const Og = Ge(["unlimited", "in_stock", "out_of_stock"]);
+const Fg = Ge(["unlimited", "in_stock", "out_of_stock"]);
 E({
-  status: Og,
+  status: Fg,
   totalQuantity: m().int().nonnegative().nullish(),
   offcutCount: m().int().nonnegative().nullish()
 }).strict();
@@ -10683,7 +10697,7 @@ E({
 Yl.extend({
   quantity: m().int().min(1).default(1)
 });
-const Ag = E({
+const Ng = E({
   // Visual (Note: color, weight, imageUrl, tags, available are now in InputStock base schema)
   colorHex: rc,
   name: l().optional().describe("User-friendly display name"),
@@ -10694,9 +10708,9 @@ const Ag = E({
   // Surface finish (e.g., "High Gloss", "Matt", "Satin")
   finish: l().optional().describe("Surface finish"),
   // Available extras from material (resolved from material.extras)
-  extras: Cg.describe("Available extras for this stock"),
+  extras: Tg.describe("Available extras for this stock"),
   // Sample ordering configuration (from material)
-  sample: Lg.describe("Sample ordering configuration"),
+  sample: Eg.describe("Sample ordering configuration"),
   // External links — supplier-supplied datasheets, asset bundles, 3D viewer
   // URLs etc. surfaced in the customer-side Details dialog. Populated for
   // library-sourced rows from the catalogue entry's `urls` field; absent
@@ -10710,15 +10724,15 @@ const Ag = E({
   // store admin can toggle + price-override when building a quote.
   fullStockOptions: K(Yl).optional().describe("Priced options (cnc, spray, …) for full-sheet ordering")
 });
-En.merge(Ag).describe("Stock option with filtering and display metadata");
-const Fg = E({
+En.merge(Ng).describe("Stock option with filtering and display metadata");
+const Mg = E({
   field: l(),
   value: Le(),
   type: Xl
 });
 E({
   // Active filters
-  activeFilters: K(Fg).default([]).describe("Currently active filters"),
+  activeFilters: K(Mg).default([]).describe("Currently active filters"),
   // Search
   searchQuery: l().default("").describe("Current search query"),
   // Sort
@@ -10730,7 +10744,7 @@ E({
   // Selection
   selectedStockIds: K(l()).default([]).describe("IDs of selected stock items")
 });
-function Vv() {
+function Bv() {
   return Va.parse({});
 }
 const er = E({}).passthrough(), tr = E({
@@ -10772,7 +10786,7 @@ const er = E({}).passthrough(), tr = E({
   cutType: l().optional(),
   cutPreference: l().optional(),
   stackHeight: m().optional()
-}), Ng = E({
+}), _g = E({
   l: m(),
   w: m(),
   t: m().nullable(),
@@ -10785,7 +10799,7 @@ const er = E({}).passthrough(), tr = E({
   finish: xe(l(), je([l(), Y()])).nullable().optional(),
   planing: xe(l(), je([l(), Y()])).nullable().optional(),
   customData: xe(l(), Le()).nullable().optional()
-}), Mg = E({
+}), Dg = E({
   id: l(),
   name: l().nullable(),
   l: m(),
@@ -10813,7 +10827,7 @@ const er = E({}).passthrough(), tr = E({
    *  physical sheet, not the order-wide average. */
   sheets: K(nr).nullable().optional(),
   customData: xe(l(), Le()).nullable().optional()
-}), _g = E({
+}), $g = E({
   id: l().optional(),
   name: l().optional(),
   l: m(),
@@ -10855,16 +10869,16 @@ const er = E({}).passthrough(), tr = E({
 E({
   jobId: m(),
   metadata: Ra.optional(),
-  parts: K(Ng),
-  stock: K(Mg),
+  parts: K(_g),
+  stock: K(Dg),
   offcuts: K(tr),
   inputs: E({
-    parts: K(_g),
+    parts: K($g),
     saw: ir.optional()
   }),
   apiResultV3: er.optional()
 });
-const Dg = E({
+const Rg = E({
   l: m(),
   w: m(),
   t: m().nullable(),
@@ -10886,7 +10900,7 @@ const Dg = E({
     }).nullable().optional()
   }).optional(),
   customData: xe(l(), Le()).nullable().optional()
-}), $g = E({
+}), Vg = E({
   id: l(),
   name: l().nullable(),
   l: m(),
@@ -10920,7 +10934,7 @@ const Dg = E({
   tags: K(l()).nullable().optional(),
   available: Y().nullable().optional(),
   customData: xe(l(), Le()).nullable().optional()
-}), Rg = E({
+}), qg = E({
   id: l().optional(),
   name: l().optional(),
   l: m(),
@@ -10958,11 +10972,11 @@ const Dg = E({
 E({
   jobId: m(),
   metadata: Ra.optional(),
-  parts: K(Dg),
-  stock: K($g),
+  parts: K(Rg),
+  stock: K(Vg),
   offcuts: K(tr),
   inputs: E({
-    parts: K(Rg),
+    parts: K(qg),
     saw: ir.optional()
   }),
   apiResultV3: er.optional()
@@ -11028,11 +11042,11 @@ function lr(e) {
   }
   return n;
 }
-const Vg = E({
+const Bg = E({
   stockSelection: vc.optional(),
   stackingMode: bc.optional(),
   minSpacing: ml.optional()
-}).optional(), Bg = E({
+}).optional(), Ug = E({
   // The saw's own id. It was NOT declared here, so Zod stripped it off the page-load saw
   // and `applySawConfig`'s `if ( sawConfig.db_id )` never fired — `currentSawId` stayed
   // null and the first per-pick swap always re-applied a saw that was already loaded.
@@ -11055,11 +11069,11 @@ const Vg = E({
   stackHeight: fc,
   guillotineOptions: dc,
   efficiencyOptions: gc.optional(),
-  options: Vg
-}).optional(), qg = E({
+  options: Bg
+}).optional(), jg = E({
   holes: m().min(0).nullable().optional(),
   corners: m().min(0).nullable().optional()
-}).optional(), Ug = Yn.pick({
+}).optional(), Gg = Yn.pick({
   l: !0,
   w: !0,
   t: !0,
@@ -11082,21 +11096,21 @@ const Vg = E({
   finish: wc.nullable().optional(),
   planing: yc.nullable().optional(),
   stockId: l().nullable().optional()
-}), jg = E({
+}), Wg = E({
   stock: K(En).default([]),
-  parts: K(Ug).optional(),
-  options: yg,
+  parts: K(Gg).optional(),
+  options: kg,
   type: l().optional(),
   // variable | simple
-  materials: K(Pg).optional(),
+  materials: K(Lg).optional(),
   banding: ro.nullable().optional(),
   finish: ro.nullable().optional(),
   planing: ro.nullable().optional(),
   machining: Le().optional(),
-  machiningPricing: qg,
+  machiningPricing: jg,
   // DEPRECATED: bandingPricing, finishPricing, planingPricing are now in banding.pricing, finish.pricing, planing.pricing
   variations: Le().optional(),
-  partRules: wg.optional(),
+  partRules: Sg.optional(),
   // Read-forgiving (read-forgiving, write-strict — see options.zod.ts): the
   // write contract's `customValidationSchema` is `enabled: flag( false )` +
   // `rules` defaulted to `[]`, so stored `enabled: null` and an absent `rules`
@@ -11106,7 +11120,7 @@ const Vg = E({
     enabled: Re(et, Y().default(!1)),
     rules: Re(et, K(Le()).default([]))
   }).optional()),
-  saw: Bg,
+  saw: Ug,
   // Map of saw_id → SawConfig for every saw any pickable stock /
   // material / library override might route to. Used by the calculator
   // to swap `sawData` when the customer picks a material whose
@@ -11245,28 +11259,28 @@ E({
     requireForCheckout: Y().optional()
   }).optional()
 });
-function Gg(e) {
-  const n = jg.safeParse(e);
+function Kg(e) {
+  const n = Wg.safeParse(e);
   return {
     success: n.success,
     data: n.success ? n.data : void 0,
     error: n.success ? void 0 : n.error
   };
 }
-function Wg(e) {
-  const n = Gg(e);
+function Hg(e) {
+  const n = Kg(e);
   if (!n.success) {
     const t = n.error?.issues.map((a) => `${a.path.join(".")}: ${a.message}`).join(", ") || "Unknown validation error";
     throw console.error("Invalid checkout data:", JSON.stringify(e, null, 2)), console.error("Validation errors:", t), new Error(`Invalid checkout data: ${t}`);
   }
   return n.data;
 }
-const Kg = E({
+const zg = E({
   name: l().trim(),
   price: l().trim().default("0"),
   sku: l().trim().optional(),
   options: xe(l(), K(l()))
-}), Hg = xe(l(), Kg), zg = E({
+}), Xg = xe(l(), zg), Zg = E({
   name: l().trim(),
   // Simple-product SKU, sent alongside `options` (whose key is SKU-or-slug).
   // Lets getExtrasData build a tuple→SKU `codes` entry so the cutlist CSV
@@ -11277,10 +11291,10 @@ const Kg = E({
     l(),
     je([l(), K(l())])
   ).optional(),
-  variations: Hg.optional(),
+  variations: Xg.optional(),
   price: l().trim().default("0"),
   type: Ge(["simple", "variable"]).optional()
-}), Qs = xe(l(), zg);
+}), Qs = xe(l(), Zg);
 E({
   env: l().default("production"),
   showDevInfo: Y().default(!1),
@@ -11602,11 +11616,11 @@ pr.partial().omit({
   createdAt: !0,
   updatedAt: !0
 });
-const Xg = El("saw-constraint");
-function Zg(e) {
-  return e && Fd(e, Xg);
+const Jg = El("saw-constraint");
+function Yg(e) {
+  return e && Fd(e, Jg);
 }
-const Jg = ["L", "S"], Yg = {
+const Qg = ["L", "S"], eh = {
   // Biesse Str emitter — `server/api/machines/biesse/emitter.ts`
   // (`generatePatternString`). NESTED COLUMN SUBDIVISION is emitted now:
   // `generatePatternString` became a recursive guillotine-tree emit (X-Y-X-Y-…
@@ -11635,15 +11649,15 @@ const Jg = ["L", "S"], Yg = {
   // the parser's `findColumnWidthViolations`). Model: `FORMAT_COLUMN_MODELS['mayer-may']`.
   "mayer-may": { stripFrames: ["L"], columnOverhang: !1 }
 };
-function Qg(e) {
+function th(e) {
   let n;
   for (const t of e.formats ?? []) {
-    const a = Yg[t];
+    const a = eh[t];
     if (a) {
       for (const i of Object.keys(a))
         i !== "stripFrames" && a[i] === !1 && ((n ??= {})[i] = !1);
       if (a.stripFrames) {
-        const i = n?.stripFrames ?? Jg;
+        const i = n?.stripFrames ?? Qg;
         (n ??= {}).stripFrames = i.filter((o) => a.stripFrames.includes(o));
       }
     }
@@ -11651,18 +11665,18 @@ function Qg(e) {
   return e.emitterDefaults?.["homag-cadmatic"]?.dialect === "cad5" && ((n ??= {}).headCuts = !1), n;
 }
 function mr(e) {
-  const n = Zg(e.constraints), t = Qg(e);
+  const n = Yg(e.constraints), t = th(e);
   if (!t) return n;
   const a = { ...n ?? {} };
   return t.headCuts === !1 && (a.supportsHeadCuts = !1), t.nestedColumnSubdivision === !1 && (a.supportsNestedColumnSubdivision = !1), t.columnOverhang === !1 && (a.supportsColumnOverhang = !1), t.stripGap === !1 && (a.maxStripGap = Math.min(a.maxStripGap ?? 1 / 0, 0)), t.partGap === !1 && (a.maxPartGap = Math.min(a.maxPartGap ?? 1 / 0, 0)), a;
 }
-function eh(e) {
+function nh(e) {
   const n = mr(e);
   if (!n) return;
   const t = {}, a = {};
   return n.supportsHeadCuts === !1 && (a.allowHeadCuts = !1, t.experimental = { ...t.experimental ?? {}, headCutsRetry: !1 }), n.supportsNestedColumnSubdivision === !1 && (a.stripShapes = { ...a.stripShapes ?? {}, allocation: !1 }, a.allowHeadCuts = !1, t.experimental = { ...t.experimental ?? {}, headCutsRetry: !1 }), typeof n.maxPiecesPerStrip == "number" && (a.maxPiecesPerStrip = n.maxPiecesPerStrip), n.supportsSkippingCuts === !1 && (a.allowSkippingCuts = !1), n.supportsMixedRotationInStrip === !1 && (a.allowMixedRotationInStrip = !1), n.supportsColumnOverhang === !1 && (a.allowColumnOverhang = !1), typeof n.maxStripWidth == "number" && (a.verticalErgonomics = !0), Object.keys(a).length && (t.guillotine = a), Object.keys(t).length ? t : void 0;
 }
-const th = {
+const ah = {
   selco: "biesse",
   // Selco is Biesse's beam-saw brand; the profiles are registered under Biesse
   // Felder Group owns Otto Mayer, and the PC7000 control itself is dual-badged: its
@@ -11671,9 +11685,9 @@ const th = {
   // control must resolve the same profile.
   felder: "mayer"
 };
-function nh(e) {
+function ih(e) {
   const n = e.trim().toLowerCase();
-  return th[n] ?? n;
+  return ah[n] ?? n;
 }
 const Lo = {
   "homag-ptx": {
@@ -12166,14 +12180,14 @@ const Lo = {
     }
   }
 };
-function ah(e) {
+function oh(e) {
   const n = Lo[e];
   if (!n) throw new Error(`Unknown saw profile '${e}'. Known: ${Object.keys(Lo).join(", ")}`);
   return n;
 }
 function gr(e, n) {
   if (!e || !n) return null;
-  const t = nh(e), a = n.trim().toLowerCase();
+  const t = ih(e), a = n.trim().toLowerCase();
   if (!t || !a) return null;
   for (const i of Object.values(Lo)) {
     if (i.vendor.toLowerCase() !== t) continue;
@@ -12184,7 +12198,7 @@ function gr(e, n) {
   }
   return null;
 }
-function ih(e) {
+function sh(e) {
   if (typeof e == "number") return el(e);
   if (typeof e != "string") return;
   const n = /^\s*(?:cadmatic|cad|v)?[\s._-]*(\d+)/i.exec(e);
@@ -12197,9 +12211,9 @@ function el(e) {
     if (e === 3 || e === 4) return "cad4";
   }
 }
-function oh(e, n) {
+function lh(e, n) {
   if (!e || !n || !e.formats?.includes("homag-cadmatic") || e.emitterDefaults?.["homag-cadmatic"]?.dialect) return e;
-  const t = ih(n.softwareVersion);
+  const t = sh(n.softwareVersion);
   return t ? {
     ...e,
     emitterDefaults: {
@@ -12208,12 +12222,12 @@ function oh(e, n) {
     }
   } : e;
 }
-function sh(e) {
+function rh(e) {
   const n = [];
   for (const [t, a] of Object.entries(Gl)) {
     const i = e.formats.filter((u) => a.includes(u));
     if (!i.length) continue;
-    const o = qm.indexOf(t);
+    const o = jm.indexOf(t);
     n.push({
       field: t,
       level: Wl.includes(t) ? "job" : "part",
@@ -12223,21 +12237,21 @@ function sh(e) {
   }
   return n.sort((t, a) => (t.mayerSlot ?? Number.MAX_SAFE_INTEGER) - (a.mayerSlot ?? Number.MAX_SAFE_INTEGER));
 }
-function lh(e, n) {
+function uh(e, n) {
   if (!n) return [];
   const t = [];
   for (const a of Object.keys(n))
     JSON.stringify(e?.[a]) !== JSON.stringify(n[a]) && t.push(a);
   return t;
 }
-function rh(e) {
+function ch(e) {
   const n = /* @__PURE__ */ new Set(), t = e.vendor.trim().toLowerCase().replace(/\s+/g, "-");
   e.id.startsWith(`${t}-`) && n.add(e.id.slice(t.length + 1));
   for (const a of e.testedModels ?? [])
     n.add(a.code), n.add(a.name);
   return [...n];
 }
-function uh(e) {
+function dh(e) {
   const n = mr(e);
   return {
     id: e.id,
@@ -12248,25 +12262,25 @@ function uh(e) {
     defaults: e.defaults,
     constraints: e.constraints,
     effectiveConstraints: n,
-    narrowedByEmitter: lh(e.constraints, n),
-    derivedConfig: eh(e),
+    narrowedByEmitter: uh(e.constraints, n),
+    derivedConfig: nh(e),
     preferences: e.preferences,
     emitterDefaults: e.emitterDefaults,
-    labelFields: sh(e),
+    labelFields: rh(e),
     testedModels: e.testedModels ?? [],
-    modelAliases: rh(e),
+    modelAliases: ch(e),
     notes: e.constraints?.notes
   };
 }
-function ch(e) {
+function fh(e) {
   if (!e) return null;
-  const n = oh(gr(e.vendor ?? void 0, e.model ?? void 0), { softwareVersion: e.softwareVersion ?? void 0 });
-  return n ? uh(n) : null;
+  const n = lh(gr(e.vendor ?? void 0, e.model ?? void 0), { softwareVersion: e.softwareVersion ?? void 0 });
+  return n ? dh(n) : null;
 }
-function dh(e) {
+function ph(e) {
   if (e.sawProfileId)
     try {
-      return ah(e.sawProfileId);
+      return oh(e.sawProfileId);
     } catch {
       return null;
     }
@@ -12278,7 +12292,7 @@ function tl(e) {
 function nl(e, n, t, a) {
   const i = Gl[e];
   return !i || i.some((u) => n.includes(u)) ? null : {
-    category: Um,
+    category: Gm,
     field: e,
     partIndex: t,
     partId: a,
@@ -12287,8 +12301,8 @@ function nl(e, n, t, a) {
     message: n.length ? `Label field '${e}' is not surfaced by this saw's format(s) [${n.join(", ")}]; supported by [${i.join(", ")}].` : `Label field '${e}' was set but no saw profile resolved — the value will be ignored at emit time.`
   };
 }
-function fh(e) {
-  const n = [], a = dh(e)?.formats ?? [], i = e.parts ?? [];
+function mh(e) {
+  const n = [], a = ph(e)?.formats ?? [], i = e.parts ?? [];
   for (let u = 0; u < i.length; u++) {
     const c = i[u], p = c?.labels;
     if (p)
@@ -12307,18 +12321,18 @@ function fh(e) {
     }
   return n;
 }
-const ph = "configured";
-function mh(e, n = []) {
-  const t = ch(e), a = t?.labelFields ?? [], i = new Set(a.map((k) => k.field)), o = (k) => !t || i.has(k), u = Co.filter(o), c = Wl.filter(o), p = [...new Set(n)], f = p.filter(o), v = p.filter((k) => !o(k)), I = p.length ? fh({
+const gh = "configured";
+function hh(e, n = []) {
+  const t = fh(e), a = t?.labelFields ?? [], i = new Set(a.map((k) => k.field)), o = (k) => !t || i.has(k), u = Co.filter(o), c = Wl.filter(o), p = [...new Set(n)], f = p.filter(o), v = p.filter((k) => !o(k)), I = p.length ? mh({
     saw: { vendor: e?.vendor ?? void 0, model: e?.model ?? void 0 },
-    labels: Object.fromEntries(p.map((k) => [k, ph]))
+    labels: Object.fromEntries(p.map((k) => [k, gh]))
   }) : [];
   return { profile: t, resolved: !!t, part: u, job: c, support: a, supported: f, unsupported: v, warnings: I };
 }
 function bn(e) {
   return e == null ? !1 : typeof e == "object" && e.value !== void 0 ? e.value : e;
 }
-function gh(e) {
+function bh(e) {
   if (e.extras?.banding?.sides) {
     const n = e.extras.banding.sides, t = {};
     if (gt(n.a) || gt(n.b) || gt(n.c) || gt(n.d))
@@ -12339,7 +12353,7 @@ function gh(e) {
   }
   (e.extras?.banding || e.extras?.finish || e.extras?.planing) && delete e.extras;
 }
-function hh(e, n = 0) {
+function vh(e, n = 0) {
   if (n === 0)
     return e;
   if (n === 1 || n === 2) {
@@ -12349,9 +12363,9 @@ function hh(e, n = 0) {
   return e;
 }
 function hr(e, n = 0) {
-  return n === 0 || e.forEach((t) => hh(t, n)), e;
+  return n === 0 || e.forEach((t) => vh(t, n)), e;
 }
-function bh(e) {
+function yh(e) {
   const n = typeof e.weight == "number" && Number.isFinite(e.weight) && e.weight > 0 ? e.weight : null;
   if (n !== null) return n;
   const t = typeof e.density == "number" && Number.isFinite(e.density) && e.density > 0 ? e.density : null, a = typeof e.l == "number" ? e.l : null, i = typeof e.w == "number" ? e.w : null, o = typeof e.t == "number" ? e.t : null;
@@ -12386,9 +12400,9 @@ function br(e) {
     size: a.size ?? null
   }))), Object.keys(t).length > 0 ? t : void 0;
 }
-function vh(e, n, t, a, i, o, u, c) {
+function wh(e, n, t, a, i, o, u, c) {
   const p = lr(a), f = sr(a), v = n.map((y) => {
-    const j = {
+    const U = {
       l: y.l,
       w: y.w,
       t: y?.t ?? null,
@@ -12402,9 +12416,9 @@ function vh(e, n, t, a, i, o, u, c) {
       finish: xi(),
       planing: pd()
     }, z = { ...y };
-    return gh(z), z.banding && (j.banding = z.banding), z.finish && (j.finish = z.finish), z.planing && (j.planing = z.planing), j;
+    return bh(z), z.banding && (U.banding = z.banding), z.finish && (U.finish = z.finish), z.planing && (U.planing = z.planing), U;
   }), I = t.map((y) => {
-    const j = {
+    const U = {
       id: y.id,
       name: y?.name ?? null,
       l: y.l,
@@ -12420,10 +12434,10 @@ function vh(e, n, t, a, i, o, u, c) {
       sheets: f.get(y.parentId) ?? null,
       customData: y?.customData ?? null
     };
-    return y?.trim && (j.trim = ko(y.trim)), j;
+    return y?.trim && (U.trim = ko(y.trim)), U;
   }), k = {
     parts: o.map((y) => {
-      const j = {
+      const U = {
         id: y.id ? String(y.id).split(".")[0] : y.id,
         name: y.name,
         l: y.l,
@@ -12435,12 +12449,12 @@ function vh(e, n, t, a, i, o, u, c) {
         stock: y.stock ?? null,
         customData: y.customData ?? null
       };
-      y.extras && (j.extras = {}, y.extras.banding?.sides && (j.extras.banding = { sides: y.extras.banding.sides }), y.extras.finish?.faces && (j.extras.finish = { faces: y.extras.finish.faces }), y.extras.planing && (j.extras.planing = {
+      y.extras && (U.extras = {}, y.extras.banding?.sides && (U.extras.banding = { sides: y.extras.banding.sides }), y.extras.finish?.faces && (U.extras.finish = { faces: y.extras.finish.faces }), y.extras.planing && (U.extras.planing = {
         ...y.extras.planing.sides && { sides: y.extras.planing.sides },
         ...y.extras.planing.faces && { faces: y.extras.planing.faces }
       }));
       const z = br(y);
-      return z && (j.machining = z), j;
+      return z && (U.machining = z), U;
     })
   };
   return c && hr(v, c), {
@@ -12452,9 +12466,9 @@ function vh(e, n, t, a, i, o, u, c) {
     inputs: k
   };
 }
-function yh(e, n, t, a, i, o, u, c) {
+function kh(e, n, t, a, i, o, u, c) {
   const p = lr(a), f = sr(a), v = n.map((y) => {
-    const j = {
+    const U = {
       l: y.l,
       w: y.w,
       t: y?.t ?? null,
@@ -12470,10 +12484,10 @@ function yh(e, n, t, a, i, o, u, c) {
         planing: fd()
       }
     };
-    return y.extras && (y.extras.banding?.sides && (j.extras.banding = { sides: y.extras.banding.sides }), y.extras.finish?.faces && (j.extras.finish = { faces: y.extras.finish.faces }), y.extras.planing && (j.extras.planing = {
+    return y.extras && (y.extras.banding?.sides && (U.extras.banding = { sides: y.extras.banding.sides }), y.extras.finish?.faces && (U.extras.finish = { faces: y.extras.finish.faces }), y.extras.planing && (U.extras.planing = {
       sides: y.extras.planing.sides || wo(),
       faces: y.extras.planing.faces || xi()
-    })), j;
+    })), U;
   }), I = t.map((y) => ({
     id: y.id,
     name: y?.name ?? null,
@@ -12493,14 +12507,14 @@ function yh(e, n, t, a, i, o, u, c) {
     // New stock fields
     color: y?.color ?? null,
     density: y?.density ?? null,
-    weight: bh(y),
+    weight: yh(y),
     imageUrl: y?.imageUrl ?? null,
     tags: y?.tags ?? null,
     available: y?.available ?? null,
     customData: y?.customData ?? null
   })), k = {
     parts: o.map((y) => {
-      const j = {
+      const U = {
         id: y.id ? String(y.id).split(".")[0] : y.id,
         name: y.name,
         l: y.l,
@@ -12512,12 +12526,12 @@ function yh(e, n, t, a, i, o, u, c) {
         stock: y.stock ?? null,
         customData: y.customData ?? null
       };
-      y.extras && (j.extras = {}, y.extras.banding?.sides && (j.extras.banding = { sides: y.extras.banding.sides }), y.extras.finish?.faces && (j.extras.finish = { faces: y.extras.finish.faces }), y.extras.planing && (j.extras.planing = {
+      y.extras && (U.extras = {}, y.extras.banding?.sides && (U.extras.banding = { sides: y.extras.banding.sides }), y.extras.finish?.faces && (U.extras.finish = { faces: y.extras.finish.faces }), y.extras.planing && (U.extras.planing = {
         ...y.extras.planing.sides && { sides: y.extras.planing.sides },
         ...y.extras.planing.faces && { faces: y.extras.planing.faces }
       }));
       const z = br(y);
-      return z && (j.machining = z), j;
+      return z && (U.machining = z), U;
     })
   };
   return c && hr(v, c), {
@@ -12529,42 +12543,42 @@ function yh(e, n, t, a, i, o, u, c) {
     inputs: k
   };
 }
-function wh(e) {
+function Sh(e) {
   return e ? !!e.code || !!e.name || !!e.sourceCatalogueKey || Array.isArray(e.groups) && e.groups.length > 0 || Array.isArray(e.labels) && e.labels.length > 0 || !!e.pricing && typeof e.pricing == "object" && Object.keys(e.pricing).length > 0 : !1;
 }
-function kh(e, n, t) {
+function xh(e, n, t) {
   const a = e.sourceCatalogueKey ? n?.pricing || {} : {};
   return e.pricing && typeof e.pricing == "object" ? { ...a, ...e.pricing } : t ? { ...a, [t]: e.price ?? 0 } : { ...a };
 }
-const Sh = "stockExtras";
-function Bv(e, n) {
+const Ih = "stockExtras";
+function Uv(e, n) {
   !n || typeof n != "object" || (e.resolvedExtras = n);
 }
 function To(e) {
   const n = e?.resolvedExtras;
   if (n && typeof n == "object") return n;
-  const t = e?.customData?.[Sh];
+  const t = e?.customData?.[Ih];
   if (t && typeof t == "object") return t;
 }
 function vr(e, n) {
   return To(e)?.[n];
 }
-function xh(e) {
+function Ph(e) {
   const t = vr(e, "banding")?.sourceCatalogueKey;
   return typeof t == "string" && t ? t : null;
 }
-function Ih(e, n) {
+function Ch(e, n) {
   if (n !== "banding") return !1;
   const t = e?.sourceCatalogueKey;
   return typeof t == "string" && t.length > 0;
 }
-function Ph(e) {
+function Lh(e) {
   return $a(e);
 }
-function Ch(e, n) {
-  return va(Ph(e), n);
+function Th(e, n) {
+  return va(Lh(e), n);
 }
-function Lh(e) {
+function Eh(e) {
   return {
     materialKey: e.name,
     ...$a({
@@ -12587,16 +12601,16 @@ function uo(e) {
     return `${n} ${a}`.toUpperCase();
   if (n && t) return n.toUpperCase();
   const i = (e.code || "").trim();
-  return a && t && i && a.toUpperCase() !== i.toUpperCase() ? a.toUpperCase() : t ? t.toUpperCase() : i ? i.toUpperCase() : (Ch(e, { fallback: "" }).fullLabel || "").toUpperCase();
+  return a && t && i && a.toUpperCase() !== i.toUpperCase() ? a.toUpperCase() : t ? t.toUpperCase() : i ? i.toUpperCase() : (Th(e, { fallback: "" }).fullLabel || "").toUpperCase();
 }
-function Th(e) {
+function Oh(e) {
   if (e && typeof e == "object" && "resolvedExtras" in e) {
     const { resolvedExtras: n, ...t } = e;
     return t;
   }
   return e;
 }
-const Eh = ["id", "data-index"], Oh = /* @__PURE__ */ xt({
+const Ah = ["id", "data-index"], Fh = /* @__PURE__ */ xt({
   __name: "BandingButton",
   props: {
     inputShape: { default: null },
@@ -12666,48 +12680,48 @@ const Eh = ["id", "data-index"], Oh = /* @__PURE__ */ xt({
       }, [...f[0] || (f[0] = [
         Pe("div", { class: "inner" }, null, -1)
       ])], 2)
-    ], 10, Eh));
+    ], 10, Ah));
   }
-}), Ah = /* @__PURE__ */ pn(Oh, [["__scopeId", "data-v-4aec8c0f"]]), Fh = /^[\d.,]+(mm|cm|m|in|ft)?$/i;
-function Nh(e) {
-  return String(e || "").split(/[\s\-_/|·—–]+/).map((n) => n.trim()).filter((n) => n.length > 0 && !Fh.test(n));
+}), Nh = /* @__PURE__ */ pn(Fh, [["__scopeId", "data-v-4aec8c0f"]]), Mh = /^[\d.,]+(mm|cm|m|in|ft)?$/i;
+function _h(e) {
+  return String(e || "").split(/[\s\-_/|·—–]+/).map((n) => n.trim()).filter((n) => n.length > 0 && !Mh.test(n));
 }
-function Mh(e) {
-  const n = Nh(e ?? "");
+function Dh(e) {
+  const n = _h(e ?? "");
   return n.length === 0 ? "" : n.length === 1 ? [...n[0]].slice(0, 2).join("").toUpperCase() : ([...n[0]][0] + [...n[1]][0]).toUpperCase();
 }
-const _h = {
+const $h = {
   key: 0,
   class: "material-picker__selected"
-}, Dh = ["src", "alt"], $h = ["title"], Rh = ["title"], Vh = { class: "material-picker__selected-stack" }, Bh = { class: "material-picker__selected-name" }, qh = {
+}, Rh = ["src", "alt"], Vh = ["title"], qh = ["title"], Bh = { class: "material-picker__selected-stack" }, Uh = { class: "material-picker__selected-name" }, jh = {
   key: 0,
   class: "material-picker__selected-code"
-}, Uh = {
+}, Gh = {
   key: 3,
   class: "c-badge c-badge--light c-badge--sm material-picker__brand"
-}, jh = {
+}, Wh = {
   key: 4,
   class: "c-badge c-badge--light c-badge--sm material-picker__saw-badge"
-}, Gh = ["title"], Wh = {
+}, Kh = ["title"], Hh = {
   key: 1,
   class: "material-picker__placeholder"
-}, Kh = ["aria-label"], Hh = { class: "material-picker__search-wrap" }, zh = ["placeholder"], Xh = {
+}, zh = ["aria-label"], Xh = { class: "material-picker__search-wrap" }, Zh = ["placeholder"], Jh = {
   key: 0,
   class: "material-picker__search-spinner",
   "aria-hidden": "true"
-}, Zh = {
+}, Yh = {
   class: "material-picker__list",
   role: "listbox"
-}, Jh = {
+}, Qh = {
   key: 0,
   class: "material-picker__empty"
-}, Yh = ["aria-selected", "onMousedown", "onMouseenter"], Qh = ["src", "alt"], eb = ["title"], tb = { class: "material-picker__selected-stack" }, nb = { class: "material-picker__selected-name" }, ab = {
+}, eb = ["aria-selected", "onMousedown", "onMouseenter"], tb = ["src", "alt"], nb = ["title"], ab = { class: "material-picker__selected-stack" }, ib = { class: "material-picker__selected-name" }, ob = {
   key: 0,
   class: "material-picker__selected-code"
-}, ib = {
+}, sb = {
   key: 2,
   class: "c-badge c-badge--light c-badge--sm material-picker__brand"
-}, ob = /* @__PURE__ */ xt({
+}, lb = /* @__PURE__ */ xt({
   __name: "MaterialPicker",
   props: {
     modelValue: { default: null },
@@ -12736,30 +12750,30 @@ const _h = {
   setup(e, { emit: n }) {
     const t = e, a = n, i = Q(), o = Q(), u = Q(), c = Q(!1), p = Q(""), f = Q(0), v = Q(!1);
     let I = null, k = null;
-    const y = Q([]), j = /* @__PURE__ */ new Map(), z = Q(null), ye = M(() => t.id || `material-picker-${Math.random().toString(36).slice(2, 8)}`), pe = M(() => t.searchPlaceholder || le("general.search_materials_placeholder")), ne = M(() => t.emptyMessage || le("general.no_matching_materials")), he = M(() => t.modelValue !== void 0 && t.modelValue !== null ? t.modelValue : t.value !== void 0 && t.value !== null ? t.value : null), { floatingStyles: Ie, teleportTarget: C, syncFloatingFont: O } = Rl(
+    const y = Q([]), U = /* @__PURE__ */ new Map(), z = Q(null), ye = M(() => t.id || `material-picker-${Math.random().toString(36).slice(2, 8)}`), pe = M(() => t.searchPlaceholder || le("general.search_materials_placeholder")), ne = M(() => t.emptyMessage || le("general.no_matching_materials")), he = M(() => t.modelValue !== void 0 && t.modelValue !== null ? t.modelValue : t.value !== void 0 && t.value !== null ? t.value : null), { floatingStyles: Ie, teleportTarget: C, syncFloatingFont: O } = Rl(
       i,
       o,
       {
         sizeApply({ rects: Se, availableWidth: me, availableHeight: de, elements: te }) {
-          const U = Se.reference.width, re = Math.min(me, Math.max(U, 360));
+          const W = Se.reference.width, re = Math.min(me, Math.max(W, 360));
           Object.assign(te.floating.style, {
             maxHeight: `${Math.max(200, de)}px`,
-            minWidth: `${U}px`,
+            minWidth: `${W}px`,
             width: `${re}px`,
             maxWidth: `${me}px`
           });
         }
       },
       c
-    ), W = M(() => Array.isArray(t.options));
-    function q(Se) {
+    ), G = M(() => Array.isArray(t.options));
+    function B(Se) {
       return Se.map((me, de) => {
-        const te = va($a(me), { fallback: me.name }), U = [te.fullLabel, me.code, me.displayName].filter(Boolean).join(" ").toLowerCase(), re = me._id || `idx-${de}`;
-        return { ...me, _key: `${te.groupKey}|${re}`, _summary: te, _haystack: U };
+        const te = va($a(me), { fallback: me.name }), W = [te.fullLabel, me.code, me.displayName].filter(Boolean).join(" ").toLowerCase(), re = me._id || `idx-${de}`;
+        return { ...me, _key: `${te.groupKey}|${re}`, _summary: te, _haystack: W };
       });
     }
-    const $ = M(() => W.value ? q(t.options ?? []) : []), P = M(() => W.value ? [] : q(y.value)), R = M(() => {
-      if (W.value) {
+    const $ = M(() => G.value ? B(t.options ?? []) : []), P = M(() => G.value ? [] : B(y.value)), R = M(() => {
+      if (G.value) {
         const Se = p.value.trim().toLowerCase();
         return Se ? $.value.filter((me) => me._haystack.includes(Se)) : $.value;
       }
@@ -12767,16 +12781,16 @@ const _h = {
     }), ie = M(() => {
       const Se = he.value;
       if (!Se) return null;
-      if (W.value) {
+      if (G.value) {
         const te = Se.toUpperCase(), re = $.value.find(
           ($e) => typeof $e.code == "string" && $e.code.toUpperCase() === te
         ) || $.value.find(($e) => Ve($e) === Se);
         if (re) return re;
       } else if (z.value && Ve(z.value) === Se)
-        return q([z.value])[0];
+        return B([z.value])[0];
       const me = { name: Se }, de = va($a(me), { fallback: Se });
       return { ...me, _key: `${de.groupKey}|stub`, _summary: de, _haystack: "" };
-    }), Fe = M(() => Mh(ie.value?._summary?.productLabel));
+    }), Fe = M(() => Dh(ie.value?._summary?.productLabel));
     function Ve(Se) {
       const me = Se[t.valueKey];
       return me != null ? String(me) : null;
@@ -12786,7 +12800,7 @@ const _h = {
     }
     function mt() {
       t.disabled || t.readonly || (c.value = !c.value, c.value && (p.value = "", f.value = 0, jt(() => {
-        O(), u.value?.focus(), !W.value && y.value.length === 0 && ct("");
+        O(), u.value?.focus(), !G.value && y.value.length === 0 && ct("");
       })));
     }
     function ze(Se) {
@@ -12799,7 +12813,7 @@ const _h = {
     }
     async function ct(Se) {
       if (!t.searchFn) return;
-      const me = Se.toLowerCase(), de = j.get(me);
+      const me = Se.toLowerCase(), de = U.get(me);
       if (de) {
         y.value = de;
         return;
@@ -12811,7 +12825,7 @@ const _h = {
       k && k.abort(), k = new AbortController(), v.value = !0;
       try {
         const te = await t.searchFn(Se);
-        j.set(me, te), y.value = te;
+        U.set(me, te), y.value = te;
       } catch (te) {
         if (te?.name === "CanceledError" || te?.code === "ERR_CANCELED") return;
         y.value = [];
@@ -12820,13 +12834,13 @@ const _h = {
       }
     }
     function ce() {
-      W.value || (I && clearTimeout(I), I = setTimeout(
+      G.value || (I && clearTimeout(I), I = setTimeout(
         () => ct(p.value),
         t.debounceMs
       ));
     }
     tt(he, async (Se) => {
-      if (!W.value) {
+      if (!G.value) {
         if (!Se || !t.loadFn) {
           z.value = null;
           return;
@@ -12839,7 +12853,7 @@ const _h = {
           }
       }
     }, { immediate: !0 }), yn(() => {
-      if (W.value && he.value) {
+      if (G.value && he.value) {
         const Se = $.value.find((me) => Ve(me) === he.value);
         Se && a("loaded", Se);
       }
@@ -12893,7 +12907,7 @@ const _h = {
         class: bt(["material-picker__wrapper", { focused: c.value, empty: !ie.value }]),
         onClick: mt
       }, [
-        ie.value ? (D(), ee("div", _h, [
+        ie.value ? (D(), ee("div", $h, [
           ie.value._summary.imageUrl ? (D(), ee("img", {
             key: 0,
             src: ie.value._summary.imageUrl,
@@ -12901,37 +12915,37 @@ const _h = {
             loading: "lazy",
             alt: ie.value._summary.productLabel,
             onLoad: me[0] || (me[0] = (de) => de.target.classList.add("material-picker__thumb--loaded"))
-          }, null, 40, Dh)) : ie.value.colorHex ? (D(), ee("span", {
+          }, null, 40, Rh)) : ie.value.colorHex ? (D(), ee("span", {
             key: 1,
             class: "material-picker__swatch",
             style: Yt({ background: ie.value.colorHex }),
             title: ie.value.color || "",
             "aria-hidden": "true"
-          }, null, 12, $h)) : Fe.value ? (D(), ee("span", {
+          }, null, 12, Vh)) : Fe.value ? (D(), ee("span", {
             key: 2,
             class: "material-picker__initials",
             title: ie.value._summary.productLabel,
             "aria-hidden": "true"
-          }, Ce(Fe.value), 9, Rh)) : ge("", !0),
-          Pe("span", Vh, [
-            Pe("span", Bh, Ce(ie.value._summary.productLabel), 1),
-            ie.value._summary.code ? (D(), ee("span", qh, Ce(ie.value._summary.code), 1)) : ge("", !0)
+          }, Ce(Fe.value), 9, qh)) : ge("", !0),
+          Pe("span", Bh, [
+            Pe("span", Uh, Ce(ie.value._summary.productLabel), 1),
+            ie.value._summary.code ? (D(), ee("span", jh, Ce(ie.value._summary.code), 1)) : ge("", !0)
           ]),
-          ie.value._summary.brand ? (D(), ee("span", Uh, Ce(ie.value._summary.brand), 1)) : ge("", !0),
-          e.typeBadge ? (D(), ee("span", jh, Ce(e.typeBadge), 1)) : ge("", !0),
+          ie.value._summary.brand ? (D(), ee("span", Gh, Ce(ie.value._summary.brand), 1)) : ge("", !0),
+          e.typeBadge ? (D(), ee("span", Wh, Ce(e.typeBadge), 1)) : ge("", !0),
           e.nestingBadge ? (D(), ee("span", {
             key: 5,
             class: "c-badge c-badge--light c-badge--sm material-picker__saw-badge",
             title: e.nestingBadge
-          }, Ce(e.nestingBadge), 9, Gh)) : ge("", !0)
-        ])) : (D(), ee("span", Wh, Ce(e.placeholder || A(le)("general.select_placeholder")), 1)),
+          }, Ce(e.nestingBadge), 9, Kh)) : ge("", !0)
+        ])) : (D(), ee("span", Hh, Ce(e.placeholder || A(le)("general.select_placeholder")), 1)),
         ie.value && !e.disabled && e.allowClear ? (D(), ee("button", {
           key: 2,
           type: "button",
           class: "c-btn c-btn--xs c-btn--unstyled field-clear-btn material-picker__clear",
           "aria-label": A(le)("stockFilter.clear_selection"),
           onClick: Jn(Ye, ["stop"])
-        }, "×", 8, Kh)) : ge("", !0)
+        }, "×", 8, zh)) : ge("", !0)
       ], 2),
       (D(), _e(Li, {
         to: A(C),
@@ -12946,7 +12960,7 @@ const _h = {
           onMousedown: me[4] || (me[4] = Jn(() => {
           }, ["prevent"]))
         }, [
-          Pe("div", Hh, [
+          Pe("div", Xh, [
             me[5] || (me[5] = Pe("span", {
               class: "material-picker__search-icon",
               "aria-hidden": "true"
@@ -12962,13 +12976,13 @@ const _h = {
               }, ["stop"])),
               onInput: ce,
               onKeydown: ke
-            }, null, 40, zh), [
+            }, null, 40, Zh), [
               [ol, p.value]
             ]),
-            v.value ? (D(), ee("span", Xh, "…")) : ge("", !0)
+            v.value ? (D(), ee("span", Jh, "…")) : ge("", !0)
           ]),
-          Pe("div", Zh, [
-            R.value.length === 0 ? (D(), ee("div", Jh, Ce(ne.value), 1)) : ge("", !0),
+          Pe("div", Yh, [
+            R.value.length === 0 ? (D(), ee("div", Qh, Ce(ne.value), 1)) : ge("", !0),
             (D(!0), ee(Ot, null, on(R.value, (de, te) => (D(), ee("div", {
               key: de._key,
               class: bt(["material-picker__option", {
@@ -12977,8 +12991,8 @@ const _h = {
               }]),
               role: "option",
               "aria-selected": vt(de),
-              onMousedown: Jn((U) => ze(de), ["prevent"]),
-              onMouseenter: (U) => f.value = te
+              onMousedown: Jn((W) => ze(de), ["prevent"]),
+              onMouseenter: (W) => f.value = te
             }, [
               de._summary.imageUrl ? (D(), ee("img", {
                 key: 0,
@@ -12986,26 +13000,26 @@ const _h = {
                 class: "material-picker__thumb material-picker__thumb--lazy",
                 loading: "lazy",
                 alt: de._summary.productLabel,
-                onLoad: me[3] || (me[3] = (U) => U.target.classList.add("material-picker__thumb--loaded"))
-              }, null, 40, Qh)) : de.colorHex ? (D(), ee("span", {
+                onLoad: me[3] || (me[3] = (W) => W.target.classList.add("material-picker__thumb--loaded"))
+              }, null, 40, tb)) : de.colorHex ? (D(), ee("span", {
                 key: 1,
                 class: "material-picker__swatch",
                 style: Yt({ background: de.colorHex }),
                 title: de.color || "",
                 "aria-hidden": "true"
-              }, null, 12, eb)) : ge("", !0),
-              Pe("span", tb, [
-                Pe("span", nb, Ce(de._summary.productLabel), 1),
-                de._summary.code ? (D(), ee("span", ab, Ce(de._summary.code), 1)) : ge("", !0)
+              }, null, 12, nb)) : ge("", !0),
+              Pe("span", ab, [
+                Pe("span", ib, Ce(de._summary.productLabel), 1),
+                de._summary.code ? (D(), ee("span", ob, Ce(de._summary.code), 1)) : ge("", !0)
               ]),
-              de._summary.brand ? (D(), ee("span", ib, Ce(de._summary.brand), 1)) : ge("", !0)
-            ], 42, Yh))), 128))
+              de._summary.brand ? (D(), ee("span", sb, Ce(de._summary.brand), 1)) : ge("", !0)
+            ], 42, eb))), 128))
           ])
         ], 36)) : ge("", !0)
       ], 8, ["to", "disabled"]))
     ], 2));
   }
-}), sb = /* @__PURE__ */ pn(ob, [["__scopeId", "data-v-e1c52769"]]), lb = ["id", "data-field", "data-index", "disabled"], yr = /* @__PURE__ */ xt({
+}), rb = /* @__PURE__ */ pn(lb, [["__scopeId", "data-v-e1c52769"]]), ub = ["id", "data-field", "data-index", "disabled"], yr = /* @__PURE__ */ xt({
   __name: "FaceExtraButton",
   props: {
     type: {},
@@ -13037,24 +13051,24 @@ const _h = {
         onClick: c
       }, [
         ft(v, { icon: i.value }, null, 8, ["icon"])
-      ], 10, lb);
+      ], 10, ub);
     };
   }
-}), rb = { inheritAttrs: !1 }, ub = /* @__PURE__ */ xt({
-  ...rb,
+}), cb = { inheritAttrs: !1 }, db = /* @__PURE__ */ xt({
+  ...cb,
   __name: "FinishButton",
   setup(e) {
     return (n, t) => (D(), _e(yr, nn({ type: "finish" }, n.$attrs), null, 16));
   }
 });
-function cb(e) {
+function fb(e) {
   return e.machining ? "toData" in e.machining ? e.machining.toData() : e.machining : { holes: [], hingeHoles: [], corners: {} };
 }
-function db(e) {
-  const n = cb(e);
+function pb(e) {
+  const n = fb(e);
   return n ? !!(n.holes && n.holes.length > 0 || n.hingeHoles && n.hingeHoles.length > 0 || n.corners && Object.values(n.corners).some((t) => t && t.type && t.size > 0)) : !1;
 }
-const fb = xt({
+const mb = xt({
   name: "MachiningButton",
   props: {
     inputShape: {
@@ -13073,7 +13087,7 @@ const fb = xt({
   emits: ["open"],
   computed: {
     hasMachining() {
-      return db(this.inputShape);
+      return pb(this.inputShape);
     },
     disabledOrReadonly() {
       return this.disabled || !!this.inputShape?.readonly;
@@ -13084,8 +13098,8 @@ const fb = xt({
       this.disabled || this.$emit("open");
     }
   }
-}), pb = ["id", "disabled"];
-function mb(e, n, t, a, i, o) {
+}), gb = ["id", "disabled"];
+function hb(e, n, t, a, i, o) {
   const u = wa("Icon");
   return D(), ee("button", {
     id: e.id,
@@ -13095,9 +13109,9 @@ function mb(e, n, t, a, i, o) {
     onClick: n[0] || (n[0] = (...c) => e.openMachining && e.openMachining(...c))
   }, [
     ft(u, { icon: ["fass", "machining"] })
-  ], 10, pb);
+  ], 10, gb);
 }
-const gb = /* @__PURE__ */ pn(fb, [["render", mb]]), hb = xt({
+const bb = /* @__PURE__ */ pn(mb, [["render", hb]]), vb = xt({
   name: "CustomProductsButton",
   props: {
     inputShape: {
@@ -13125,8 +13139,8 @@ const gb = /* @__PURE__ */ pn(fb, [["render", mb]]), hb = xt({
       this.disabled || this.$emit("open");
     }
   }
-}), bb = ["id", "disabled"];
-function vb(e, n, t, a, i, o) {
+}), yb = ["id", "disabled"];
+function wb(e, n, t, a, i, o) {
   const u = wa("Icon");
   return D(), ee("button", {
     id: e.id,
@@ -13136,9 +13150,9 @@ function vb(e, n, t, a, i, o) {
     onClick: n[0] || (n[0] = (...c) => e.open && e.open(...c))
   }, [
     ft(u, { icon: ["fass", "box"] })
-  ], 10, bb);
+  ], 10, yb);
 }
-const yb = /* @__PURE__ */ pn(hb, [["render", vb]]), wb = ["id", "aria-label"], kb = /* @__PURE__ */ xt({
+const kb = /* @__PURE__ */ pn(vb, [["render", wb]]), Sb = ["id", "aria-label"], xb = /* @__PURE__ */ xt({
   __name: "OrientationButton",
   props: {
     id: { default: "" },
@@ -13202,7 +13216,7 @@ const yb = /* @__PURE__ */ pn(hb, [["render", vb]]), wb = ["id", "aria-label"], 
         default:
           return "default";
       }
-    }, j = () => {
+    }, U = () => {
       if (!t.rectangle)
         return;
       if ("multiEdit" in t.rectangle && t.rectangle.multiEdit && !he.value) {
@@ -13266,7 +13280,7 @@ const yb = /* @__PURE__ */ pn(hb, [["render", vb]]), wb = ["id", "aria-label"], 
       t.rectangle,
       t.rectangleType,
       t.shapeOrientation
-    )), W = M(() => {
+    )), G = M(() => {
       if (!t.rectangle)
         return t.shapeOrientation ? "noGrain" : "freeRotation";
       if (Xi(t.rectangle) || t.rectangleType === "stock") {
@@ -13300,7 +13314,7 @@ const yb = /* @__PURE__ */ pn(hb, [["render", vb]]), wb = ["id", "aria-label"], 
       rt(t.rectangle) || t.rectangleType === "shape" ? R = y() : Un(t.rectangle) && (R = t.rectangle.direction || "default");
       const ie = $[P]?.[R];
       return ie || $[P]?.default || "freeRotation";
-    }), q = M(() => ({
+    }), B = M(() => ({
       delete: "trash",
       noChange: "no-change",
       freeRotation: "arrows-rotate",
@@ -13309,7 +13323,7 @@ const yb = /* @__PURE__ */ pn(hb, [["render", vb]]), wb = ["id", "aria-label"], 
       grainLeftRight: "grain-h",
       grainTopBottom: "grain-v",
       noGrain: "no-grain"
-    })[W.value]);
+    })[G.value]);
     return tt(i, ($, P) => {
       o.value && P !== void 0 && (z.value || k(pe.value[$]));
     }, { immediate: !1 }), tt(Ie, ($, P) => {
@@ -13318,37 +13332,37 @@ const yb = /* @__PURE__ */ pn(hb, [["render", vb]]), wb = ["id", "aria-label"], 
       const R = c();
       he.value !== R && k(R);
     }, { immediate: !1 }), tt(() => t.stockGrain, ($, P) => {
-      $ !== P && j();
+      $ !== P && U();
     }, { immediate: !0 }), yn(() => {
-      j(), jt(() => o.value = !0);
+      U(), jt(() => o.value = !0);
     }), ($, P) => {
       const R = wa("Icon");
       return D(), ee("button", {
         type: "button",
         id: e.id,
-        class: bt(["c-btn orientation-button", { rot: O.value, square: ne.value, disabled: e.disabled, [W.value]: !0 }]),
+        class: bt(["c-btn orientation-button", { rot: O.value, square: ne.value, disabled: e.disabled, [G.value]: !0 }]),
         tabindex: "0",
         "aria-label": A(le)("general.part_orientation"),
         onClick: p
       }, [
-        ft(R, { name: q.value }, null, 8, ["name"])
-      ], 10, wb);
+        ft(R, { name: B.value }, null, 8, ["name"])
+      ], 10, Sb);
     };
   }
-}), Sb = { inheritAttrs: !1 }, xb = /* @__PURE__ */ xt({
-  ...Sb,
+}), Ib = { inheritAttrs: !1 }, Pb = /* @__PURE__ */ xt({
+  ...Ib,
   __name: "PlaningButton",
   setup(e) {
     return (n, t) => (D(), _e(yr, nn({ type: "planing" }, n.$attrs), null, 16));
   }
 });
-function Ib(e, n, t) {
+function Cb(e, n, t) {
   let a = null;
   tt(
     () => e.value ? { l: e.value.l, w: e.value.w } : null,
     (i) => {
       const o = typeof n == "number" ? n : n.value;
-      if (!qc(o) || !i || !e.value) return;
+      if (!Bc(o) || !i || !e.value) return;
       const u = i.w > i.l;
       if (a === null) {
         a = u;
@@ -13364,10 +13378,10 @@ function Ib(e, n, t) {
     { immediate: !0 }
   );
 }
-const Pb = {
+const Lb = {
   key: 0,
   class: "info"
-}, Cb = ["disabled"], Lb = /* @__PURE__ */ xt({
+}, Tb = ["disabled"], Eb = /* @__PURE__ */ xt({
   __name: "CheckoutField",
   props: {
     field: {
@@ -13453,7 +13467,7 @@ const Pb = {
   emits: ["update", "validation", "blur", "open-banding", "open-machining", "open-custom-products", "open-finish", "open-planing", "open-image-upload"],
   setup(e, { emit: n }) {
     const t = e, a = n, i = M(() => t.field.name === "banding" && rt(t.item) ? t.item : null);
-    Ib(i, en(t, "orientationModel"));
+    Cb(i, en(t, "orientationModel"));
     const o = ["orientationLock", "banding", "bandingOptions", "machining", "finish", "planing", "imageUpload"], u = M(() => o.includes(t.field.name) || t.field.name === "material" && t.typePrefix === "part" || t.field.name === "t" && t.thicknessOptions?.length > 0 || t.field.name === "w" && t.widthOptions?.length > 0), c = M(() => {
       try {
         const C = t.field.propertyPath || t.field.name;
@@ -13463,9 +13477,9 @@ const Pb = {
       }
     }), p = M(() => {
       if (t.field.custom && t.field.type) {
-        const W = t.field.type;
-        if (["checkbox", "select", "string", "integer", "unitDependent"].includes(W))
-          return W;
+        const G = t.field.type;
+        if (["checkbox", "select", "string", "integer", "unitDependent"].includes(G))
+          return G;
       }
       const C = {
         number: "unitDependent",
@@ -13481,7 +13495,7 @@ const Pb = {
       if (["l", "w", "t", "trim"].includes(t.field.name)) return "unitDependent";
       const O = C[t.field.type];
       return O || "string";
-    }), f = M(() => t.field.output ? t.field.output : null), v = M(() => t.field.options || []), I = M(() => !!(t.readonly || t.item?.readonly || t.fullStockDisabled)), k = M(() => t.item.isNew ? !1 : Ts(t.item, [t.field.name])), y = M(() => t.item.isNew ? !1 : Ts(t.item, [t.field.name], !0)), j = M(() => t.multiEdit || t.item.isNew || !1), z = M(() => t.materialOptions?.length > 0 && rt(t.item) ? !t.item.material : !1), ye = M(() => t.widthOptions?.length === 1), pe = M(() => t.field.info ? typeof t.field.info == "string" ? t.field.info : typeof t.field.info == "object" && c.value !== null && t.field.info[c.value] || null : null), ne = (C) => {
+    }), f = M(() => t.field.output ? t.field.output : null), v = M(() => t.field.options || []), I = M(() => !!(t.readonly || t.item?.readonly || t.fullStockDisabled)), k = M(() => t.item.isNew ? !1 : Ts(t.item, [t.field.name])), y = M(() => t.item.isNew ? !1 : Ts(t.item, [t.field.name], !0)), U = M(() => t.multiEdit || t.item.isNew || !1), z = M(() => t.materialOptions?.length > 0 && rt(t.item) ? !t.item.material : !1), ye = M(() => t.widthOptions?.length === 1), pe = M(() => t.field.info ? typeof t.field.info == "string" ? t.field.info : typeof t.field.info == "object" && c.value !== null && t.field.info[c.value] || null : null), ne = (C) => {
       a("update", C);
     }, he = (C, O) => {
       a("validation", C, O);
@@ -13489,7 +13503,7 @@ const Pb = {
       a("blur");
     };
     return (C, O) => u.value ? (D(), ee(Ot, { key: 1 }, [
-      e.field.name === "orientationLock" ? (D(), _e(kb, {
+      e.field.name === "orientationLock" ? (D(), _e(xb, {
         key: 0,
         rectangle: e.item,
         "stock-grain": e.stockGrain,
@@ -13497,7 +13511,7 @@ const Pb = {
         "button-background": "#2c8d8f",
         disabled: I.value,
         onUpdateOrientation: ne
-      }, null, 8, ["rectangle", "stock-grain", "orientation-model", "disabled"])) : e.field.name === "banding" ? (D(), _e(Ah, {
+      }, null, 8, ["rectangle", "stock-grain", "orientation-model", "disabled"])) : e.field.name === "banding" ? (D(), _e(Nh, {
         key: 1,
         "input-shape": A(rt)(e.item) ? e.item : null,
         open: e.bandingEnabled?.autoId === e.item.autoId,
@@ -13505,32 +13519,32 @@ const Pb = {
         "orientation-model": e.orientationModel,
         index: e.index,
         disabled: I.value || e.materialExtrasDisabled?.banding,
-        onClicked: O[0] || (O[0] = (W) => C.$emit("open-banding"))
-      }, null, 8, ["input-shape", "open", "stock-grain", "orientation-model", "index", "disabled"])) : e.field.name === "finish" ? (D(), _e(ub, {
+        onClicked: O[0] || (O[0] = (G) => C.$emit("open-banding"))
+      }, null, 8, ["input-shape", "open", "stock-grain", "orientation-model", "index", "disabled"])) : e.field.name === "finish" ? (D(), _e(db, {
         key: 2,
         "input-shape": A(rt)(e.item) ? e.item : null,
         open: !1,
         index: e.index,
         disabled: I.value || e.materialExtrasDisabled?.finish,
-        onClicked: O[1] || (O[1] = (W) => C.$emit("open-finish"))
-      }, null, 8, ["input-shape", "index", "disabled"])) : e.field.name === "planing" ? (D(), _e(xb, {
+        onClicked: O[1] || (O[1] = (G) => C.$emit("open-finish"))
+      }, null, 8, ["input-shape", "index", "disabled"])) : e.field.name === "planing" ? (D(), _e(Pb, {
         key: 3,
         "input-shape": A(rt)(e.item) ? e.item : null,
         open: !1,
         index: e.index,
         disabled: I.value || e.materialExtrasDisabled?.planing,
-        onClicked: O[2] || (O[2] = (W) => C.$emit("open-planing"))
-      }, null, 8, ["input-shape", "index", "disabled"])) : e.field.name === "machining" ? (D(), _e(gb, {
+        onClicked: O[2] || (O[2] = (G) => C.$emit("open-planing"))
+      }, null, 8, ["input-shape", "index", "disabled"])) : e.field.name === "machining" ? (D(), _e(bb, {
         key: 4,
         "input-shape": A(rt)(e.item) ? e.item : null,
         disabled: I.value || e.materialExtrasDisabled?.machining,
-        onOpen: O[3] || (O[3] = (W) => C.$emit("open-machining"))
-      }, null, 8, ["input-shape", "disabled"])) : e.field.name === "customProducts" ? (D(), _e(yb, {
+        onOpen: O[3] || (O[3] = (G) => C.$emit("open-machining"))
+      }, null, 8, ["input-shape", "disabled"])) : e.field.name === "customProducts" ? (D(), _e(kb, {
         key: 5,
         "input-shape": A(rt)(e.item) ? e.item : null,
         disabled: I.value,
-        onOpen: O[4] || (O[4] = (W) => C.$emit("open-custom-products"))
-      }, null, 8, ["input-shape", "disabled"])) : e.field.name === "material" && e.typePrefix === "part" && e.materialItems && e.materialItems.length > 0 ? (D(), _e(sb, {
+        onOpen: O[4] || (O[4] = (G) => C.$emit("open-custom-products"))
+      }, null, 8, ["input-shape", "disabled"])) : e.field.name === "material" && e.typePrefix === "part" && e.materialItems && e.materialItems.length > 0 ? (D(), _e(rb, {
         key: 6,
         id: `${e.typePrefix}-material-${e.index}`,
         value: c.value,
@@ -13616,10 +13630,10 @@ const Pb = {
         key: 10,
         type: "button",
         disabled: e.readonly,
-        onClick: O[5] || (O[5] = (W) => C.$emit("open-image-upload"))
+        onClick: O[5] || (O[5] = (G) => C.$emit("open-image-upload"))
       }, [
         ft(A(ki), { icon: ["fass", "image"] })
-      ], 8, Cb)) : ge("", !0)
+      ], 8, Tb)) : ge("", !0)
     ], 64)) : (D(), _e(Na, {
       key: 0,
       id: `${e.typePrefix}-${e.field.name}-${e.index}`,
@@ -13647,13 +13661,13 @@ const Pb = {
       text: e.field.text,
       issue: k.value,
       warning: y.value,
-      "disable-required-validation": j.value,
+      "disable-required-validation": U.value,
       "onUpdate:value": ne,
       onValidation: he,
       onBlur: Ie
     }, {
       default: cn(() => [
-        pe.value ? (D(), ee("p", Pb, [
+        pe.value ? (D(), ee("p", Lb, [
           ft(A(ki), { icon: ["fass", "info-circle"] }),
           dn(" " + Ce(pe.value), 1)
         ])) : ge("", !0),
@@ -13662,7 +13676,7 @@ const Pb = {
       _: 3
     }, 8, ["id", "data-field", "data-index", "type", "value", "label", "placeholder", "enable-label", "output", "options", "select-first-option-disabled", "disabled", "readonly", "required", "allow-zero", "true-value", "false-value", "default", "number-format", "min", "max", "multi-edit", "text", "issue", "warning", "disable-required-validation"]));
   }
-}), qn = window.__topLayerDialogStack ?? (window.__topLayerDialogStack = Q([]));
+}), Bn = window.__topLayerDialogStack ?? (window.__topLayerDialogStack = Q([]));
 function di(e) {
   return !!e && (e.matches?.(":popover-open") || e.open);
 }
@@ -13670,7 +13684,7 @@ const Pi = /* @__PURE__ */ new Set();
 function al(e, n) {
   e.inert = n, n ? Pi.add(e) : Pi.delete(e);
 }
-function Tb(e) {
+function Ob(e) {
   const n = [];
   let t = e.parentElement;
   for (; t && t !== document.body; )
@@ -13680,7 +13694,7 @@ function Tb(e) {
 function co() {
   for (const u of Pi) u.inert = !1;
   Pi.clear();
-  const e = qn.value, n = e[e.length - 1], t = n?.el ?? null, a = !!n?.modal, i = t ? new Set(Tb(t)) : /* @__PURE__ */ new Set(), o = (u) => {
+  const e = Bn.value, n = e[e.length - 1], t = n?.el ?? null, a = !!n?.modal, i = t ? new Set(Ob(t)) : /* @__PURE__ */ new Set(), o = (u) => {
     for (const c of Array.from(u.children)) {
       const p = c;
       if (p === t) {
@@ -13702,27 +13716,27 @@ function co() {
   for (const u of e)
     u.el && u !== n && al(u.el, !0);
 }
-function Eb() {
+function Ab() {
   const e = document.getElementById("smartcut-notices");
   e?.matches(":popover-open") && (e.hidePopover(), e.showPopover());
 }
-function Ob(e, n = {}) {
-  const t = /* @__PURE__ */ Symbol("top-layer-dialog"), a = M(() => qn.value.findIndex((f) => f.token === t));
+function Fb(e, n = {}) {
+  const t = /* @__PURE__ */ Symbol("top-layer-dialog"), a = M(() => Bn.value.findIndex((f) => f.token === t));
   function i() {
     const f = e.value;
     if (!f || di(f)) return;
     typeof f.showPopover == "function" ? f.showPopover() : typeof f.showModal == "function" ? f.showModal() : f.setAttribute("open", "");
     const v = n.modal ? n.modal() : !0;
-    qn.value.some((I) => I.token === t) || qn.value.push({ token: t, el: f, modal: v }), co(), Eb();
+    Bn.value.some((I) => I.token === t) || Bn.value.push({ token: t, el: f, modal: v }), co(), Ab();
   }
   function o() {
     const f = e.value;
     !f || !di(f) || (f.matches?.(":popover-open") && typeof f.hidePopover == "function" ? f.hidePopover() : f.open ? f.close() : f.removeAttribute("open"));
   }
   function u() {
-    const f = qn.value.findIndex((I) => I.token === t);
+    const f = Bn.value.findIndex((I) => I.token === t);
     if (f < 0) return !1;
-    const [v] = qn.value.splice(f, 1);
+    const [v] = Bn.value.splice(f, 1);
     return v?.el && (v.el.inert = !1), co(), !0;
   }
   function c(f) {
@@ -13731,18 +13745,18 @@ function Ob(e, n = {}) {
   function p() {
     const f = e.value;
     f && di(f) && o();
-    const v = qn.value.findIndex((I) => I.token === t);
-    v >= 0 && qn.value.splice(v, 1), f && (f.inert = !1), co();
+    const v = Bn.value.findIndex((I) => I.token === t);
+    v >= 0 && Bn.value.splice(v, 1), f && (f.inert = !1), co();
   }
   return { show: i, close: o, onClosed: u, onToggle: c, cleanup: p, isShown: di, stackIndex: a };
 }
-const Ab = {
+const Nb = {
   key: 0,
   class: "base-dialog__header"
-}, Fb = ["aria-label"], Nb = {
+}, Mb = ["aria-label"], _b = {
   key: 1,
   class: "base-dialog__footer"
-}, Mb = /* @__PURE__ */ xt({
+}, Db = /* @__PURE__ */ xt({
   __name: "BaseDialog",
   props: {
     open: { type: Boolean, default: void 0 },
@@ -13757,9 +13771,9 @@ const Ab = {
   setup(e, { expose: n, emit: t }) {
     const a = e, i = t, o = Q(null), u = Q(null), c = Q(null), p = Q({}), f = !1;
     function v() {
-      const q = c.value;
-      if (!q) return;
-      const $ = getComputedStyle(q);
+      const B = c.value;
+      if (!B) return;
+      const $ = getComputedStyle(B);
       p.value = {
         "font-family": $.fontFamily,
         "font-size": $.fontSize,
@@ -13771,41 +13785,41 @@ const Ab = {
       show: I,
       close: k,
       onClosed: y,
-      cleanup: j,
+      cleanup: U,
       isShown: z,
       stackIndex: ye
-    } = Ob(o, { modal: () => a.modal }), pe = M(() => ({
+    } = Fb(o, { modal: () => a.modal }), pe = M(() => ({
       "base-dialog__body--form": a.bodyForm,
       "smartcut-content": a.compact
     })), ne = M(() => ({ ...p.value }));
     function he() {
-      const q = o.value;
-      !q || z(q) || (v(), I(), i("opened"));
+      const B = o.value;
+      !B || z(B) || (v(), I(), i("opened"));
     }
     function Ie() {
       y() && (i("update:open", !1), i("closed"));
     }
-    function C(q) {
-      q.newState === "closed" && Ie();
+    function C(B) {
+      B.newState === "closed" && Ie();
     }
     function O() {
       k();
     }
-    function W(q) {
-      a.closeOnBackdrop && q.target === o.value && k();
+    function G(B) {
+      a.closeOnBackdrop && B.target === o.value && k();
     }
-    return tt(() => a.open, (q, $) => {
-      q !== void 0 && (q && !$ ? he() : !q && $ && k());
+    return tt(() => a.open, (B, $) => {
+      B !== void 0 && (B && !$ ? he() : !B && $ && k());
     }), yn(() => {
       a.open === !0 && he();
     }), Ti(() => {
-      j();
+      U();
     }), n({
       show: he,
       close: k,
       dialogRef: o,
       bodyRef: u
-    }), (q, $) => (D(), ee(Ot, null, [
+    }), (B, $) => (D(), ee(Ot, null, [
       Pe("span", {
         ref_key: "anchorRef",
         ref: c,
@@ -13822,13 +13836,13 @@ const Ab = {
           popover: "manual",
           class: bt(["base-dialog", [`base-dialog--${e.size}`, { "base-dialog--compact": e.compact, "base-dialog--stacked": A(ye) > 0 }]]),
           style: Yt(ne.value),
-          onClick: W,
+          onClick: G,
           onToggle: C,
           onClose: Ie,
           onKeydown: sl(O, ["esc"])
         }, [
-          q.$slots.header || e.title ? (D(), ee("header", Ab, [
-            an(q.$slots, "header", {}, () => [
+          B.$slots.header || e.title ? (D(), ee("header", Nb, [
+            an(B.$slots, "header", {}, () => [
               Pe("h3", null, Ce(e.title), 1),
               Pe("button", {
                 type: "button",
@@ -13836,7 +13850,7 @@ const Ab = {
                 "aria-label": A(le)("actions.close"),
                 onClick: $[0] || ($[0] = //@ts-ignore
                 (...P) => A(k) && A(k)(...P))
-              }, "×", 8, Fb)
+              }, "×", 8, Mb)
             ])
           ])) : ge("", !0),
           Pe("div", {
@@ -13844,19 +13858,19 @@ const Ab = {
             ref: u,
             class: bt(["base-dialog__body", pe.value])
           }, [
-            an(q.$slots, "default")
+            an(B.$slots, "default")
           ], 2),
-          q.$slots.footer ? (D(), ee("footer", Nb, [
-            an(q.$slots, "footer", { close: A(k) })
+          B.$slots.footer ? (D(), ee("footer", _b, [
+            an(B.$slots, "footer", { close: A(k) })
           ])) : ge("", !0)
         ], 38)
       ]))
     ], 64));
   }
-}), _b = { class: "full-stock-dialog__intro" }, Db = { class: "full-stock-dialog__options" }, $b = ["onClick"], Rb = { class: "full-stock-dialog__dim" }, Vb = {
+}), $b = { class: "full-stock-dialog__intro" }, Rb = { class: "full-stock-dialog__options" }, Vb = ["onClick"], qb = { class: "full-stock-dialog__dim" }, Bb = {
   key: 0,
   class: "full-stock-dialog__price"
-}, Bb = ["onClick"], qb = /* @__PURE__ */ xt({
+}, Ub = ["onClick"], jb = /* @__PURE__ */ xt({
   __name: "FullStockDialog",
   props: {
     open: { type: Boolean },
@@ -13883,7 +13897,7 @@ const Ab = {
     function f() {
       c || a("cancel"), c = !1;
     }
-    return (v, I) => (D(), _e(Mb, {
+    return (v, I) => (D(), _e(Db, {
       open: i.value,
       "onUpdate:open": I[0] || (I[0] = (k) => i.value = k),
       title: o.value,
@@ -13895,11 +13909,11 @@ const Ab = {
           type: "button",
           class: "c-btn c-btn--ghost",
           onClick: k
-        }, Ce(A(le)("actions.cancel")), 9, Bb)
+        }, Ce(A(le)("actions.cancel")), 9, Ub)
       ]),
       default: cn(() => [
-        Pe("div", _b, Ce(u.value), 1),
-        Pe("ul", Db, [
+        Pe("div", $b, Ce(u.value), 1),
+        Pe("ul", Rb, [
           (D(!0), ee(Ot, null, on(e.options, (k) => (D(), ee("li", {
             key: `${k.l}x${k.w}`,
             class: "full-stock-dialog__option"
@@ -13909,49 +13923,49 @@ const Ab = {
               class: "full-stock-dialog__option-btn",
               onClick: (y) => p(k)
             }, [
-              Pe("span", Rb, Ce(k.l) + " × " + Ce(k.w), 1),
-              k.cost != null && e.formatPrice ? (D(), ee("span", Vb, Ce(e.formatPrice(k.cost)), 1)) : ge("", !0)
-            ], 8, $b)
+              Pe("span", qb, Ce(k.l) + " × " + Ce(k.w), 1),
+              k.cost != null && e.formatPrice ? (D(), ee("span", Bb, Ce(e.formatPrice(k.cost)), 1)) : ge("", !0)
+            ], 8, Vb)
           ]))), 128))
         ])
       ]),
       _: 1
     }, 8, ["open", "title"]));
   }
-}), Ub = /* @__PURE__ */ pn(qb, [["__scopeId", "data-v-2dbce177"]]), jb = { class: "checkout-calculator-wrapper" }, Gb = {
+}), Gb = /* @__PURE__ */ pn(jb, [["__scopeId", "data-v-2dbce177"]]), Wb = { class: "checkout-calculator-wrapper" }, Kb = {
   key: 0,
   class: "row table-heading"
-}, Wb = {
+}, Hb = {
   key: 0,
   class: "cell center"
-}, Kb = {
+}, zb = {
   key: 1,
   class: "cell del"
-}, Hb = ["onClick"], zb = {
+}, Xb = ["onClick"], Zb = {
   key: 0,
   class: "cell"
-}, Xb = ["onClick"], Zb = {
+}, Jb = ["onClick"], Yb = {
   key: 1,
   class: "cell"
-}, Jb = ["disabled", "aria-label", "title", "onClick"], Yb = { class: "cell" }, Qb = ["disabled", "aria-label", "onClick"], ev = { class: "button-wrapper main" }, tv = ["aria-label"], nv = ["aria-label", "title", "disabled"], av = ["aria-label"], iv = { id: "part-count" }, ov = {
+}, Qb = ["disabled", "aria-label", "title", "onClick"], ev = { class: "cell" }, tv = ["disabled", "aria-label", "onClick"], nv = { class: "button-wrapper main" }, av = ["aria-label"], iv = ["aria-label", "title", "disabled"], ov = ["aria-label"], sv = { id: "part-count" }, lv = {
   key: 5,
   class: "pagination-controls"
-}, sv = { class: "c-btn-group" }, lv = ["disabled"], rv = ["disabled"], uv = { class: "pagination-info" }, cv = ["disabled"], dv = ["disabled"], fv = {
+}, rv = { class: "c-btn-group" }, uv = ["disabled"], cv = ["disabled"], dv = { class: "pagination-info" }, fv = ["disabled"], pv = ["disabled"], mv = {
   key: 7,
   id: "messages"
-}, pv = {
+}, gv = {
   key: 0,
   class: "heading"
-}, mv = { class: "content" }, gv = {
+}, hv = { class: "content" }, bv = {
   key: 8,
   id: "progress"
-}, hv = { id: "diagram-wrapper" }, bv = {
+}, vv = { id: "diagram-wrapper" }, yv = {
   key: 0,
   id: "stack"
-}, vv = {
+}, wv = {
   key: 3,
   class: "debug"
-}, yv = /* @__PURE__ */ xt({
+}, kv = /* @__PURE__ */ xt({
   __name: "EcommerceCalculator",
   props: {
     inputStock: {
@@ -14011,7 +14025,7 @@ const Ab = {
   },
   emits: ["inputs-changed", "calculating", "validation-error", "before-calculate", "result", "no-result", "log", "error"],
   setup(e, { expose: n, emit: t }) {
-    const a = Ht(() => import("./InputIssues-mOhtpKEQ.js")), i = Ht(() => import("./Machining-48Z-7Z0A.js")), o = Ht(() => import("./CustomProducts-B-gJtbZP.js")), u = Ht(() => import("./ImportCSV-CeUjIuSh.js")), c = Ht(() => import("./ObjectViewer-Cxeb4o8u.js")), p = Ht(() => import("./ImageUpload-B2LtBZCY.js")), f = Ht(() => import("./EcommerceGroups-6138Ka33.js")), v = () => import("./Diagram-DcDorCCM.js"), I = () => import("./Navigation-BFFuvM-p.js"), k = () => import("./StockNavigation-CXBxbpkg.js"), y = () => import("./CalculationSpinner-VkisDJoJ.js"), j = Ht(v), z = Ht(I), ye = Ht(k), pe = Ht(y);
+    const a = Ht(() => import("./InputIssues-BaKWl0fn.js")), i = Ht(() => import("./Machining-DL838a8e.js")), o = Ht(() => import("./CustomProducts-D86zQn1f.js")), u = Ht(() => import("./ImportCSV-BfEz-Mas.js")), c = Ht(() => import("./ObjectViewer-Bb35l8LH.js")), p = Ht(() => import("./ImageUpload-ESVwuNNt.js")), f = Ht(() => import("./EcommerceGroups-DYTYOorZ.js")), v = () => import("./Diagram-Bi8VM_Fk.js"), I = () => import("./Navigation-BloMp1hA.js"), k = () => import("./StockNavigation-CXBxbpkg.js"), y = () => import("./CalculationSpinner-BTT55H8Z.js"), U = Ht(v), z = Ht(I), ye = Ht(k), pe = Ht(y);
     let ne = !1;
     const he = Q(!1);
     function Ie() {
@@ -14022,8 +14036,8 @@ const Ab = {
     const {
       inputs: C,
       totalInputShapes: O,
-      getShapeGrainSummary: W,
-      updateNumberFormat: q,
+      getShapeGrainSummary: G,
+      updateNumberFormat: B,
       validateInputStock: $,
       // validateInputShapeField,
       // validateInputStockField,
@@ -14037,13 +14051,13 @@ const Ab = {
       validationIssues: ze,
       setExtrasOptionsFromPricing: Ye,
       getCentralizedOptions: ct
-    } = Pl(), { r: ce, updateFromResult: ke, stackedStock: Je, uniqueAddedShapes: Se, uniqueUsedStock: me, usedStock: de, activeStockAutoId: te, activeStock: U, setActiveStockAutoId: re } = nm();
+    } = Pl(), { r: ce, updateFromResult: ke, stackedStock: Je, uniqueAddedShapes: Se, uniqueUsedStock: me, usedStock: de, activeStockAutoId: te, activeStock: W, setActiveStockAutoId: re } = im();
     Yp({
       stockList: ce.stockList
     }, {
       stockList: { itemsPerPage: 10 }
     });
-    const { progress: $e, reset: Xe } = ql(), { addNotice: We } = Oi();
+    const { progress: $e, reset: Xe } = Bl(), { addNotice: We } = Oi();
     tt(() => C.inputStock.value?.length ?? 0, (s) => {
       s > 0 && Ie();
     }, { immediate: !0 }), tt(
@@ -14058,7 +14072,7 @@ const Ab = {
     tt(() => $e.value.complete, (s) => {
       s && (Mt.value = !0);
     }, { immediate: !0 });
-    const At = M(() => C.inputShapes.value.filter(rt)), yt = (s) => !s || !Array.isArray(s) ? [] : s.map((r) => Sd({ parts: [r] }).parts?.[0] || r), ue = e, se = t, Ze = Q(!1), Ae = Q(navigator?.language || "en-US"), Ke = ua(null), ot = window.location.hostname, pt = Q(!1), wt = Q(!0), Nt = Lu("Checkout/currentURL", window.location.href), Rt = Q([]), kt = Q(null), Vt = Q(null), An = Q(!1), mn = Q(!1), nt = Q(!1), Qn = Q(!1), wn = Q(!1), Fn = Q(Bc()), kn = Q(!1), Lt = Q(1), Tt = Q(10), { socket: sn } = um({
+    const At = M(() => C.inputShapes.value.filter(rt)), yt = (s) => !s || !Array.isArray(s) ? [] : s.map((r) => Sd({ parts: [r] }).parts?.[0] || r), ue = e, se = t, Ze = Q(!1), Ae = Q(navigator?.language || "en-US"), Ke = ua(null), ot = window.location.hostname, pt = Q(!1), wt = Q(!0), Nt = Lu("Checkout/currentURL", window.location.href), Rt = Q([]), kt = Q(null), Vt = Q(null), An = Q(!1), mn = Q(!1), nt = Q(!1), Qn = Q(!1), wn = Q(!1), Fn = Q(qc()), kn = Q(!1), Lt = Q(1), Tt = Q(10), { socket: sn } = dm({
       refs: {
         connected: pt,
         thinking: nt
@@ -14074,7 +14088,7 @@ const Ab = {
             }), nt.value = !1;
             return;
           }
-          if ((we.apiVersion || 3) === 2 ? Vt.value = vh(
+          if ((we.apiVersion || 3) === 2 ? Vt.value = wh(
             s.jobId,
             Se.value,
             me.value,
@@ -14083,7 +14097,7 @@ const Ab = {
             C.inputShapes.value,
             ce.metadata.value,
             we.resultOrientationModel
-          ) : Vt.value = yh(
+          ) : Vt.value = kh(
             s.jobId,
             Se.value,
             me.value,
@@ -14129,7 +14143,7 @@ const Ab = {
           });
         }
       }
-    }), Bt = {
+    }), qt = {
       enable: {
         diagram: !0,
         focus: !0,
@@ -14176,7 +14190,7 @@ const Ab = {
       partTrim: 0,
       currency: "USD",
       debug: !1
-    }, we = hn(Bt), Te = hn({
+    }, we = hn(qt), Te = hn({
       issues: [],
       warnings: [],
       // Saw identity — declared (not added on first write) so the profile-derived computeds
@@ -14221,10 +14235,10 @@ const Ab = {
         s.efficiencyOptions !== void 0 && typeof s.efficiencyOptions == "object" && Object.assign(Te.efficiencyOptions, s.efficiencyOptions), s.options !== void 0 && typeof s.options == "object" && (s.options.stockSelection !== void 0 && (Te.options.stockSelection = s.options.stockSelection), s.options.stackingMode !== void 0 && (Te.options.stackingMode = s.options.stackingMode), s.options.minSpacing !== void 0 && (Te.options.minSpacing = s.options.minSpacing)), s.db_id && (ea.value = String(s.db_id)), xc(Te, { door: "input", source: "EcommerceCalculator" });
       }
     }
-    const Pt = Q(null), Sn = M(() => !!we.enable?.groups && !ue.readonly), jn = Q(null), ln = Q(0), xn = Q(null), Ba = M(() => {
+    const Pt = Q(null), Sn = M(() => !!we.enable?.groups && !ue.readonly), jn = Q(null), ln = Q(0), xn = Q(null), qa = M(() => {
       const s = C.inputStock.value.map((r) => r.grain).filter((r) => !!r);
       return s.length ? s.every((r) => r === "l") ? "l" : s.every((r) => r === "w") ? "w" : s.some((r) => r === "l" || r === "w") ? "y" : "n" : "n";
-    }), qa = M(() => ({
+    }), Ba = M(() => ({
       numberFormat: we.numberFormat,
       decimalPlaces: we.decimalPlaces ?? 2,
       fractionRoundTo: we.fractionRoundTo ?? 0
@@ -14233,7 +14247,7 @@ const Ab = {
     }, x = (s) => {
       Pt.value = C.inputShapes.value.find((r) => r.autoId === s) ?? null;
     }, S = () => {
-    }, w = Q(!1), F = Q(""), G = Q(""), d = Q(!1), b = Q(null);
+    }, w = Q(!1), F = Q(""), j = Q(""), d = Q(!1), b = Q(null);
     function _(s) {
       const r = b.value;
       if (d.value = !1, b.value = null, !r) return;
@@ -14247,14 +14261,14 @@ const Ab = {
         };
       }
     }
-    function B() {
+    function q() {
       d.value = !1, b.value = null;
     }
     const Z = (s, r) => s ? Jt("ecommerce.calculator.part_named", { name: s }) : Jt("woodwork.part_with_id", { 0: r + 1 });
     tt(ze, (s) => {
-      s?.length > 0 ? (w.value = !0, F.value = le("ecommerce.validation.errors_heading"), G.value = s.map((r) => `${fi(r.message, r.context || r.params)} (${r.category.map((h) => le(`ecommerce.validation.category_${h}`)).join(", ")})`).join(`
+      s?.length > 0 ? (w.value = !0, F.value = le("ecommerce.validation.errors_heading"), j.value = s.map((r) => `${fi(r.message, r.context || r.params)} (${r.category.map((h) => le(`ecommerce.validation.category_${h}`)).join(", ")})`).join(`
 
-`)) : F.value === le("ecommerce.validation.errors_heading") && (w.value = !1, F.value = "", G.value = "");
+`)) : F.value === le("ecommerce.validation.errors_heading") && (w.value = !1, F.value = "", j.value = "");
     }, { deep: !0 });
     const ae = hn({
       banding: null,
@@ -14264,8 +14278,8 @@ const Ab = {
       machining: null,
       addon: null
       // imageUpload: null
-    }), X = Q([]), fe = Q([]), Ee = Q([]), qe = Q([]);
-    function Be(s) {
+    }), X = Q([]), fe = Q([]), Ee = Q([]), Be = Q([]);
+    function qe(s) {
       if (s.length > 1) return !0;
       if (s.length === 0) return !1;
       const r = s[0];
@@ -14313,13 +14327,13 @@ const Ab = {
     })), Cn = M(() => {
       const s = Ft.recut;
       return s?.enabled ? { limits: ef(s) } : null;
-    }), aa = M(() => lm({
+    }), aa = M(() => um({
       stockType: Te.stockType || "sheet",
       materials: X.value,
       minDimension: we.minDimension,
       orientationModel: we.orientationModel,
       ...we.fieldOrder && we.fieldOrder.length > 0 ? { allowedFieldIds: we.fieldOrder } : {}
-    })), He = Q([]), _t = M(() => mh(
+    })), He = Q([]), _t = M(() => hh(
       { vendor: Te.vendor, model: Te.model, softwareVersion: Te.softwareVersion },
       (we.labelFields || []).map((s) => s.id)
     ));
@@ -14358,7 +14372,7 @@ const Ab = {
       machining: !1,
       imageUpload: !1,
       fullStock: !1
-    }), Ga = (s, r) => r ? Kr(r, s).length > 0 ? !0 : s === "banding" ? !!Ri(r) : !!qt(r, s)?.sourceCatalogueKey : !1, wr = ["banding", "finish", "planing"], kr = (s) => we.enable?.[s] ? C.inputShapes.value.some((r) => Ga(s, r)) : !1, Xo = (s) => wr.includes(s) ? kr(s) : Fi.value[s] ?? !0, Wa = M(() => {
+    }), Ga = (s, r) => r ? Kr(r, s).length > 0 ? !0 : s === "banding" ? !!Ri(r) : !!Bt(r, s)?.sourceCatalogueKey : !1, wr = ["banding", "finish", "planing"], kr = (s) => we.enable?.[s] ? C.inputShapes.value.some((r) => Ga(s, r)) : !1, Xo = (s) => wr.includes(s) ? kr(s) : Fi.value[s] ?? !0, Wa = M(() => {
       const s = aa.value.fields.value, r = aa.value.allFieldsMap.value, h = s.filter((J) => Xo(J.name)), g = ["orientationLock", "banding", "finish", "planing", "machining", "imageUpload"], L = [];
       let N = null;
       const H = h.filter((J) => J.name !== "fullStock");
@@ -14482,18 +14496,18 @@ const Ab = {
           fullStock: "fullStock"
         };
         if (s) {
-          for (const h in Bt.enable)
+          for (const h in qt.enable)
             h in s && (we.enable[h] = s[h]);
           for (const h in r) {
-            const g = r[h], L = Kt(s, [g]), N = Bt.enable[g];
+            const g = r[h], L = Kt(s, [g]), N = qt.enable[g];
             Dt(h, L !== void 0 ? L : N);
           }
-          wn.value = Kt(s, ["csvImport"]) ?? Bt.enable?.csvImport;
+          wn.value = Kt(s, ["csvImport"]) ?? qt.enable?.csvImport;
         }
       },
       colors: (s) => {
         if (s)
-          for (const r in Bt.colors)
+          for (const r in qt.colors)
             r in s && (we.colors[r] = s[r]);
       },
       orientationModel: (s) => {
@@ -14537,7 +14551,7 @@ const Ab = {
       It.value && se("log", ["checkout init...", s]), s?.stockFilterEnabled && localStorage.removeItem("inputs/inputStock"), s?.parts && (s.parts = yt(s.parts));
       let r;
       try {
-        r = Wg(s);
+        r = Hg(s);
       } catch (g) {
         console.error("[init] validation FAILED:", g.message), se("error", g.message || le("ecommerce.calculator.invalid_init_data"));
         return;
@@ -14577,7 +14591,7 @@ const Ab = {
           additional: [le("ecommerce.calculator.extras_load_failed_hint")]
         });
       }
-      Br(r), ls(r), C.inputShapes.value.length && ds(), mn.value = !0, It.value && se("log", ["init complete"]);
+      qr(r), ls(r), C.inputShapes.value.length && ds(), mn.value = !0, It.value && se("log", ["init complete"]);
       const h = new CustomEvent("smartcut/initComplete");
       window.dispatchEvent(h), jt(() => {
         Jo.value && !nu() && alert(le("ecommerce.calculator.credit_tampered"));
@@ -14735,7 +14749,7 @@ const Ab = {
     }, Vr = (s, r) => {
       s?.isNew && (s.isNew = !1), s.validate({ fields: [r] }), ["l", "w", "t"].includes(r) && Qo(s), Mi(s);
     }, Ni = (s) => {
-      const r = W(s);
+      const r = G(s);
       return r === "l" || r === "w" ? r : "";
     }, Mi = (s) => {
       if (!s || s.isNew) return;
@@ -14782,10 +14796,10 @@ const Ab = {
     const Qo = (s) => {
       if (na.value && s && !s.isNew && !(!s.l && !s.w))
         try {
-          const r = kg(s, na.value, { stockGrain: Ni(s) });
+          const r = xg(s, na.value, { stockGrain: Ni(s) });
           if (s.issues && (s.issues = s.issues.filter((h) => !h.category?.includes("part"))), !r.valid && r.violations.length > 0)
             for (const h of r.violations) {
-              const g = Sg(h), L = h.dimension === "longSide" ? "l" : h.dimension === "shortSide" ? "w" : h.dimension === "t" ? "t" : null;
+              const g = Ig(h), L = h.dimension === "longSide" ? "l" : h.dimension === "shortSide" ? "w" : h.dimension === "t" ? "t" : null;
               new ht({
                 item: s,
                 type: "error",
@@ -14798,7 +14812,7 @@ const Ab = {
         } catch (r) {
           console.error("[CHECKOUT] Error validating part:", r);
         }
-    }, Br = (s) => {
+    }, qr = (s) => {
       if (Kt(we, ["enable", "machining"]) && s?.machining) {
         for (const r in at)
           s.machining[r] && (at[r] = s.machining[r]);
@@ -14811,7 +14825,7 @@ const Ab = {
           }, De.options.length && (at.banding.options = De.options), De.labels.length && (at.banding.labels = De.labels), Ns(De.pricing) && (at.banding.pricing = De.pricing);
         }
       }
-    }, qr = (s = null) => {
+    }, Br = (s = null) => {
       Pt.value = s, s && rt(s) && s.l && s.w ? Ze.value = !0 : alert(le("machining.enter_dimensions_first"));
     }, Ur = () => {
       Ze.value = !1;
@@ -14836,16 +14850,16 @@ const Ab = {
         fe.value.length > 1 && Dt("t", !0);
       }
     }, Di = (s = []) => {
-      if (qe.value = [], !s.length) {
+      if (Be.value = [], !s.length) {
         Dt("w", !1);
         return;
       }
       for (const r of s) {
         if (!r?.w) continue;
         const h = be({ v: r.w });
-        qe.value.includes(h) || qe.value.push(h);
+        Be.value.includes(h) || Be.value.push(h);
       }
-      qe.value.length >= 1 ? Dt("w", !0) : Dt("w", !1);
+      Be.value.length >= 1 ? Dt("w", !0) : Dt("w", !1);
     }, ns = (s) => {
       if (!s) return { thicknesses: [], bondedThicknesses: [] };
       if (!X.value?.length)
@@ -14899,10 +14913,10 @@ const Ab = {
     }, as = (s) => s ? ns({ material: s }).thicknesses.map((r) => be({ v: r })).filter((r) => typeof r == "number" && Number.isFinite(r)) : [], is = (s) => {
       if (!s) return [];
       if (!X.value?.length || !s.material)
-        return qe.value;
+        return Be.value;
       const r = X.value.find((h) => h.name === s.material);
       if (!r)
-        return qe.value;
+        return Be.value;
       if (s.t != null && C.inputStock?.value?.length) {
         const h = be({ v: s.t }), g = /* @__PURE__ */ new Set();
         for (const L of C.inputStock.value)
@@ -14910,8 +14924,8 @@ const Ab = {
         if (g.size > 0)
           return Array.from(g).sort((L, N) => L - N);
       }
-      return r.widths || qe.value;
-    }, $i = (s) => s === "banding" ? De : s === "finish" ? it : s === "planing" ? Ue : null, qt = (s, r) => vr(Ya(s?.stock?.db_id) || null, r), Ri = (s) => xh(Ya(s?.stock?.db_id) || null), os = (s) => {
+      return r.widths || Be.value;
+    }, $i = (s) => s === "banding" ? De : s === "finish" ? it : s === "planing" ? Ue : null, Bt = (s, r) => vr(Ya(s?.stock?.db_id) || null, r), Ri = (s) => Ph(Ya(s?.stock?.db_id) || null), os = (s) => {
       switch (s) {
         case "banding":
           return Ft.groups;
@@ -14932,8 +14946,8 @@ const Ab = {
         ...g?.length && { locationGroups: g }
       }, H = { options: [], labels: [], pricing: {}, displayNames: {} };
       if (!s?.material) return N;
-      const V = qt(s, r);
-      if (!wh(V))
+      const V = Bt(s, r);
+      if (!Sh(V))
         return h?.containsCatalogueLinked ? H : N;
       const oe = V.code || V.name, J = V.groups;
       if (J && J.length > 0) {
@@ -14957,7 +14971,7 @@ const Ab = {
           locationGroups: Hn
         };
       }
-      const ve = kh(V, h, oe), Me = V.labels?.length ? V.labels : [_a(r)], Ne = Ih(V, r) ? [] : fs(ve, Me), st = V.displayNames && typeof V.displayNames == "object" ? { ...V.displayNames } : { ...h?.displayNames ?? {} };
+      const ve = xh(V, h, oe), Me = V.labels?.length ? V.labels : [_a(r)], Ne = Ch(V, r) ? [] : fs(ve, Me), st = V.displayNames && typeof V.displayNames == "object" ? { ...V.displayNames } : { ...h?.displayNames ?? {} };
       V.code && V.name && V.code !== V.name && (st[V.code] = V.name);
       const Et = { ...L || {} }, Qe = V.pricingFormula;
       if (typeof Qe == "string" && Qe.trim()) {
@@ -15071,15 +15085,15 @@ const Ab = {
             if (N.widths)
               for (const H of N.widths)
                 L.add(be({ v: H }));
-          qe.value = Array.from(L).sort((N, H) => N - H);
+          Be.value = Array.from(L).sort((N, H) => N - H);
         }
-        Dt("material", Be(X.value)), fe.value.length > 1 ? Dt("t", !0) : Dt("t", !1), Te.stockType === "linear" && qe.value.length > 1 ? Dt("w", !0) : Te.stockType === "linear" && Dt("w", !1);
+        Dt("material", qe(X.value)), fe.value.length > 1 ? Dt("t", !0) : Dt("t", !1), Te.stockType === "linear" && Be.value.length > 1 ? Dt("w", !0) : Te.stockType === "linear" && Dt("w", !1);
       } else
         ts(s.stock);
       Te.stockType === "linear" && !X.value?.length && Di(s.stock);
     }, zr = (s) => {
       if (!s?.length) {
-        X.value = [], fe.value = [], qe.value = [];
+        X.value = [], fe.value = [], Be.value = [];
         return;
       }
       if (s.some((h) => h?.material)) {
@@ -15162,9 +15176,9 @@ const Ab = {
             if (H.widths)
               for (const V of H.widths)
                 N.add(be({ v: V }));
-          qe.value = Array.from(N).sort((H, V) => H - V);
+          Be.value = Array.from(N).sort((H, V) => H - V);
         }
-        Dt("material", Be(X.value)), Dt("t", fe.value.length > 1), Te.stockType === "linear" && Dt("w", qe.value.length > 1);
+        Dt("material", qe(X.value)), Dt("t", fe.value.length > 1), Te.stockType === "linear" && Dt("w", Be.value.length > 1);
       } else
         ts(s), Te.stockType === "linear" && Di(s);
     }, Xr = (s, r = null) => {
@@ -15184,7 +15198,7 @@ const Ab = {
       })) : [];
     };
     function Jr(s) {
-      return s?.length ? s.map((r) => Lh(r)) : [];
+      return s?.length ? s.map((r) => Eh(r)) : [];
     }
     const Yr = (s) => {
       const r = is(s);
@@ -15230,11 +15244,11 @@ const Ab = {
           // The resolved extra's id drives the picker's on-demand
           // `/extras/:id/levels` fetch. Present whenever the catalogue picker
           // renders (catalogue-linked stock carries a resolved extra with _id).
-          catalogueExtraId: String(qt(s, "banding")?._id || ""),
+          catalogueExtraId: String(Bt(s, "banding")?._id || ""),
           catalogueMaxGap: Ft.maxGap,
           cataloguePerSide: Ft.perSide,
-          extraName: qt(s, "banding")?.name,
-          pricePerLength: qt(s, "banding")?.price
+          extraName: Bt(s, "banding")?.name,
+          pricePerLength: Bt(s, "banding")?.price
         })
       },
       {
@@ -15244,10 +15258,10 @@ const Ab = {
         show: (s) => Ga("finish", s),
         extraProps: (s) => ({
           priceLabel: iu.value,
-          catalogueKey: qt(s, "finish")?.sourceCatalogueKey || "",
-          catalogueExtraId: String(qt(s, "finish")?._id || ""),
-          extraName: qt(s, "finish")?.name,
-          pricePerLength: qt(s, "finish")?.price
+          catalogueKey: Bt(s, "finish")?.sourceCatalogueKey || "",
+          catalogueExtraId: String(Bt(s, "finish")?._id || ""),
+          extraName: Bt(s, "finish")?.name,
+          pricePerLength: Bt(s, "finish")?.price
         })
       },
       {
@@ -15256,10 +15270,10 @@ const Ab = {
         fallbackLocations: gn.locations,
         show: (s) => Ga("planing", s),
         extraProps: (s) => ({
-          catalogueKey: qt(s, "planing")?.sourceCatalogueKey || "",
-          catalogueExtraId: String(qt(s, "planing")?._id || ""),
-          extraName: qt(s, "planing")?.name,
-          pricePerLength: qt(s, "planing")?.price
+          catalogueKey: Bt(s, "planing")?.sourceCatalogueKey || "",
+          catalogueExtraId: String(Bt(s, "planing")?._id || ""),
+          extraName: Bt(s, "planing")?.name,
+          pricePerLength: Bt(s, "planing")?.price
         })
       }
     ]), lu = (s, r) => {
@@ -15292,7 +15306,7 @@ const Ab = {
     }, us = (s) => {
       const r = Object.keys(s);
       return r.length ? Math.max(...r.map((h) => h.split("|").length)) : 0;
-    }, Bi = (s, r, h) => s ? af(
+    }, qi = (s, r, h) => s ? af(
       Object.keys(s).map((g) => g.split("|")),
       h,
       r
@@ -15327,11 +15341,11 @@ const Ab = {
       kt.value = kt.value === s ? null : s;
     }, mu = (s) => {
       we.maxParts > 0 && O.value >= we.maxParts || ie(s);
-    }, qi = (s = 1) => {
+    }, Bi = (s = 1) => {
       for (let r = s; r--; ) {
         let h = {
           l: null,
-          w: Te.stockType === "linear" && qe.value.length === 1 ? qe.value[0] : null,
+          w: Te.stockType === "linear" && Be.value.length === 1 ? Be.value[0] : null,
           t: fe.value.length ? fe.value[0] : null,
           q: 1,
           material: X.value?.length === 1 ? X.value[0].name : "",
@@ -15351,9 +15365,9 @@ const Ab = {
         // Always set quantity to 1
         ...s
       }, h = R(r);
-      return h && (Te.stockType === "linear" && qe.value.length === 1 && !h.w && (h.w = qe.value[0]), fe.value.length && !h.t && (h.t = fe.value[0]), X.value?.length === 1 && !h.material && mt(h.autoId, X.value[0].name), De?.labels?.length && Vn(h, "banding", De.options, De.labels), it?.labels?.length && Vn(h, "finish", it.options, it.labels), Ue?.labels?.length && Vn(h, "planing", Ue.options, Ue.labels)), h;
+      return h && (Te.stockType === "linear" && Be.value.length === 1 && !h.w && (h.w = Be.value[0]), fe.value.length && !h.t && (h.t = fe.value[0]), X.value?.length === 1 && !h.material && mt(h.autoId, X.value[0].name), De?.labels?.length && Vn(h, "banding", De.options, De.labels), it?.labels?.length && Vn(h, "finish", it.options, it.labels), Ue?.labels?.length && Vn(h, "planing", Ue.options, Ue.labels)), h;
     }, gu = (s) => {
-      Bm(
+      Um(
         s,
         fe.value,
         Ee.value,
@@ -15362,7 +15376,7 @@ const Ab = {
     }, cs = () => {
       Xe(), re(null), ce.stockList.value = [], ce.shapeList.value = [], ce.cutList.value = [];
     }, Ui = () => {
-      C.inputShapes.value.length = 0, ue.inputType !== "formula" && jt(() => qi());
+      C.inputShapes.value.length = 0, ue.inputType !== "formula" && jt(() => Bi());
     }, Ya = (s) => {
       if (s)
         return C.inputStock.value.find((r) => r.db_id === s);
@@ -15377,7 +15391,7 @@ const Ab = {
       const h = ["banding", "finish", "planing"];
       for (const g of h) {
         const L = s.extras[g];
-        if (!L || qt(s, g)?.sourceCatalogueKey) continue;
+        if (!L || Bt(s, g)?.sourceCatalogueKey) continue;
         const H = hu(s, g);
         if (L.faces)
           for (const V of ["a", "b"]) {
@@ -15437,7 +15451,7 @@ const Ab = {
     }, yu = async () => {
       if (Ie(), se("calculating"), nt.value) return !1;
       nt.value = !0, Qn.value = !1, ds();
-      const s = await wm({
+      const s = await Sm({
         t: le,
         partTrim: we.partTrim,
         maxShapes: we.maxParts || 1e3,
@@ -15509,7 +15523,7 @@ const Ab = {
         inputSaw: C.inputSaw.value.toData(),
         inputShapes: L.map((V) => V.toData()),
         inputStock: h.map((V) => {
-          const oe = Th(V.toData()), J = Vm(V);
+          const oe = Oh(V.toData()), J = Bm(V);
           return J != null && (oe.t = J), oe;
         }),
         inputUserGroups: Sn.value ? C.inputUserGroups.value.map((V) => V.toData()) : [],
@@ -15535,7 +15549,7 @@ const Ab = {
           planing: { sku: Ue.codes, name: Ue.displayNames }
         },
         source: "checkout",
-        sourceVersion: "4.6.5"
+        sourceVersion: "4.6.6"
       };
       if (Gn.value?.enabled && Gn.value?.rules?.length > 0) {
         const V = zs(
@@ -15677,7 +15691,7 @@ const Ab = {
     }, Su = (s) => {
       C.inputShapes.value.length = 0, jt(() => {
         for (const r of s)
-          r.t = C.inputStock.value?.[0]?.t ?? null, Te.stockType === "linear" && qe.value.length === 1 && !r.w && (r.w = qe.value[0]), Ja(r);
+          r.t = C.inputStock.value?.[0]?.t ?? null, Te.stockType === "linear" && Be.value.length === 1 && !r.w && (r.w = Be.value[0]), Ja(r);
       });
     };
     tt(() => ue.inputStock, (s) => {
@@ -15697,7 +15711,7 @@ const Ab = {
       if (C.inputStock.value.length) {
         if (!C.inputShapes.value.length)
           ue.inputType !== "formula" && jt(() => {
-            C.inputShapes.value.length || qi();
+            C.inputShapes.value.length || Bi();
           });
         else if (X.value.length === 1) {
           const g = X.value[0];
@@ -15713,7 +15727,7 @@ const Ab = {
       }
     }, { immediate: !0 }), tt(C.inputShapes, (s) => {
       se("inputs-changed"), s.forEach((r) => {
-        if (Te.stockType === "linear" && qe.value.length && (!r.w || !qe.value.includes(be({ v: r.w }))) && (r.w = qe.value[0]), r.material) {
+        if (Te.stockType === "linear" && Be.value.length && (!r.w || !Be.value.includes(be({ v: r.w }))) && (r.w = Be.value[0]), r.material) {
           const h = as(r.material);
           h.length && !h.includes(be({ v: r.t })) && (r.t = h[0]);
         }
@@ -15729,7 +15743,7 @@ const Ab = {
         }
       }
     }), tt(() => we.numberFormat, (s) => {
-      q(s);
+      B(s);
     }), tt(C.inputStock, (s) => {
       Te.stockType === "linear" && Di(s.map((r) => r.toData()));
     }, { deep: !0 }), tt(() => Te, (s) => {
@@ -15748,7 +15762,7 @@ const Ab = {
     }), n({
       init: Dr,
       clear: Ui,
-      getAvailablePricingOptions: Bi,
+      getAvailablePricingOptions: qi,
       getExtrasPrice: uu,
       formatPrice: ue.formatPrice,
       findExtrasPrice: ue.findExtrasPrice,
@@ -15758,7 +15772,7 @@ const Ab = {
       initMaterialsThicknesses: ls
     }), (s, r) => {
       const h = wa("Icon");
-      return D(), ee("div", jb, [
+      return D(), ee("div", Wb, [
         It.value ? (D(), _e(A(c), {
           key: 0,
           title: "Ecommerce Calculator Debug",
@@ -15803,7 +15817,7 @@ const Ab = {
             options: at,
             "find-extras-price": e.findExtrasPrice,
             "get-extras-price": A(Zi),
-            "get-available-pricing-options": Bi,
+            "get-available-pricing-options": qi,
             "format-price": e.formatPrice,
             "custom-machining-products": Wr(Pt.value),
             onClose: Ur
@@ -15841,14 +15855,14 @@ const Ab = {
             class: "inputs no-margin-top grid-table",
             style: Yt({ "grid-template-columns": Ir.value })
           }, [
-            A(C).inputShapes.value.length ? (D(), ee("div", Gb, [
+            A(C).inputShapes.value.length ? (D(), ee("div", Kb, [
               r[8] || (r[8] = Pe("div", { class: "cell id" }, null, -1)),
               (D(!0), ee(Ot, null, on(Wa.value, (g) => (D(), ee("div", {
                 key: g.name,
                 class: bt(["cell", { center: ["orientationLock", "bandingOptions", "finish", "machining", "imageUpload"].includes(g.name) || g.type === "boolean" }])
               }, Ce(A(le)(g.label)), 3))), 128)),
-              It.value ? (D(), ee("div", Wb, " Info ")) : ge("", !0),
-              Ka.value ? (D(), ee("div", Kb)) : ge("", !0),
+              It.value ? (D(), ee("div", Hb, " Info ")) : ge("", !0),
+              Ka.value ? (D(), ee("div", zb)) : ge("", !0),
               r[9] || (r[9] = Pe("div", { class: "cell del" }, null, -1))
             ])) : ge("", !0),
             (D(!0), ee(Ot, null, on(Pr.value, (g, L) => (D(), ee("div", {
@@ -15866,12 +15880,12 @@ const Ab = {
                     color: we.colors.text
                   })
                 }, Ce(Cr.value + L + 1), 5)
-              ], 10, Hb),
+              ], 10, Xb),
               (D(!0), ee(Ot, null, on(Wa.value, (N) => (D(), ee("div", {
                 key: N.name,
                 class: "cell"
               }, [
-                g ? (D(), _e(Lb, {
+                g ? (D(), _e(Eb, {
                   key: 0,
                   field: N,
                   item: g,
@@ -15880,7 +15894,7 @@ const Ab = {
                   readonly: e.readonly || !!g.readonly,
                   "number-format": we.numberFormat,
                   "orientation-model": we.orientationModel,
-                  "stock-grain": A(W)(g),
+                  "stock-grain": A(G)(g),
                   "material-options": X.value?.map((H) => ({ label: H.displayName || H.name, value: H.name })) || [],
                   "material-items": Jr(X.value),
                   "thickness-options": N.name === "t" ? Zr(g) : [],
@@ -15892,21 +15906,21 @@ const Ab = {
                   onValidation: r[3] || (r[3] = (H, V) => Rr()),
                   onBlur: () => Vr(g, N.name),
                   onOpenBanding: (H) => Qa("banding", g),
-                  onOpenMachining: (H) => qr(g),
+                  onOpenMachining: (H) => Br(g),
                   onOpenCustomProducts: (H) => jr(g),
                   onOpenFinish: (H) => Qa("finish", g),
                   onOpenPlaning: (H) => Qa("planing", g),
                   onOpenImageUpload: (H) => pu(L)
                 }, null, 8, ["field", "item", "index", "readonly", "number-format", "orientation-model", "stock-grain", "material-options", "material-items", "thickness-options", "width-options", "banding-enabled", "full-stock-disabled", "material-extras-disabled", "onUpdate", "onBlur", "onOpenBanding", "onOpenMachining", "onOpenCustomProducts", "onOpenFinish", "onOpenPlaning", "onOpenImageUpload"])) : ge("", !0)
               ]))), 128)),
-              It.value ? (D(), ee("div", zb, [
+              It.value ? (D(), ee("div", Zb, [
                 Pe("button", {
                   class: bt(["c-btn", { selected: ae.info === L }]),
                   type: "button",
                   onClick: (N) => Qa("info", g)
-                }, " i ", 10, Xb)
+                }, " i ", 10, Jb)
               ])) : ge("", !0),
-              Ka.value ? (D(), ee("div", Zb, [
+              Ka.value ? (D(), ee("div", Yb, [
                 Pe("button", {
                   disabled: !!g.readonly || we.maxParts > 0 && A(O) >= we.maxParts,
                   type: "button",
@@ -15916,9 +15930,9 @@ const Ab = {
                   onClick: (N) => mu(g.autoId)
                 }, [
                   ft(h, { icon: ["fass", "copy"] })
-                ], 8, Jb)
+                ], 8, Qb)
               ])) : ge("", !0),
-              Pe("div", Yb, [
+              Pe("div", ev, [
                 Pe("button", {
                   disabled: A(C).inputShapes.value.length <= 1 || e.readonly || !!g.readonly,
                   type: "button",
@@ -15927,7 +15941,7 @@ const Ab = {
                   onClick: (N) => A(P)(g.autoId)
                 }, [
                   ft(h, { icon: ["fass", "trash"] })
-                ], 8, Qb)
+                ], 8, tv)
               ]),
               ft(A(a), {
                 item: g,
@@ -15949,8 +15963,8 @@ const Ab = {
                   "find-extras-price": ue.findExtrasPrice,
                   "get-price": ru,
                   "orientation-model": we.orientationModel,
-                  "stock-grain": A(W)(g),
-                  "get-available-pricing-options": Bi,
+                  "stock-grain": A(G)(g),
+                  "get-available-pricing-options": qi,
                   "allow-custom-names": !1,
                   debug: It.value
                 }, { ref_for: !0 }, { ...lu(g, N), ...N.extraProps(g) }), null, 16, ["shape", "shape-index", "extra-type", "extra-label", "extra-keys", "user-friendly-field-map", "part-columns", "format-price", "find-extras-price", "orientation-model", "stock-grain", "debug"])) : ge("", !0)
@@ -15976,17 +15990,17 @@ const Ab = {
               }, null, 8, ["prefix", "unique-id", "shape-id", "style", "images", "debug"])) : ge("", !0)
             ], 2))), 128))
           ], 4),
-          Pe("div", ev, [
+          Pe("div", nv, [
             e.readonly ? ge("", !0) : (D(), ee("button", {
               key: 0,
               class: "add c-btn",
               type: "button",
               "aria-label": `${A(le)("actions.add")} ${A(si)(A(le)("woodwork.part"))}`,
-              onClick: r[4] || (r[4] = (g) => qi())
+              onClick: r[4] || (r[4] = (g) => Bi())
             }, [
               ft(h, { icon: ["fass", "plus-large"] }),
               dn(" " + Ce(`${A(le)("actions.add")} ${A(si)(A(le)("woodwork.part"))}`), 1)
-            ], 8, tv)),
+            ], 8, av)),
             Pe("button", {
               id: "calculate-button",
               class: "c-btn calculate",
@@ -15998,7 +16012,7 @@ const Ab = {
             }, [
               ft(h, { icon: ["fass", "calculator"] }),
               dn(Ce(A(le)("actions.calculate")), 1)
-            ], 8, nv),
+            ], 8, iv),
             e.readonly ? ge("", !0) : (D(), ee("button", {
               key: 1,
               class: "c-btn c-btn--delete",
@@ -16007,8 +16021,8 @@ const Ab = {
               onClick: r[6] || (r[6] = (g) => Ui())
             }, [
               ft(h, { icon: ["fass", "trash"] })
-            ], 8, av)),
-            Pe("div", iv, Ce(A(O)) + Ce(we?.maxParts ? "/" + we.maxParts : ""), 1)
+            ], 8, ov)),
+            Pe("div", sv, Ce(A(O)) + Ce(we?.maxParts ? "/" + we.maxParts : ""), 1)
           ]),
           Sn.value && !e.readonly ? (D(), _e(A(f), {
             key: 4,
@@ -16016,13 +16030,13 @@ const Ab = {
             ref: xn,
             "selected-shape": jn.value,
             "selected-shape-counter": ln.value,
-            "stock-grain": Ba.value,
-            "format-options": qa.value,
+            "stock-grain": qa.value,
+            "format-options": Ba.value,
             onHighlightShape: x,
             onClearHighlight: S
           }, null, 8, ["selected-shape", "selected-shape-counter", "stock-grain", "format-options"])) : ge("", !0),
-          Sa.value && Wn.value > 1 ? (D(), ee("div", ov, [
-            Pe("div", sv, [
+          Sa.value && Wn.value > 1 ? (D(), ee("div", lv, [
+            Pe("div", rv, [
               Pe("button", {
                 type: "button",
                 class: "c-btn",
@@ -16030,7 +16044,7 @@ const Ab = {
                 onClick: Lr
               }, [
                 ft(h, { icon: ["fass", "chevrons-left"] })
-              ], 8, lv),
+              ], 8, uv),
               Pe("button", {
                 type: "button",
                 class: "c-btn",
@@ -16038,8 +16052,8 @@ const Ab = {
                 onClick: Tr
               }, [
                 ft(h, { icon: ["fass", "chevron-left"] })
-              ], 8, rv),
-              Pe("span", uv, Ce(Lt.value) + " / " + Ce(Wn.value), 1),
+              ], 8, cv),
+              Pe("span", dv, Ce(Lt.value) + " / " + Ce(Wn.value), 1),
               Pe("button", {
                 type: "button",
                 class: "c-btn",
@@ -16047,7 +16061,7 @@ const Ab = {
                 onClick: Er
               }, [
                 ft(h, { icon: ["fass", "chevron-right"] })
-              ], 8, cv),
+              ], 8, fv),
               Pe("button", {
                 type: "button",
                 class: "c-btn",
@@ -16055,7 +16069,7 @@ const Ab = {
                 onClick: Or
               }, [
                 ft(h, { icon: ["fass", "chevrons-right"] })
-              ], 8, dv)
+              ], 8, pv)
             ])
           ])) : ge("", !0),
           wn.value && !e.readonly ? (D(), _e(A(u), {
@@ -16070,11 +16084,11 @@ const Ab = {
             "show-template": we.enable?.csvTemplate !== !1,
             onImport: Su
           }, null, 8, ["number-format", "custom-fields", "banding-options", "banding-labels", "finish-options", "finish-labels", "show-template"])) : ge("", !0),
-          w.value ? (D(), ee("div", fv, [
-            F.value ? (D(), ee("div", pv, Ce(F.value), 1)) : ge("", !0),
-            Pe("pre", mv, Ce(G.value), 1)
+          w.value ? (D(), ee("div", mv, [
+            F.value ? (D(), ee("div", gv, Ce(F.value), 1)) : ge("", !0),
+            Pe("pre", hv, Ce(j.value), 1)
           ])) : ge("", !0),
-          (we.enable?.diagram ? nt.value && !A($e).complete || A($e).complete && !he.value : nt.value || A($e).complete) ? (D(), ee("div", gv, [
+          (we.enable?.diagram ? nt.value && !A($e).complete || A($e).complete && !he.value : nt.value || A($e).complete) ? (D(), ee("div", bv, [
             ft(A(pe), {
               size: 50,
               number: A($e).shapeCount,
@@ -16082,9 +16096,9 @@ const Ab = {
               "show-number": we.enable?.progressNumber
             }, null, 8, ["number", "complete", "show-number"])
           ])) : ge("", !0),
-          Eo(Pe("div", hv, [
-            A(U)?.saw?.stockType !== "roll" ? (D(), ee("div", bv, Ce(A(U)?.stack?.number ? A(U).stack.number : 1), 1)) : ge("", !0),
-            Mt.value ? (D(), _e(A(j), {
+          Eo(Pe("div", vv, [
+            A(W)?.saw?.stockType !== "roll" ? (D(), ee("div", yv, Ce(A(W)?.stack?.number ? A(W).stack.number : 1), 1)) : ge("", !0),
+            Mt.value ? (D(), _e(A(U), {
               key: 1,
               "element-id": "diagram",
               "number-format": we.numberFormat,
@@ -16111,7 +16125,7 @@ const Ab = {
             onShowStock: A(re)
           }, null, 8, ["active-stock-id", "stock-list", "primary-color", "secondary-color", "onShowStock"])) : ge("", !0)
         ], 6)) : ge("", !0),
-        It.value ? (D(), ee("div", vv, [
+        It.value ? (D(), ee("div", wv, [
           ft(A(c), {
             data: [A(C)?.inputShapes?.value?.[0]],
             paths: ["inputShapes"]
@@ -16122,7 +16136,7 @@ const Ab = {
             paths: ["checkoutResult"]
           }, null, 8, ["data"])
         ])) : ge("", !0),
-        ft(Ub, {
+        ft(Gb, {
           open: d.value,
           "onUpdate:open": r[7] || (r[7] = (g) => d.value = g),
           options: b.value?.options || [],
@@ -16130,16 +16144,16 @@ const Ab = {
           thickness: b.value?.shape?.t,
           "format-price": ue.formatPrice,
           onPick: _,
-          onCancel: B
+          onCancel: q
         }, null, 8, ["open", "options", "material-label", "thickness", "format-price"])
       ]);
     };
   }
-}), qv = /* @__PURE__ */ pn(yv, [["__scopeId", "data-v-58a09502"]]);
+}), jv = /* @__PURE__ */ pn(kv, [["__scopeId", "data-v-58a09502"]]);
 export {
-  Rv as A,
-  _v as B,
-  Dv as C,
+  qv as A,
+  $v as B,
+  Rv as C,
   Wc as D,
   Gf as E,
   Ro as F,
@@ -16147,35 +16161,35 @@ export {
   va as H,
   Na as I,
   ma as J,
-  Bv as K,
+  Uv as K,
   Vl as L,
   cp as M,
-  Im as S,
-  Mb as _,
-  Ob as a,
+  Cm as S,
+  Db as _,
+  Fb as a,
   Pl as b,
   zp as c,
-  Vv as d,
-  qv as e,
+  Bv as d,
+  jv as e,
   Fs as f,
   Kt as g,
-  db as h,
-  Nv as i,
-  $v as j,
-  nm as k,
+  pb as h,
+  _v as i,
+  Vv as j,
+  im as k,
   Qp as l,
-  Mv as m,
+  Dv as m,
   mf as n,
   Ns as o,
-  Fv as p,
+  Mv as p,
   Ra as q,
   xl as r,
   to as s,
   _a as t,
   Oi as u,
   Jc as v,
-  qs as w,
-  bh as x,
+  Bs as w,
+  yh as x,
   af as y,
   Rl as z
 };

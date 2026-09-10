@@ -2,9 +2,9 @@ import { j as mt, k as O, I as A, r as ht, o as I, c as y, d as c, t as h, u as 
 import { s as U, l as L, d as gt } from "./vendor-d3-DI9vO-24.js";
 import { b as Q, g as It, r as yt, I as _t } from "./NestingShape-DaCRF7Yh.js";
 import "./vendor-i18next-uO-ujSfZ.js";
-import { b as wt, r as J, v as bt } from "./EcommerceCalculator-XURpPo_L.js";
+import { b as wt, r as J, v as bt } from "./EcommerceCalculator-D2h2EWJk.js";
 import { t as x } from "./i18n-CfU4hyQn.js";
-import { _ as kt } from "./Launch-BILPOA7m.js";
+import { _ as kt } from "./Launch-7xpxi1jD.js";
 const St = {
   id: "inputs-groups",
   class: "ecommerce-groups"

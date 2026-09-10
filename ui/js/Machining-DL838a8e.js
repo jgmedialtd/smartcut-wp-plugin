@@ -1,6 +1,6 @@
 import { j as Ue, J as Ke, y as Xe, K as pe, k as W, l as Je, I as ge, z as Ze, r as Qe, o as g, c as v, d as L, u as T, m as te, b as y, t as F, f as E, i as ve, n as me, F as I, e as J, A as _e, w as et, B as fe, C as tt, s as q, x as Y, g as st, v as it, L as at } from "./vendor-vue-DgWtLhNd.js";
 import { X as C, Y as Se, Z, _ as be } from "./NestingShape-DaCRF7Yh.js";
-import { c as xe, a as nt, h as lt, s as rt, g as ot, I as ht } from "./EcommerceCalculator-XURpPo_L.js";
+import { c as xe, a as nt, h as lt, s as rt, g as ot, I as ht } from "./EcommerceCalculator-D2h2EWJk.js";
 import { t as c } from "./i18n-CfU4hyQn.js";
 import { l as ct, a as dt, b as ut, c as pt, p as gt, S as vt, e as mt, f as ft, g as bt, h as xt, i as St, j as yt, s as wt, k as Ht, m as Ct } from "./vendor-d3-DI9vO-24.js";
 const A = {
@@ -431,7 +431,7 @@ const Dt = { class: "inputs" }, Lt = {
   }),
   emits: /* @__PURE__ */ fe(["update:shape", "close"], ["update:inputShape"]),
   setup(w, { emit: a }) {
-    const n = tt(() => import("./ObjectViewer-Cxeb4o8u.js")), e = w, d = a, m = "production", p = q(), h = q(), { show: u, close: S, onToggle: D, onClosed: H, cleanup: k, isShown: $ } = nt(p), O = Y(() => lt(i.value)), se = Y(() => (e.customMachiningProducts?.length ?? 0) > 0), ie = Y(() => {
+    const n = tt(() => import("./ObjectViewer-Bb35l8LH.js")), e = w, d = a, m = "production", p = q(), h = q(), { show: u, close: S, onToggle: D, onClosed: H, cleanup: k, isShown: $ } = nt(p), O = Y(() => lt(i.value)), se = Y(() => (e.customMachiningProducts?.length ?? 0) > 0), ie = Y(() => {
       const t = /* @__PURE__ */ new Set();
       for (const s of e.customMachiningProducts ?? [])
         (s.labels ?? []).forEach((o) => t.add(o));

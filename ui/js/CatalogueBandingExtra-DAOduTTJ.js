@@ -1,8 +1,8 @@
 import { l as ue, a as w } from "./NestingShape-DaCRF7Yh.js";
 import { t as h } from "./i18n-CfU4hyQn.js";
-import { E as z, I as A, L as fe, t as pe } from "./EcommerceCalculator-XURpPo_L.js";
+import { E as z, I as A, L as fe, t as pe } from "./EcommerceCalculator-D2h2EWJk.js";
 import { j as ve, k as me, o as r, c as l, d as c, t as p, u as v, b as k, F as H, e as W, m, f as ge, i as be, C as Y, D as he, x as s, s as S } from "./vendor-vue-DgWtLhNd.js";
-import { _ as ke } from "./Launch-BILPOA7m.js";
+import { _ as ke } from "./Launch-7xpxi1jD.js";
 const xe = { class: "catalogue-banding-extra" }, ye = { class: "cbe-header" }, Se = {
   key: 0,
   class: "cbe-sku-badge"
@@ -41,8 +41,8 @@ const xe = { class: "catalogue-banding-extra" }, ye = { class: "cbe-header" }, S
     debug: { type: Boolean, default: !1 }
   },
   setup(n) {
-    const J = Y(() => import("./ObjectViewer-Cxeb4o8u.js")), N = Y({
-      loader: () => import("./CatalogueBandingPicker-D5c5mtbh.js"),
+    const J = Y(() => import("./ObjectViewer-Bb35l8LH.js")), N = Y({
+      loader: () => import("./CatalogueBandingPicker-F0kg_CNg.js"),
       loadingComponent: () => he(fe, { size: "small", label: h("ecommerce.levelsPicker.loading_decor_picker") }),
       delay: 200
     }), i = n, F = s(() => {
