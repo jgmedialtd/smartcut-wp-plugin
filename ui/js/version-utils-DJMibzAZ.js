@@ -1,3 +1,11 @@
+/*!
+ * Copyright (c) 2026 Cut Revolution, a trading name of JG Media Limited. All rights reserved.
+ * Proprietary and confidential. This code is the property of Cut Revolution. It is not licensed
+ * for copying, modification, redistribution, recreation or reverse engineering, nor for use in
+ * training, fine-tuning or evaluating machine-learning or AI models (including large language
+ * models). Text and data mining rights are expressly reserved under Article 4(3) of
+ * Directive (EU) 2019/790.
+ */
 function a(e) {
   if (!e) return null;
   const r = e.split(".").map(Number);

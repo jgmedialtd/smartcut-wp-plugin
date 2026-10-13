@@ -1,3 +1,11 @@
+/*!
+ * Copyright (c) 2026 Cut Revolution, a trading name of JG Media Limited. All rights reserved.
+ * Proprietary and confidential. This code is the property of Cut Revolution. It is not licensed
+ * for copying, modification, redistribution, recreation or reverse engineering, nor for use in
+ * training, fine-tuning or evaluating machine-learning or AI models (including large language
+ * models). Text and data mining rights are expressly reserved under Article 4(3) of
+ * Directive (EU) 2019/790.
+ */
 var U = typeof global == "object" && global && global.Object === Object && global, K = typeof self == "object" && self && self.Object === Object && self, O = U || K || Function("return this")(), f = O.Symbol, M = Object.prototype, X = M.hasOwnProperty, L = M.toString, p = f ? f.toStringTag : void 0;
 function Z(t) {
   var r = X.call(t, p), n = t[p];

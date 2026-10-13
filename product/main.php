@@ -213,6 +213,8 @@ class Product
 			'locale' => get_locale(),
 			'version' => SMARTCUT_CURRENT_VERSION,
 			'nonce' => wp_create_nonce('wp_rest'),
+			// Where the widget fetches fresh nonces when this page came from a page cache.
+			'ajaxUrl' => admin_url('admin-ajax.php'),
 			'siteUrl' => get_site_url(),
 
 		]);

@@ -843,6 +843,26 @@ class CartManager
 	}
 
 	/**
+	 * Fresh nonces for a page that may have come from a page cache.
+	 *
+	 * The add-to-cart nonce is rendered into the product page, and a page cache (LiteSpeed,
+	 * WP Rocket, Cloudflare…) can serve that HTML for days — long after the nonce's 12–24 h
+	 * life — so every add to cart failed "Security check failed" (thecncworkshop.co.uk,
+	 * 2026-10-13: a page cached 6 days earlier). The widget calls this on load and puts the
+	 * fresh values into the form. admin-ajax is never page-cached and authenticates the
+	 * logged-in customer from their cookie, so the nonce matches what validateCart checks.
+	 * The REST nonce (used for file uploads) goes stale the same way and is refreshed too.
+	 */
+	public static function freshNonces(): void
+	{
+		nocache_headers();
+		wp_send_json_success([
+			'cart' => wp_create_nonce(self::NONCE_ACTION),
+			'rest' => wp_create_nonce('wp_rest'),
+		]);
+	}
+
+	/**
 	 * Add nonce field to the form
 	 */
 	public static function addUserFields(): void
@@ -1311,6 +1331,8 @@ add_filter('woocommerce_cart_item_quantity', [CartManager::class, 'disableCartQu
 add_action('woocommerce_checkout_create_order_line_item', [CartManager::class, 'checkoutCreateOrderLineItem'], 10, 4);
 add_action('woocommerce_before_add_to_cart_button', [CartManager::class, 'addUserFields']);
 add_action('woocommerce_before_add_to_cart_button', [CartManager::class, 'addHiddenFields']);
+add_action('wp_ajax_smartcut_fresh_nonces', [CartManager::class, 'freshNonces']);
+add_action('wp_ajax_nopriv_smartcut_fresh_nonces', [CartManager::class, 'freshNonces']);
 add_action('woocommerce_check_cart_items', [CartManager::class, 'notifyMinimumOrderPrice']);
 add_action('woocommerce_checkout_process', [CartManager::class, 'checkMinimumOrderPrice']);
 
