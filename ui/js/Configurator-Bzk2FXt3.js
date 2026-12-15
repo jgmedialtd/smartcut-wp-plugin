@@ -6,12 +6,12 @@
  * models). Text and data mining rights are expressly reserved under Article 4(3) of
  * Directive (EU) 2019/790.
  */
-import { Y as qt, a2 as ct } from "./NestingShape-CPEuq32f.js";
-import { F as ve, z as Xt, A as lt, L as Yt, I as Ne } from "./EcommerceCalculator-8t8wG_Ew.js";
+import { Y as qt, a2 as ct } from "./NestingShape-Da-5_7HD.js";
+import { F as ve, z as Xt, A as lt, L as Yt, I as Ne } from "./EcommerceCalculator-Dvk75DjR.js";
 import { o as A, h as v, u as T, n as re, j as kt, q as H, i as be, v as Zt, w as Qt, x as Je, k as Ge, y as St, A as en } from "./vendor-DrV3OrSj.js";
-import { t as Ce } from "./i18n-PbSHxUgF.js";
-import { j as tn, R as nn, k as ne, l as on, G as oe, S as ut, o as M, c as z, d as Re, m as ze, u as ue, b as L, i as fe, F as Y, e as ft, C as rn, x as C, O as an, s as Ee, I as pt, H as sn, f as pe, p as cn, t as de, q as ln } from "./vendor-vue-D2NeXQ69.js";
-import { _ as un } from "./Launch-BVPT4LZt.js";
+import { t as Ce } from "./i18n-CDHONd0V.js";
+import { j as tn, R as nn, k as ne, l as on, G as oe, S as ut, o as M, c as z, d as Re, m as ze, u as ue, b as L, i as fe, F as Y, e as ft, C as rn, x as C, P as an, s as Ee, I as pt, H as sn, f as pe, p as cn, t as de, q as ln } from "./vendor-vue-B_Fef1hD.js";
+import { _ as un } from "./Launch-C-ays9Su.js";
 const fn = [
   { type: "banding", specKey: "bandingOptions", container: "sides", keys: qt },
   { type: "finish", specKey: "finishOptions", container: "faces", keys: ct },
@@ -965,7 +965,7 @@ const no = {
   },
   emits: ["hardware-result", "panel-result", "scene", "scene-error", "drag-bindings"],
   setup(t, { expose: e, emit: o }) {
-    const r = rn(() => import("./ObjectViewer-CooeDF0S.js")), n = t, a = o, l = nn("calculator"), c = C(() => l());
+    const r = rn(() => import("./ObjectViewer-Cl71skQ2.js")), n = t, a = o, l = nn("calculator"), c = C(() => l());
     let p = null;
     const s = an(null), m = /* @__PURE__ */ new WeakMap();
     let h = 1;

@@ -123,7 +123,7 @@ const hn = S({
 function Jt() {
   return gt;
 }
-function yc(t, e) {
+function bc(t, e) {
   gt.set(t, e);
 }
 const mn = [
@@ -141,7 +141,7 @@ function yn() {
   for (const { key: t, how: e } of mn)
     gt.has(t) || gt.set(t, gn(t, e));
 }
-function wc() {
+function Sc() {
   yn();
 }
 function Tt(t, e) {
@@ -319,7 +319,7 @@ const Di = ["topLeft", "topRight", "bottomLeft", "bottomRight"], wn = [
   R("w"),
   R(" ").transform(() => ""),
   Me().transform(() => "")
-]).default("").describe("Grain direction of the material"), Zi = h().optional().describe("Color name"), Sc = F([R(""), h().regex(/^#[0-9A-Fa-f]{3,8}$/, { error: (t) => `Invalid hex colour "${t.input}" — use #RGB or #RRGGBB, e.g. "#1a2b3c"` })]).optional().describe("Color hex code"), Ji = ae(
+]).default("").describe("Grain direction of the material"), Zi = h().optional().describe("Color name"), xc = F([R(""), h().regex(/^#[0-9A-Fa-f]{3,8}$/, { error: (t) => `Invalid hex colour "${t.input}" — use #RGB or #RRGGBB, e.g. "#1a2b3c"` })]).optional().describe("Color hex code"), Ji = ae(
   (t) => t === null || t === " " || t === "n" || t === "none" || !["", "l", "w"].includes(t) ? "" : t,
   I(["", "l", "w"]).default("").describe("Orientation lock for rotation constraints")
 ), On = S({
@@ -1084,7 +1084,7 @@ const Bn = ["l", "w"], Vn = et.extend({
   colour: t,
   productInfo: t,
   productNumber: t
-}), qn = 50, Yn = S(ls(h().max(qn).optional())).optional(), Kn = S(ls(h().optional())).optional(), xc = S({
+}), qn = 50, Yn = S(ls(h().max(qn).optional())).optional(), Kn = S(ls(h().optional())).optional(), vc = S({
   customer: h().max(100).optional()
 });
 rs.describe("IDs of stocks this shape is locked to");
@@ -1251,7 +1251,7 @@ yt.describe(JSON.stringify({
   extends: "Placeable",
   computedProperties: Object.keys(oi)
 }));
-const vc = S({
+const kc = S({
   areaEfficiency: u(),
   finishArea: u(),
   bandingLength: u(),
@@ -1299,6 +1299,7 @@ const vc = S({
   analysis: Jn.optional().behavior({ clone: "reset" }),
   // Automatically add stock as needed during optimization
   autoAdd: y().optional().describe("Automatically add stock as needed during optimization"),
+  inventorySourceId: h().optional().describe("Source inventory row shared by this stock root and its clones"),
   // Pattern for identifying duplicate stock sheets
   duplicatePattern: h().default("").describe("Pattern for identifying duplicate stock sheets"),
   // Root segment for guillotine cutting (excluded from compression, reset during cloning)
@@ -1733,7 +1734,7 @@ function wr(t, e) {
   }
   return i.simplify().toFraction(!0);
 }
-function kc({
+function Pc({
   v: t,
   nf: e = "decimal",
   dp: i = 2,
@@ -1768,7 +1769,7 @@ function kc({
     );
   }
 }
-function Pc(t, e, i = !1) {
+function Ic(t, e, i = !1) {
   const s = t == null || String(t).trim() === "";
   if (i && s)
     return { value: null, valid: !1, message: "errors.validation.field.required" };
@@ -1871,7 +1872,7 @@ function ys(t, e = !1) {
     );
   }
 }
-function Ic(t, e, i = null, s = null) {
+function Tc(t, e, i = null, s = null) {
   if (t && !(!q(t) && !li(t))) {
     if (!["decimal", "fraction"].includes(e)) {
       console.warn("Attempting to update to an invalid number format:", e);
@@ -2020,7 +2021,7 @@ const bs = (t, e, i, s, n, o) => {
     issues: o
   });
 };
-function Tc(t) {
+function Oc(t) {
   return t.filter((e) => e.type === "error");
 }
 function Ir(t, e) {
@@ -2029,7 +2030,7 @@ function Ir(t, e) {
 function Tr(t) {
   return Ir(t, "issues") && Array.isArray(t.issues);
 }
-function Oc(t, e, i = !1) {
+function Dc(t, e, i = !1) {
   if (!Tr(t) || !t.issues?.length)
     return !1;
   const s = i ? "warning" : "error";
@@ -2042,7 +2043,7 @@ const Or = {
 function Dr(t) {
   return Or[t] ?? t;
 }
-const Ar = ["banding", "finish", "planing", "info", "machining", "addon"], Dc = h().refine(
+const Ar = ["banding", "finish", "planing", "info", "machining", "addon"], Ac = h().refine(
   (t) => t.startsWith("side.") || t.startsWith("face."),
   { message: 'Location must start with "side." or "face."' }
 ).transform((t) => t), X = F([
@@ -3124,7 +3125,7 @@ function Vt(t, e) {
   }
   return s;
 }
-function Ac(t, e = {}) {
+function Cc(t, e = {}) {
   const { patch: i, hits: s } = Ds(t, { ...e, door: e.door ?? "input" });
   return s.some((n) => n.paths.length) ? { ...t, ...i } : t;
 }
@@ -3165,8 +3166,19 @@ const Lo = (t, e) => x(t, e), Ro = ["efficiency", "guillotine", "beam", "nesting
    *  `DUPLICATE_STRIP_CANDIDATE` runtime flag decides (default off); true / false override it for this
    *  request. Deliberately no `.default()`, as `adaptiveMaxPhase`. */
   duplicateStrips: y().optional(),
+  /** RM-311 — the stack plan (`stack-plan.ts`, `stackPlanArm`): also plan the job with its first
+   *  patterns forced to be stacks, shipped only on no more sheets and, at equal sheets, fewer
+   *  patterns. Absent = the `STACK_PLAN_MAX` runtime flag decides (default off); true / false
+   *  override it for this request. Deliberately no `.default()`, as `adaptiveMaxPhase`. */
+  preferStacks: y().optional(),
   headCuts: y().default(!1),
   limitStripDimensions: y().default(!1),
+  /** Beam saws: let offcut consolidation re-cut a sparse sheet for a larger offcut even when that
+   *  plan cuts ACROSS the cut preference first or takes more phases. Default false — the saw keeps
+   *  its cut preference and the fewest phases (CutRite-694, 2026-11-13: cross-first sheets 541 → 53,
+   *  phases −10 %, sheets unchanged; largest offcut −0.76 pp is the cost). Read by
+   *  `consolidateGuillotineBoards` (server/optimiser/guillotine/repack-reconstruct.ts). */
+  preferLargerOffcuts: y().default(!1),
   /** Vertical panel saw: narrowest strips at the top of the board, residual waste at the
    *  bottom (cutting starts top-left; leftover board rests on a panel trolley). Enables the
    *  guillotine.verticalErgonomics layout pass. */
@@ -3200,6 +3212,7 @@ const Lo = (t, e) => x(t, e), Ro = ["efficiency", "guillotine", "beam", "nesting
   maxPhase: 0,
   headCuts: !1,
   limitStripDimensions: !1,
+  preferLargerOffcuts: !1,
   verticalPanelSaw: !1,
   maxStripWidth: null
 }), Fs = S({
@@ -3333,6 +3346,15 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
     info: "options.limitStripDimensions_description"
   }
 ), Jo = x(
+  y().default(!1),
+  {
+    label: "fields.preferLargerOffcuts",
+    group: "guillotine",
+    order: 7,
+    type: "boolean",
+    info: "options.preferLargerOffcuts_description"
+  }
+), Qo = x(
   I(As).default("efficiency"),
   {
     label: "fields.guillotineStrategy",
@@ -3344,9 +3366,9 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
       { value: "time", label: "options.strategy_time", info: "options.strategy_time_description" }
     ]
   }
-), Qo = x(
+), ea = x(
   S({
-    strategy: Jo,
+    strategy: Qo,
     maxPhase: Xo,
     // RM-479 — per-request; absent = the PHASE_STEP_FOR_SHEET runtime flag (no `.default()`, so an
     // absent value stays distinguishable from an explicit false). The rule lives in
@@ -3357,8 +3379,13 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
     // RM-311 (b) — per-request; absent = the DUPLICATE_STRIP_CANDIDATE runtime flag (no `.default()`).
     // The rule: server/optimiser/algorithms/plugins/duplicate-strips.proposer.ts (`duplicateStripsOn`).
     duplicateStrips: y().optional().describe("Convenience option: where the job holds another full copy of a strip's parts, place the identical strip beside it on the same sheet so the saw can stack the two and cut them together. It may use more material than the default plan. Applies to guillotine and beam saws. Omit it to take the account default (off)."),
+    // RM-311 — per-request; absent = the STACK_PLAN_MAX runtime flag (no `.default()`). The rule:
+    // server/optimiser/pass-pipeline.ts (`stackPlanArm`, `requestedPreferStacks`) + stack-plan.ts.
+    preferStacks: y().optional().describe("Plan for fewer cutting patterns by cutting more sheets as stacks (identical sheets cut together, up to the saw's `stackHeight`). The job is also planned with its first patterns built as stacks, and that plan ships only when it places every part using no more stock area and, at equal stock area, needs fewer patterns. Increases the compute for the job several-fold, and compute is billed. Applies to guillotine and beam saws that can stack (`stackHeight` set, `stackingMode` not `none`); elsewhere it does nothing. Omit it to take the account default (off)."),
     headCuts: Ko,
     limitStripDimensions: Zo,
+    // Beam: allow a cross-first / deeper re-cut for a larger offcut (default: keep the cut preference).
+    preferLargerOffcuts: Jo,
     verticalPanelSaw: x(
       y().default(!1),
       {
@@ -3389,6 +3416,7 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
     maxPhase: 0,
     headCuts: !1,
     limitStripDimensions: !1,
+    preferLargerOffcuts: !1,
     verticalPanelSaw: !1,
     maxStripWidth: null
   }),
@@ -3398,7 +3426,7 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
     order: 1,
     type: "object"
   }
-), ea = x(
+), ta = x(
   I(Cs).default("w"),
   {
     label: "fields.primaryCompression",
@@ -3410,9 +3438,9 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
       { value: "l", label: "options.compression_x", info: "options.compression_x_description" }
     ]
   }
-), ta = x(
+), ia = x(
   S({
-    primaryCompression: ea
+    primaryCompression: ta
   }).default({
     primaryCompression: "w"
   }),
@@ -3422,7 +3450,7 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
     order: 1,
     type: "object"
   }
-), ia = x(
+), sa = x(
   S({
     l: x(
       ut.unwrap().shape.l,
@@ -3473,7 +3501,7 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
     n,
     h()
   ]).transform((o) => o === "" ? 0 : typeof o == "string" ? v({ v: o }) ?? 0 : o);
-}, sa = () => x(
+}, na = () => x(
   Qe,
   {
     label: "fields.grain",
@@ -3485,7 +3513,7 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
       { value: "y", label: "fields.grain.either" }
     ]
   }
-), na = () => x(
+), ra = () => x(
   Ji,
   {
     label: "fields.orientationLock",
@@ -3505,7 +3533,7 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
     allowZero: t.allowZero || !1,
     output: "number"
   }
-), ra = () => x(
+), oa = () => x(
   ae(
     (t) => {
       if (t === "" || t === null || t === void 0) return 1;
@@ -3529,21 +3557,21 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
     step: 1,
     output: "number"
   }
-), oa = (t) => x(
+), aa = (t) => x(
   h().max(200).optional().transform((e) => e ? e.trim().toUpperCase() : ""),
   {
     label: "fields.name",
     placeholder: t?.placeholder || "",
     group: "general"
   }
-), aa = () => x(
+), la = () => x(
   h().max(200).optional().transform((t) => t ? t.trim().toUpperCase() : ""),
   {
     label: "fields.material",
     placeholder: "fields.material",
     group: "properties"
   }
-), la = () => x(
+), ca = () => x(
   Oe({ allowZero: !0, nullable: !0 }).optional().transform((t) => {
     if (t != null)
       return t;
@@ -3555,7 +3583,7 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
     step: 0.01,
     output: "number"
   }
-), ca = () => x(
+), ua = () => x(
   u().min(0).max(100).optional().default(0),
   {
     label: "fields.discount",
@@ -3564,25 +3592,25 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
     step: 1,
     output: "number"
   }
-), ua = () => x(
+), da = () => x(
   Qs().max(500).transform((t) => t.replace(/,/g, " ")).optional(),
   {
     label: "fields.notes",
     placeholder: "fields.notes",
     group: "general"
   }
-), da = (t) => x(
+), fa = (t) => x(
   y().default(!1),
   t
-), fa = (t, e) => x(
+), ha = (t, e) => x(
   I(t),
   e
 ), xe = {
   field: x,
-  boolean: da,
-  enum: fa,
+  boolean: fa,
+  enum: ha,
   custom: Lo
-}, ha = 0.5, $s = {
+}, pa = 0.5, $s = {
   // MongoDB ObjectId of the saw doc this input came from. The storefront
   // chains `Saw.findById → InputSaw → calculate request`, and the server
   // hook `resolveSawFromInputStock` reads this back to short-circuit the
@@ -3740,11 +3768,11 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
   // REPLACES that floor entirely for the job; the profile's value is only a default. See
   // shared/offcuts/min-offcut.ts for the rule and data/utils/analysis.ts (minOffcutFor) for
   // where the two are reconciled. Absent → the resolved saw profile's own floor, or none.
-  minOffcut: ia,
+  minOffcut: sa,
   // ========== Guillotine Options ==========
-  guillotineOptions: Qo,
+  guillotineOptions: ea,
   // ========== Efficiency Options ==========
-  efficiencyOptions: ta,
+  efficiencyOptions: ia,
   // ========== General Options ==========
   options: S({
     stockSelection: qo,
@@ -3764,7 +3792,7 @@ const zo = u().min(0).default(0), Bo = u().min(0).optional(), Vo = u().min(0).de
   })
 };
 S($s);
-const Cc = {
+const _c = {
   optionsStockSelection: {
     label: "fields.stockSelection",
     group: "optimization",
@@ -3789,7 +3817,7 @@ const Cc = {
     max: 1,
     step: 0.1,
     allowZero: !0,
-    defaultValue: ha,
+    defaultValue: pa,
     info: "fields.offcutPriority_info"
   },
   optionsMinSpacing: {
@@ -3837,13 +3865,13 @@ const Cc = {
   ...Q.shape,
   ...$s
 });
-function pa(t, e) {
+function ma(t, e) {
   if (Array.isArray(t))
     throw new TypeError(
       `${e}: inputSaw is the ARRAY wire form (${t.length} identified saw${t.length === 1 ? "" : "s"}) where one saw is expected — normalise the payload first (normaliseSawInput / parseCalculationData in data/types/optimiser.zod.ts), which makes inputSaw the default saw and moves the array to inputSaws`
     );
 }
-const ma = {
+const ga = {
   // Include validation computed properties (isValid)
   ...ce,
   // Get valid cut types for current stock type
@@ -3866,14 +3894,14 @@ const ma = {
       returnType: "CutPreference[]"
     }
   }
-}, ga = S({
+}, ya = S({
   // Entity type added during serialization by toData() method
   // Used for automatic class recreation during deserialization
   __entityType: h().optional().describe("Entity type added during serialization by AutoSerializable.toData()"),
   // Reference marker for reference-based recreation
   // Used when objects reference each other
   __ref: h().optional().describe("Reference marker for object recreation")
-}), ya = S({
+}), ba = S({
   // ========== Selection State (excluded from compression) ==========
   selected: xe.boolean({
     label: "fields.selected",
@@ -3893,7 +3921,7 @@ const ma = {
     description: "Whether this is a newly created item that should skip validation until first user interaction",
     hidden: !0
   }).behavior({ compress: "exclude", serialize: "exclude" })
-}), ba = S({
+}), wa = S({
   l1: x(
     ae((t) => t ?? 0, u()).default(0),
     { label: "fields.l1", group: "trim", allowZero: !0, min: 0, required: !1 }
@@ -3932,9 +3960,9 @@ const ma = {
     }
     return t;
   },
-  ba
-), wa = ["l1", "l2", "w1", "w2"], Sa = Ns.superRefine((t, e) => {
-  for (const i of wa) {
+  wa
+), Sa = ["l1", "l2", "w1", "w2"], xa = Ns.superRefine((t, e) => {
+  for (const i of Sa) {
     const s = t?.[i];
     typeof s == "number" && s < 0 && e.addIssue({
       code: "custom",
@@ -3942,7 +3970,7 @@ const ma = {
       message: `Stock trim ${i} is ${s}: a stock trim is material taken off the sheet edge and cannot be negative`
     });
   }
-}), xa = S({
+}), va = S({
   // ========== Identity ==========
   id: Ki,
   index: u().int().min(0).optional(),
@@ -3960,15 +3988,15 @@ const ma = {
     label: "fields.t",
     placeholder: "fields.t"
   }),
-  q: ra(),
+  q: oa(),
   // ========== Material Properties ==========
   // Input name with uppercase transform
-  name: oa(),
-  material: aa(),
+  name: aa(),
+  material: la(),
   // ========== Cost ==========
-  cost: la(),
+  cost: ca(),
   // ========== Discount ==========
-  discount: ca(),
+  discount: ua(),
   // ========== Trim Configuration ==========
   trim: Ns,
   // ========== Rotation (Runtime) ==========
@@ -3993,14 +4021,14 @@ const ma = {
     hidden: !0
   }).behavior({ compress: "exclude", serialize: "exclude" }),
   // ========== Notes ==========
-  notes: ua()
+  notes: da()
 }), wt = S({
-  ...ga.shape,
+  ...ya.shape,
   // System properties from AutoSerializable
   ...Q.shape,
-  ...xa.shape,
+  ...va.shape,
   // Core business fields
-  ...ya.shape,
+  ...ba.shape,
   // Input-specific UI fields
   // Override id with strict validation for input shapes/stock (allows blank)
   id: h().regex(/^(\d+\.\d+)?$/, 'ID must be blank or in format "1.0" (e.g., "1.0", "2.1")').default("").describe('Structured identifier for input shapes/stock in format 1.0 (e.g., "1.0") or blank')
@@ -4074,7 +4102,7 @@ const ma = {
   // shared/post-calculation-transforms.ts). To constrain how a part may sit, use
   // `orientationLock`, which is resolved against the stock grain.
   // Add orientationLock with input-specific transform
-  orientationLock: na(),
+  orientationLock: ra(),
   // ========== Shared Shape Properties ==========
   upDirection: x(
     os,
@@ -4198,7 +4226,7 @@ const ma = {
   // Mirrors `outline`; threaded through to NestingShape.holes for the CNC cutting path.
   // The placement engine ignores holes today (parity; hole-aware packing is a later phase).
   holes: P(P(S({ x: u(), y: u() }))).nullable().optional()
-}), _c = Ze.omit({ preventAutoRotation: !0 }), va = {
+}), Mc = Ze.omit({ preventAutoRotation: !0 }), ka = {
   // Inherit all computed properties from InputRectangle (including isValid)
   ...gi
   // `hasGrain` removed alongside the `grain` field — a part has no grain of its
@@ -4215,9 +4243,9 @@ const ma = {
     allowZero: !0
   }),
   // Add grain field for stock
-  grain: sa(),
+  grain: na(),
   // Stock trims cannot be negative (part trims can) — see inputStockTrimSchema
-  trim: Sa,
+  trim: xa,
   // `preventGrainRotation` removed — see server/migrations/011_remove_prevent_grain_rotation.ts.
   // It never prevented a rotation; it only suppressed the grain relabel when a
   // portrait sheet was normalised to landscape. Grain is now always stated in
@@ -4400,22 +4428,22 @@ const ma = {
       group: "display"
     }
   )
-}), ka = {
+}), Pa = {
   // Inherit all computed properties from InputRectangle (including isValid)
   ...gi
   // InputStock doesn't define additional computed properties
-}, Pa = S({
+}, Ia = S({
   autoId: h().describe("Shape autoId"),
   x: u().default(0).describe("X position within group (0 = left edge, increases rightward)"),
   y: u().default(0).describe("Y position within group (0 = bottom edge, increases upward)")
-}), Ia = Q.extend({
+}), Ta = Q.extend({
   // ========== Identification ==========
   id: h().optional().describe("Unique identifier"),
   // ========== Shape References ==========
   shapeIds: P(h()).default([]).describe("List of shape IDs in this group"),
   shapes: P(h()).default([]).transform((t) => t?.map(String) ?? []).describe("Shape identifiers"),
   // ========== Positions ==========
-  positions: P(Pa).default([]).describe("XY positions for each shape within the group"),
+  positions: P(Ia).default([]).describe("XY positions for each shape within the group"),
   // ========== Group Properties ==========
   q: u().int().min(1).default(1).describe("Quantity of groups"),
   duplicate: y().default(!1).describe("If a duplicate"),
@@ -4432,18 +4460,18 @@ const ma = {
   }).optional().describe("Matching stock information").behavior({ compress: "exclude" }),
   // ========== Runtime Properties ==========
   shapeList: P(z()).optional().describe("Runtime shape list for validation").behavior({ compress: "exclude" })
-}), Ta = {
+}), Oa = {
   // Include validation computed properties (isValid)
   ...ce
   // InputUserGroup doesn't define additional computed properties
-}, Oa = S({
+}, Da = S({
   part: u().int().min(0).describe("Index of the part in the parts array"),
   x: u().min(0).describe("X position within group (0 = left edge, increases rightward)"),
   y: u().min(0).describe("Y position within group (0 = bottom edge, increases upward)")
-}), Mc = S({
-  positions: P(Oa).min(2).describe("Part positions within the group. Each entry specifies a part index and its x,y coordinates."),
+}), Ec = S({
+  positions: P(Da).min(2).describe("Part positions within the group. Each entry specifies a part index and its x,y coordinates."),
   q: u().int().min(1).describe("Quantity of groups")
-}), Da = Q.extend({
+}), Aa = Q.extend({
   // Collections of machining operations
   holes: Se("Hole").default([]).describe("Array of holes").behavior({
     serialize: "full",
@@ -4463,7 +4491,7 @@ const ma = {
   }),
   // Validation
   enabled: y().default(!0).describe("Whether machining is enabled")
-}), Aa = {
+}), Ca = {
   // Inherit computed properties from validation base
   ...ce,
   // Check if any machining exists
@@ -4541,7 +4569,7 @@ Wt.describe(JSON.stringify({
   extends: "Shape",
   computedProperties: Object.keys(js)
 }));
-const Ca = Ot, _a = {
+const _a = Ot, Ma = {
   // Inherit computed properties from Extra base
   ...ci,
   // Check if any planing is applied
@@ -4635,7 +4663,7 @@ const Ca = Ot, _a = {
       minSpacing: 0
     }
   }).describe("General saw options")
-}), Ma = {
+}), Ea = {
   // Include validation computed properties
   ...ce,
   // Blade width / 2 for convenience
@@ -4692,7 +4720,7 @@ Ht.describe(JSON.stringify({
   version: "1.0.0",
   category: "configuration"
 }));
-const je = 1e-10, Ea = 10, Fa = Number.MAX_SAFE_INTEGER, La = 4294967295, U = (t) => typeof t == "number" && Number.isFinite(t), ft = (t) => Array.isArray(t) && t.length > 0;
+const je = 1e-10, Fa = 10, La = Number.MAX_SAFE_INTEGER, Ra = 4294967295, U = (t) => typeof t == "number" && Number.isFinite(t), ft = (t) => Array.isArray(t) && t.length > 0;
 function Ye(t, e, i = je) {
   if (t === e) return 0;
   if (Number.isInteger(t) && Number.isInteger(e))
@@ -4700,22 +4728,22 @@ function Ye(t, e, i = je) {
   const s = t - e;
   return Math.abs(s) < i ? 0 : s;
 }
-const Ra = {
+const $a = {
   greaterThan: (t, e, i = je) => !U(t) || !U(e) ? !1 : Ye(t, e, i) > 0,
   greaterThanOrEqualTo: (t, e, i = je) => !U(t) || !U(e) ? !1 : Ye(t, e, i) >= 0,
   lessThan: (t, e, i = je) => !U(t) || !U(e) ? !1 : Ye(t, e, i) < 0,
   lessThanOrEqualTo: (t, e, i = je) => !U(t) || !U(e) ? !1 : Ye(t, e, i) <= 0,
   equalTo: (t, e, i = je) => !U(t) || !U(e) ? !1 : Ye(t, e, i) === 0
 };
-function $a(t) {
-  return U(t) ? Number.isInteger(t) ? t : Number(t.toFixed(Ea)) : !1;
-}
 function Na(t) {
-  if (!U(t) || t < 0 || t > Fa)
-    throw new Error("Invalid length parameter");
-  return Math.floor(crypto.getRandomValues(new Uint32Array(1))[0] / (La + 1) * t);
+  return U(t) ? Number.isInteger(t) ? t : Number(t.toFixed(Fa)) : !1;
 }
-function ja(t, e) {
+function ja(t) {
+  if (!U(t) || t < 0 || t > La)
+    throw new Error("Invalid length parameter");
+  return Math.floor(crypto.getRandomValues(new Uint32Array(1))[0] / (Ra + 1) * t);
+}
+function Ga(t, e) {
   if (!ft(t))
     throw new Error("Invalid array parameter");
   if (!U(e) || e < 0 || e > t.length)
@@ -4752,19 +4780,19 @@ class at {
   }
 }
 const O = {
-  ...Ra,
+  ...$a,
   isNumber: U,
-  round: $a,
-  getRandom: Na,
-  getRandomSample: ja,
+  round: Na,
+  getRandom: ja,
+  getRandomSample: Ga,
   calculateStandardDeviation: at.calculateStandardDeviation.bind(at),
   calculateCoefficientOfVariation: at.calculateCoefficientOfVariation.bind(at)
 };
 function Ni(t) {
   return t && typeof t == "object" && typeof t.toData == "function";
 }
-let Ga = 0, za = Date.now();
-function Ba(t, e) {
+let za = 0, Ba = Date.now();
+function Va(t, e) {
   const i = (o) => {
     const r = o.indexOf("-");
     if (r <= 0) return null;
@@ -4780,8 +4808,8 @@ function Ba(t, e) {
     if (s[2][o] !== n[2][o]) return s[2][o] - n[2][o];
   return s[2].length - n[2].length;
 }
-function Va() {
-  return `${za}-${(Ga++).toString(36)}`;
+function Wa() {
+  return `${Ba}-${(za++).toString(36)}`;
 }
 class pe {
   // System-generated unique ID for tracking and reassociation
@@ -4823,7 +4851,7 @@ class pe {
   // Private flag for compression mode (will be set as non-enumerable in constructor)
   _serializationMode;
   constructor(e) {
-    this.autoId = e?.autoId || Va(), Object.defineProperty(this, "_serializationMode", {
+    this.autoId = e?.autoId || Wa(), Object.defineProperty(this, "_serializationMode", {
       value: "full",
       writable: !0,
       enumerable: !1,
@@ -5831,7 +5859,7 @@ class Ge extends _ {
   // length is a computed property defined in the schema
   // It is automatically added as a getter by applySchemaComputedProperties
 }
-const Wa = {
+const Ha = {
   tb: {
     bottomLeft: { top: "topRight", topLeft: "topLeft" },
     bottomRight: { top: "topLeft", topRight: "topRight" }
@@ -5848,7 +5876,7 @@ const Wa = {
     topLeft: { right: "bottomRight", topRight: "topRight" },
     bottomLeft: { right: "topRight", bottomRight: "bottomRight" }
   }
-}, Ha = {
+}, Ua = {
   topLeft: {
     top: ["topRight"],
     default: ["topRight"]
@@ -5857,7 +5885,7 @@ const Wa = {
     right: ["topRight"],
     default: ["topRight"]
   }
-}, Ua = {
+}, qa = {
   topRight: {
     top: ["topLeft"],
     right: ["bottomRight"],
@@ -5879,17 +5907,17 @@ const Wa = {
     default: ["bottomRight", "topLeft"]
   }
 };
-function qa(t, e, i = !1) {
+function Ya(t, e, i = !1) {
   const s = /* @__PURE__ */ new Set();
   if (t.raycast) {
-    const o = Wa[t.direction];
+    const o = Ha[t.direction];
     return o && o[t.corner] && o[t.corner][t.grid] && s.add(o[t.corner][t.grid]), s;
   }
   if (e?.cutType !== "efficiency" && !i) {
-    const o = Ha[t.corner];
+    const o = Ua[t.corner];
     return o && (t.grid ? o[t.grid] && o[t.grid].forEach((r) => s.add(r)) : o.default?.forEach((r) => s.add(r))), s;
   }
-  const n = Ua[t.corner];
+  const n = qa[t.corner];
   return n && (t.grid ? n[t.grid] && n[t.grid].forEach((o) => s.add(o)) : n.default?.forEach((o) => s.add(o))), s;
 }
 class ie extends _ {
@@ -5990,7 +6018,7 @@ class ie extends _ {
    * @remarks does not cater for diagonals
    */
   getAvailableShapePositions(e, i = !1) {
-    return qa(this, e, i);
+    return Ya(this, e, i);
   }
 }
 function K(t) {
@@ -6023,7 +6051,7 @@ function ht(t, e = !1) {
     w: s - (typeof r == "string" ? v({ v: r }) : r)
   };
 }
-function Ya(t, e) {
+function Ka(t, e) {
   if ("trim" in t && !ms(t)) {
     const i = t.trim;
     e.l = e.l - (v({ v: i.w1 ?? 0 }) + v({ v: i.w2 ?? 0 })), e.w = e.w - (v({ v: i.l1 ?? 0 }) + v({ v: i.l2 ?? 0 }));
@@ -6049,12 +6077,12 @@ function Te(t, e, i = !1) {
     w: v({ v: t.w })
   });
   const n = ("rot" in t ? t.rot : 0) ?? 0;
-  return i && (s = Ya(t, s)), n === e || ([s.l, s.w] = [s.w, s.l]), s;
+  return i && (s = Ka(t, s)), n === e || ([s.l, s.w] = [s.w, s.l]), s;
 }
 function Gs(t) {
   if (!("l" in t) || !("w" in t)) throw new Error("rotatable item must have l & w properties");
 }
-function Ka(t) {
+function Xa(t) {
   Pe(t) || (Gs(t), [t.l, t.w] = [t.w, t.l]);
 }
 function ji(t, e) {
@@ -6093,14 +6121,14 @@ function st(t, e, i = null, s) {
   }
   return Le(d, l);
 }
-function Xa(t) {
+function Za(t) {
   if ("orientationLock" in t)
     return t.orientationLock;
   let e = null;
   return (Pe(t) || Ue(t) || Y(t) || q(t)) && (e = t.orientationLock), e;
 }
 function zs(t, e) {
-  const i = Xa(t);
+  const i = Za(t);
   if (!K(i)) return null;
   if (!e || Pe(t)) return i;
   if (yi(t)) return null;
@@ -6121,12 +6149,12 @@ function qt(t, e = null, i = null) {
   const n = zs(t, i);
   return !(n === "l" && e === 1 || n === "w" && e === 0);
 }
-function Za(t, e = null, i = null) {
+function Ja(t, e = null, i = null) {
   const s = "rot" in t ? t.rot : 0;
-  return e === null && (e = s === 0 ? 1 : 0), !Pe(t) && yi(t) ? !0 : qt(t, e, i) ? (s === e || Ka(t), !0) : !1;
+  return e === null && (e = s === 0 ? 1 : 0), !Pe(t) && yi(t) ? !0 : qt(t, e, i) ? (s === e || Xa(t), !0) : !1;
 }
 function We(t, e = null, i = null) {
-  return e ? e = 1 : e = 0, i && e && !st(t, i, e) ? !1 : Za(t, e, i);
+  return e ? e = 1 : e = 0, i && e && !st(t, i, e) ? !1 : Ja(t, e, i);
 }
 function yi(t) {
   Gs(t);
@@ -7018,7 +7046,7 @@ class wi extends Dt {
   }
 }
 let lt = null, Lt = !1;
-function Ja() {
+function Qa() {
   if (Lt)
     return lt;
   try {
@@ -7030,7 +7058,7 @@ function Ja() {
 }
 const Gi = B("tests");
 B("timers");
-let Qa;
+let el;
 const pt = new Proxy(
   function() {
     return pt;
@@ -7041,13 +7069,13 @@ function he(t, e) {
   return pt;
 }
 let Rt;
-function el() {
+function tl() {
   return Rt === void 0 && (Rt = Ae()), Rt;
 }
 function Ke(t = [], e = null) {
   if (!t?.length) return;
-  const i = Ja(), s = i?.testCollector || Qa;
-  if (!!(i && i.runTests && (el() || s)))
+  const i = Qa(), s = i?.testCollector || el;
+  if (!!(i && i.runTests && (tl() || s)))
     for (const o of t) {
       if (!o || typeof o != "function") {
         console.error("Invalid test function provided:", o);
@@ -7072,7 +7100,7 @@ function Ke(t = [], e = null) {
       });
     }
 }
-function tl(t) {
+function il(t) {
   return t === "horizontal" ? "x" : t === "vertical" ? "y" : null;
 }
 function zi(t) {
@@ -7418,7 +7446,7 @@ class Si extends wi {
     }
     this.positions = [], this.type !== "user" && this.sortShapes();
     let i = 0;
-    const s = tl(this.direction), n = zi(this.direction);
+    const s = il(this.direction), n = zi(this.direction);
     let o = 0;
     for (const l of this.shapes) {
       if (!l) continue;
@@ -7532,7 +7560,7 @@ class Si extends wi {
    */
   sortShapes() {
     const e = zi(this.direction), i = Ut(e);
-    this.shapes.sort((s, n) => n[i] !== s[i] ? n[i] - s[i] : n[e] !== s[e] ? n[e] - s[e] : Ba(s.id, n.id));
+    this.shapes.sort((s, n) => n[i] !== s[i] ? n[i] - s[i] : n[e] !== s[e] ? n[e] - s[e] : Va(s.id, n.id));
   }
   /**
    * Clean up group resources
@@ -7656,20 +7684,20 @@ class Bs extends wi {
     });
   }
 }
-function il(t) {
+function sl(t) {
   const e = t, i = e.getPositionedOutline?.();
   return i?.length ? Math.max(...i.map((s) => s.x)) : Number(e.x ?? 0) + Number(e.l ?? 0);
 }
-function sl(t) {
-  return t?.length ? Math.max(...t.map(il)) : null;
+function nl(t) {
+  return t?.length ? Math.max(...t.map(sl)) : null;
 }
-const nl = ({ item: t, index: e, isWarning: i = !1 }) => {
+const rl = ({ item: t, index: e, isWarning: i = !1 }) => {
   const s = [];
   return bs(t, "orientationLock", ["l", "w"], e, i, s), s;
-}, rl = ({ item: t, index: e, isWarning: i = !1 }) => {
+}, ol = ({ item: t, index: e, isWarning: i = !1 }) => {
   const s = [];
   return bs(t, "grain", ["l", "w"], e, i, s), s;
-}, ol = ({ item: t, index: e, isWarning: i = !1 }) => {
+}, al = ({ item: t, index: e, isWarning: i = !1 }) => {
   const s = [], n = L(t, "banding");
   return n != null && (typeof n != "object" || n === null) && new w({
     item: t,
@@ -7681,7 +7709,7 @@ const nl = ({ item: t, index: e, isWarning: i = !1 }) => {
     issues: s,
     category: ["part"]
   }), s;
-}, al = ({ item: t, index: e, isWarning: i = !1, category: s = [] }) => {
+}, ll = ({ item: t, index: e, isWarning: i = !1, category: s = [] }) => {
   const n = [], o = L(t, "customData");
   if (o == null) return n;
   if (typeof o != "object" || o === null)
@@ -7713,10 +7741,10 @@ const nl = ({ item: t, index: e, isWarning: i = !1 }) => {
       });
     }
   return n;
-}, ll = ({ item: t, index: e }) => {
+}, cl = ({ item: t, index: e }) => {
   const i = L(t, "machining");
   i && "validateEverything" in i && i.validateEverything(t, e);
-}, cl = ({ item: t, index: e, max: i, isWarning: s = !1, category: n = [] }) => {
+}, ul = ({ item: t, index: e, max: i, isWarning: s = !1, category: n = [] }) => {
   const o = [], r = L(t, "x");
   return r === null || r === "" || r === void 0 || i != null && v({ v: r }) > i && new w({
     item: t,
@@ -7737,7 +7765,7 @@ const nl = ({ item: t, index: e, isWarning: i = !1 }) => {
     issues: o,
     category: n
   }), o;
-}, ul = ({ item: t, index: e, max: i, isWarning: s = !1, category: n = [] }) => {
+}, dl = ({ item: t, index: e, max: i, isWarning: s = !1, category: n = [] }) => {
   const o = [], r = L(t, "y");
   return r === null || r === "" || r === void 0 || i != null && v({ v: r }) > i && new w({
     item: t,
@@ -7758,7 +7786,7 @@ const nl = ({ item: t, index: e, isWarning: i = !1 }) => {
     issues: o,
     category: n
   }), o;
-}, dl = ({ item: t, index: e, max: i, isWarning: s = !1, category: n = [] }) => {
+}, fl = ({ item: t, index: e, max: i, isWarning: s = !1, category: n = [] }) => {
   const o = [], r = L(t, "l");
   return L(t, "infiniteLength") || (r === null || r === "" || r === void 0 || r === 0) && new w({
     item: t,
@@ -7775,7 +7803,7 @@ const nl = ({ item: t, index: e, isWarning: i = !1 }) => {
     issues: o,
     category: n
   }), o;
-}, fl = ({ item: t, index: e, max: i, isWarning: s = !1, category: n = [] }) => {
+}, hl = ({ item: t, index: e, max: i, isWarning: s = !1, category: n = [] }) => {
   const o = [], r = L(t, "w");
   return (r === null || r === "" || r === void 0) && new w({
     item: t,
@@ -7792,7 +7820,7 @@ const nl = ({ item: t, index: e, isWarning: i = !1 }) => {
     issues: o,
     category: n
   }), o;
-}, hl = ({ item: t, index: e, max: i, isWarning: s = !1, saw: n, category: o = [] }) => {
+}, pl = ({ item: t, index: e, max: i, isWarning: s = !1, saw: n, category: o = [] }) => {
   const r = [], a = L(t, "t");
   return n?.cutType === "beam" && !a && new w({
     item: t,
@@ -7803,18 +7831,18 @@ const nl = ({ item: t, index: e, isWarning: i = !1 }) => {
     issues: r,
     category: o
   }), r;
-}, pl = ({ item: t, index: e, isWarning: i = !1, category: s = [] }) => {
+}, ml = ({ item: t, index: e, isWarning: i = !1, category: s = [] }) => {
   const n = [], o = L(t, "q"), r = L(t, "autoAdd");
   return o == null || r === !0, n;
 };
-function ml(t, e, i = 0) {
+function gl(t, e, i = 0) {
   const s = t.x + t.l + i, n = e.x + e.l + i;
   if (!O.lessThan(t.x, n) || !O.greaterThan(s, e.x))
     return !1;
   const o = t.y + t.w + i, r = e.y + e.w + i;
   return O.lessThan(t.y, r) && O.greaterThan(o, e.y);
 }
-function gl(t, e = 0) {
+function yl(t, e = 0) {
   const i = [
     { x: t.x, y: t.y },
     // topLeft
@@ -7840,16 +7868,16 @@ function gl(t, e = 0) {
     { x: t.x + t.l, y: t.y + t.w + e }
   ] : i;
 }
-function Ec(t, e, i = 0) {
+function Fc(t, e, i = 0) {
   const s = [{ x: 0, y: 0 }];
   for (const o of e)
-    s.push(...gl(o, i));
+    s.push(...yl(o, i));
   const n = [];
   for (const o of s)
     n.push({ x: o.x, y: o.y }), n.push({ x: o.x - t.l, y: o.y }), n.push({ x: o.x, y: o.y - t.w }), n.push({ x: o.x - t.l, y: o.y - t.w });
   return n;
 }
-const yl = ({
+const bl = ({
   item: t,
   index: e,
   shapes: i,
@@ -7866,7 +7894,7 @@ const yl = ({
     issues: r,
     category: o
   }), r;
-}, bl = ({
+}, wl = ({
   item: t,
   index: e,
   shapes: i,
@@ -7886,7 +7914,7 @@ const yl = ({
       category: n
     });
   }), o;
-}, wl = ({
+}, Sl = ({
   item: t,
   index: e,
   shapes: i,
@@ -7919,7 +7947,7 @@ function Bi(t) {
   const e = t.trimmedDimensions || { l: t.l, w: t.w }, i = Math.max(e.l, e.w), s = Math.min(e.l, e.w);
   return t.orientationLock === "w" ? { l: s, w: i } : { l: i, w: s };
 }
-const Sl = ({
+const xl = ({
   item: t,
   index: e,
   shapes: i,
@@ -7935,7 +7963,7 @@ const Sl = ({
       const f = s[l], d = s[c], p = (D) => i.find((M) => M.autoId === D) ?? i.find((M) => typeof M.getBaseAutoId == "function" && M.getBaseAutoId() === D), b = p(f.autoId), k = p(d.autoId);
       if (!b || !k) continue;
       const A = Bi(b), V = Bi(k), g = { x: f.x, y: f.y, l: A.l, w: A.w }, T = { x: d.x, y: d.y, l: V.l, w: V.w };
-      ml(g, T, n) && new w({
+      gl(g, T, n) && new w({
         item: t,
         message: J("errors.groups.shapes_overlap", { 0: l + 1, 1: c + 1 }),
         shouldTranslate: !1,
@@ -7946,7 +7974,7 @@ const Sl = ({
       });
     }
   return a;
-}, xl = ({
+}, vl = ({
   item: t,
   index: e,
   shapeId: i,
@@ -7979,7 +8007,7 @@ const Sl = ({
     category: l
   }), c;
 };
-function vl(t) {
+function kl(t) {
   if (!t) return;
   const e = typeof t.name == "string" ? t.name.trim() : "";
   if (e) return e;
@@ -8020,13 +8048,13 @@ function ne(t) {
     return 0;
   };
 }
-function kl(t) {
+function Pl(t) {
   return t.length ? t.reduce((e, i) => {
     let s = 0, n = 0;
     return "area" in i && typeof i.area == "number" ? s = i.area : "l" in i && "w" in i && (s = Number(i.l) * Number(i.w)), "area" in e && typeof e.area == "number" ? n = e.area : "l" in e && "w" in e && (n = Number(e.l) * Number(e.w)), s > n ? i : e;
   }) : null;
 }
-function Pl(t) {
+function Il(t) {
   return t.length ? t.reduce((e, i) => {
     let s = 0, n = 0;
     return "area" in i && typeof i.area == "number" ? s = i.area : "l" in i && "w" in i && (s = Number(i.l) * Number(i.w)), "area" in e && typeof e.area == "number" ? n = e.area : "l" in e && "w" in e && (n = Number(e.l) * Number(e.w)), s < n ? i : e;
@@ -8158,37 +8186,37 @@ const mt = {
     return (e, i) => !("l" in e) || !("w" in e) || !("l" in i) || !("w" in i) ? (console.warn(Kt.missingLongSide), 0) : i[t] === e[t] ? -Re(e, i) : parseFloat(String(i[t])) - parseFloat(String(e[t]));
   },
   // Utility functions
-  getLargest: kl,
-  getSmallest: Pl
+  getLargest: Pl,
+  getSmallest: Il
 };
 function Vs(t) {
   return q(t) || gs(t) || Ue(t);
 }
-function Il(t, e, i) {
+function Tl(t, e, i) {
   if (!i) return !0;
   const s = t?.stock?.db_id, n = e?.db_id;
   if (s && n && s === n) return !0;
-  const o = t?.material?.toLowerCase() || "", r = e?.material?.toLowerCase() || "", a = e?.variant?.toLowerCase() || "", l = vl(e)?.toLowerCase() || "", c = a && l && a !== l ? `${a} ${l}` : "";
+  const o = t?.material?.toLowerCase() || "", r = e?.material?.toLowerCase() || "", a = e?.variant?.toLowerCase() || "", l = kl(e)?.toLowerCase() || "", c = a && l && a !== l ? `${a} ${l}` : "";
   return !o && !r && !a ? !0 : o ? o === r || o === a || o === l || !!c && o === c : !1;
 }
-function Tl(t, e, i) {
+function Ol(t, e, i) {
   return !i || !K(t.t) && !K(e.t) ? !0 : !K(t.t) || !K(e.t) ? !1 : O.equalTo(v({ v: t.t }), v({ v: e.t }));
 }
-function Ol(t, e, i) {
+function Dl(t, e, i) {
   if (i?.stockType !== "linear" || !gs(t) && !q(t)) return !0;
   const s = (n) => v({ v: Te(t, n).w });
   return qt(t, 0, e) && O.equalTo(s(0), v({ v: e.w })) || qt(t, 1, e) && O.equalTo(s(1), v({ v: e.w }));
 }
-function Dl(t, e, i, s = 0) {
+function Al(t, e, i, s = 0) {
   const n = q(t[0]), o = i.stockType;
   if (t.some((g) => K(g.stockLock) && g.stockLock.length))
-    return Cl(t, e, n, s);
+    return _l(t, e, n, s);
   e = e.filter((g) => n || g.autoAdd === !0 || K(g.q) && Number(g.q) > 0);
   const a = e.some((g) => K(g.material)), l = e.some((g) => K(g.t)), c = /* @__PURE__ */ new Set(), f = /* @__PURE__ */ new Set(), d = /* @__PURE__ */ new Set(), p = /* @__PURE__ */ new Set(), b = [];
   let k = s;
   for (const g of t) {
     const T = e.map((E, H) => {
-      const Ee = Vs(g) && st(g, E), vi = Il(g, E, a), ki = Tl(g, E, l), Pi = Ol(g, E, i);
+      const Ee = Vs(g) && st(g, E), vi = Tl(g, E, a), ki = Ol(g, E, l), Pi = Dl(g, E, i);
       return {
         stockItem: E,
         stockIndex: H,
@@ -8253,14 +8281,14 @@ function Dl(t, e, i, s = 0) {
     newIssues: b
   };
 }
-function Al(t) {
+function Cl(t) {
   const e = t.parentId;
   return K(e) ? String(e) : String(t.id ?? "").split(".")[0];
 }
-function Cl(t, e, i, s) {
+function _l(t, e, i, s) {
   const n = [], o = [];
   return t.forEach((r, a) => {
-    const l = K(r.stockLock) ? (Array.isArray(r.stockLock) ? r.stockLock : [r.stockLock]).map(String) : [], c = l.length ? e.filter((d) => l.includes(Al(d))) : [], f = c.length ? c : e;
+    const l = K(r.stockLock) ? (Array.isArray(r.stockLock) ? r.stockLock : [r.stockLock]).map(String) : [], c = l.length ? e.filter((d) => l.includes(Cl(d))) : [], f = c.length ? c : e;
     !f.length || f.some((d) => Vs(r) && st(r, d)) || (n.push(r), o.push(new w({
       category: ["part", "stock"],
       item: r,
@@ -8276,10 +8304,10 @@ function Cl(t, e, i, s) {
     newIssues: o
   };
 }
-function _l(t) {
+function Ml(t) {
   return t?.issues?.length > 0;
 }
-const Ml = ({
+const El = ({
   item: t,
   inputStockList: e,
   saw: i,
@@ -8287,10 +8315,10 @@ const Ml = ({
   index: n
 }) => {
   const o = [], r = i.stockType, a = L(t, "q"), l = L(t, "l"), c = L(t, "w");
-  return !a || !l || !c || ("applyPartTrim" in t && typeof t.applyPartTrim == "function" && t.applyPartTrim(s, r), _l(t)) || Dl([t], e, i, n).newIssues.forEach((d) => {
+  return !a || !l || !c || ("applyPartTrim" in t && typeof t.applyPartTrim == "function" && t.applyPartTrim(s, r), Ml(t)) || Al([t], e, i, n).newIssues.forEach((d) => {
     o.push(d);
   }), o;
-}, El = ({
+}, Fl = ({
   item: t,
   partTrim: e,
   index: i,
@@ -8328,7 +8356,7 @@ const Ml = ({
   } catch {
   }
   return n;
-}, Fl = ({
+}, Ll = ({
   item: t,
   index: e,
   isWarning: i = !1,
@@ -8395,29 +8423,29 @@ const Ml = ({
   return n;
 }, W = {
   // Dimensions
-  x: cl,
-  y: ul,
-  l: dl,
-  w: fl,
-  t: hl,
-  q: pl,
+  x: ul,
+  y: dl,
+  l: fl,
+  w: hl,
+  t: pl,
+  q: ml,
   // Trim
-  trim: Fl,
-  partTrim: El,
+  trim: Ll,
+  partTrim: Fl,
   // Custom
-  customData: al,
-  banding: ol,
-  orientationLock: nl,
-  grain: rl,
-  machining: ll,
+  customData: ll,
+  banding: al,
+  orientationLock: rl,
+  grain: ol,
+  machining: cl,
   // Stock
-  stockMatch: Ml,
+  stockMatch: El,
   // Groups
-  groupShapeCount: yl,
-  groupOrientationLock: bl,
-  groupDimensions: wl,
-  groupOverlap: Sl,
-  groupQuantity: xl
+  groupShapeCount: bl,
+  groupOrientationLock: wl,
+  groupDimensions: Sl,
+  groupOverlap: xl,
+  groupQuantity: vl
 };
 class xt extends bi {
   static schema = zt;
@@ -8638,7 +8666,7 @@ class xt extends bi {
     if (!e?.length) return;
     const s = e.filter((o) => o.added && o.stock.id === this.id);
     if (!s.length) return;
-    const n = sl(s) ?? 0;
+    const n = nl(s) ?? 0;
     if (n > this.l) throw new Error("Furthest shape position exceeds stock length");
     return O.equalTo(n, this.l) ? n : n + i;
   }
@@ -8868,8 +8896,8 @@ class we extends vt {
   // Properties are dynamically created from schema via SchemaClass
   // Type declarations are auto-generated in .properties.ts file
   // Static schema reference for automatic updates
-  static schema = Ca;
-  static computedProperties = _a;
+  static schema = _a;
+  static computedProperties = Ma;
   // serializationProperties removed - automatically derived from schema
   // The base class will use all schema fields for serialization
   /**
@@ -9450,32 +9478,32 @@ class j extends _ {
     return j.hasBanding(e) && i.push("banding"), j.hasFinish(e) && i.push("finish"), j.hasPlaning(e) && i.push("planing"), i;
   }
 }
-function Ll(t) {
+function Rl(t) {
   const { dimensionName: e, constraint: i, limit: s, value: n, subject: o, location: r } = t, a = t.kind ?? "length", l = a === "count" ? "" : " mm", c = i === "min" ? "at least" : "at most", f = r ? `${r}: ` : "", d = o ? `${f}${o} ${e}` : `${f}${e}`;
   if (a === "length" && i === "min" && n <= 0)
     return `${d} must be at least ${s} mm — enter the part's dimensions`;
   const p = a === "count" ? `this part has ${n}` : `this part is ${n} mm`;
   return `${d} must be ${c} ${s}${l} (${p})`;
 }
-function Fc(t, e) {
+function Lc(t, e) {
   const i = t.filter(Boolean).join("; ");
   return e && i ? `${e} — ${i}` : e || i;
 }
-const Rl = {
+const $l = {
   t: "thickness",
   longSide: "long side",
   shortSide: "short side",
   holes: "hole count",
   corners: "corner count",
   hingeHoles: "hinge-hole group count"
-}, $l = /* @__PURE__ */ new Set(["holes", "corners", "hingeHoles"]);
-function Nl(t) {
-  return Rl[t] ?? String(t);
-}
+}, Nl = /* @__PURE__ */ new Set(["holes", "corners", "hingeHoles"]);
 function jl(t) {
-  return $l.has(t);
+  return $l[t] ?? String(t);
 }
-const Xt = ye, $t = te, Gl = {
+function Gl(t) {
+  return Nl.has(t);
+}
+const Xt = ye, $t = te, zl = {
   banding: {
     scope: ["sides"],
     sides: _e.map((t) => `side.${t}`)
@@ -9506,16 +9534,16 @@ const Xt = ye, $t = te, Gl = {
     // No face/side scope - addon products attach to the shape as a whole.
     scope: []
   }
-}, zl = Gl, ue = (t) => zl[t] || {
+}, Bl = zl, ue = (t) => Bl[t] || {
   scope: ["sides"],
   sides: ye.map((e) => `side.${e}`)
-}, Bl = (t) => {
+}, Vl = (t) => {
   const e = ue(t), i = [];
   return e.faces && i.push(...e.faces), e.sides && i.push(...e.sides), i;
-}, Lc = (t) => (ue(t).faces || []).map((i) => {
+}, Rc = (t) => (ue(t).faces || []).map((i) => {
   const s = Ie(i);
   return s.scope === "face" ? s.key : void 0;
-}).filter((i) => i !== void 0), Rc = (t) => (ue(t).sides || []).map((i) => {
+}).filter((i) => i !== void 0), $c = (t) => (ue(t).sides || []).map((i) => {
   const s = Ie(i);
   return s.scope === "side" ? s.key : void 0;
 }).filter((i) => typeof i == "string"), Ie = (t) => {
@@ -9532,7 +9560,7 @@ const Xt = ye, $t = te, Gl = {
     key: s,
     original: t
   };
-}, $c = (t) => Ie(t).scope, Vl = (t, e = 0, i = !1) => {
+}, Nc = (t) => Ie(t).scope, Wl = (t, e = 0, i = !1) => {
   const s = t.replace(/^side\./, "");
   if (e === 0) {
     const o = {
@@ -9545,21 +9573,21 @@ const Xt = ye, $t = te, Gl = {
   }
   let n = s;
   return (e === 1 || e === 2) && i && (n = { l1: "w1", l2: "w2", w1: "l1", w2: "l2" }[s] || s), `sides.${n}`;
-}, Nc = (t, e = 0, i = !1) => t.startsWith("face.") ? `faces.${t.replace(/^face\./, "")}` : Vl(t, e, i), jc = (t, e) => {
+}, jc = (t, e = 0, i = !1) => t.startsWith("face.") ? `faces.${t.replace(/^face\./, "")}` : Wl(t, e, i), Gc = (t, e) => {
   const i = Number(t?.l), s = Number(t?.w);
   if (e.startsWith("face."))
     return { quantity: Number.isFinite(i) && Number.isFinite(s) && i > 0 && s > 0 ? i * s / 1e6 : void 0, unit: "m²" };
   const n = e.replace(/^side\./, ""), o = n === "l1" || n === "l2" ? i : n === "w1" || n === "w2" ? s : NaN;
   return { quantity: Number.isFinite(o) && o > 0 ? o / 1e3 : void 0, unit: "m" };
-}, Wl = (t) => an(t), Ws = (t) => ue(t).scope.includes("faces"), Hs = (t) => ue(t).scope.includes("sides"), Gc = (t) => {
+}, Hl = (t) => an(t), Ws = (t) => ue(t).scope.includes("faces"), Hs = (t) => ue(t).scope.includes("sides"), zc = (t) => {
   const e = ue(t);
   return e.scope.includes("faces") && e.scope.includes("sides");
-}, Hl = (t, e) => {
+}, Ul = (t, e) => {
   if (t.length === 1 && t[0].length === 1 && t[0][0] === !0)
     return "boolean";
   const i = t.flat().filter((o) => typeof o == "string"), n = [.../* @__PURE__ */ new Set([...i, ...e || []])].length;
   return n === 0 ? "multiple" : n === 1 ? "single" : "multiple";
-}, zc = (t, e = "") => {
+}, Bc = (t, e = "") => {
   if (typeof t == "string") return t;
   if (typeof t == "boolean") return t ? "Y" : e;
   if (typeof t == "object" && t !== null && !Array.isArray(t)) {
@@ -9567,20 +9595,20 @@ const Xt = ye, $t = te, Gl = {
     return i.length > 0 ? i.join("|") : e;
   }
   return e;
-}, Ul = (t, e) => {
+}, ql = (t, e) => {
   const i = t;
   i.extras || (i.extras = {}), i.extras[e] || (i.extras[e] = {});
   const s = i.extras[e];
   Ws(e) && (s.faces || (s.faces = {})), Hs(e) && (s.sides || (s.sides = {}));
-}, ql = (t, e, i) => {
-  Ul(t, e);
+}, Yl = (t, e, i) => {
+  ql(t, e);
   const n = t.extras[e], { scope: o } = Ie(i);
   return o === "face" ? {
     extraContainer: n.faces || {}
   } : {
     extraContainer: n.sides || {}
   };
-}, Bc = (t, e, i) => {
+}, Vc = (t, e, i) => {
   const s = Ct(t, e, i);
   if (s == null || s === !1 || s === "")
     return !1;
@@ -9601,7 +9629,7 @@ const Xt = ye, $t = te, Gl = {
     const c = o[l];
     return !(c == null || c === !1 || c === "" || typeof c == "string" && c.trim() === "");
   });
-}, Yl = (t, e, i, s, n) => {
+}, Kl = (t, e, i, s, n) => {
   const o = me(e);
   if (o) {
     const r = Ct(t, e, i);
@@ -9633,9 +9661,9 @@ const Xt = ye, $t = te, Gl = {
     }
   }
   return !1;
-}, Vc = (t, e, i, s, n, o, r) => {
+}, Wc = (t, e, i, s, n, o, r) => {
   if (me(e))
-    switch (tc(e)) {
+    switch (ic(e)) {
       case "boolean":
         Nt(t, e, i, !!n);
         break;
@@ -9649,11 +9677,11 @@ const Xt = ye, $t = te, Gl = {
         }
         break;
     }
-}, Kl = (t, e, i, s) => {
-  ec(t, e, i);
-}, Wc = (t, e, i, s, n) => {
+}, Xl = (t, e, i, s) => {
+  tc(t, e, i);
+}, Hc = (t, e, i, s, n) => {
   if (i.length === 0) return null;
-  const o = i.map((r) => Yl(t, e, r, s));
+  const o = i.map((r) => Kl(t, e, r, s));
   if (n === "boolean" || n === "single") {
     const r = o.every((l) => !!l), a = o.every((l) => !l);
     return r ? !0 : a ? !1 : null;
@@ -9663,11 +9691,11 @@ const Xt = ye, $t = te, Gl = {
     return o.every((l) => l === r) ? r : null;
   }
   return null;
-}, Hc = (t, e, i, s) => {
+}, Uc = (t, e, i, s) => {
   i.forEach((n) => {
-    Kl(t, e, n);
+    Xl(t, e, n);
   });
-}, Uc = (t, e, i, s, n, o) => {
+}, qc = (t, e, i, s, n, o) => {
   const r = Ct(t, e, i), a = [];
   if (r && o?.length)
     if (typeof r == "object" && !Array.isArray(r)) {
@@ -9718,7 +9746,7 @@ const Xt = ye, $t = te, Gl = {
   } catch (c) {
     return console.error("Error calculating extras price:", c), !1;
   }
-}, qc = (t, e, i) => {
+}, Yc = (t, e, i) => {
   const s = /* @__PURE__ */ new Set(), n = ue(e);
   if (t.forEach((o) => {
     const a = o.extras[e];
@@ -9731,7 +9759,7 @@ const Xt = ye, $t = te, Gl = {
     const o = [.../* @__PURE__ */ new Set([...i.value, ...Array.from(s)])];
     i.value = o;
   }
-}, Yc = (t, e, i, s) => {
+}, Kc = (t, e, i, s) => {
   const n = s[0], o = ue(e);
   n && t.forEach((r) => {
     const l = r.extras[e];
@@ -9749,7 +9777,7 @@ const Xt = ye, $t = te, Gl = {
         l.sides[f] === !0 && (l.sides[f] = i);
     }
   });
-}, Kc = (t, e, i) => {
+}, Xc = (t, e, i) => {
   const s = ue(e);
   t.forEach((n) => {
     const r = n.extras[e];
@@ -9762,7 +9790,7 @@ const Xt = ye, $t = te, Gl = {
           r.sides[a] === i && (r.sides[a] = !0);
     }
   });
-}, Xl = (t, e, i, s = !1) => {
+}, Zl = (t, e, i, s = !1) => {
   const n = ue(e), o = t;
   o.extras[e] || (o.extras[e] = {});
   const r = o.extras[e];
@@ -9789,11 +9817,11 @@ const Xt = ye, $t = te, Gl = {
     }
   } else
     n.faces && a.faces, n.sides && a.sides;
-}, Xc = (t, e, i, s = [], n = []) => {
-  const o = Hl(i, n);
-  Xl(t, e, o === "boolean" ? [] : s, o === "boolean");
-}, Zl = (t) => t ? typeof t == "string" ? t.includes("|") ? t.split("|") : [t] : typeof t == "boolean" ? t ? ["true"] : [] : typeof t == "object" && !Array.isArray(t) && t !== null ? Object.values(t).filter((e) => e != null && e !== "" && e !== !1).map((e) => String(e)) : [String(t)] : [], Zc = (t, e) => new Set(Object.keys(t || {})), Jl = (t, e) => {
-  const { extraType: i, pricing: s, codes: n, findExtrasPrice: o } = e, r = Object.keys(s || {}), a = r.length ? Math.max(...r.map((T) => T.split("|").length)) : 0, l = Zl(t), c = l.length, f = { parts: l, selectedLevels: c, maxPricingLevels: a, missingLevels: 0, matchingKeyCount: 0, hasValidPrice: !1 };
+}, Zc = (t, e, i, s = [], n = []) => {
+  const o = Ul(i, n);
+  Zl(t, e, o === "boolean" ? [] : s, o === "boolean");
+}, Jl = (t) => t ? typeof t == "string" ? t.includes("|") ? t.split("|") : [t] : typeof t == "boolean" ? t ? ["true"] : [] : typeof t == "object" && !Array.isArray(t) && t !== null ? Object.values(t).filter((e) => e != null && e !== "" && e !== !1).map((e) => String(e)) : [String(t)] : [], Jc = (t, e) => new Set(Object.keys(t || {})), Ql = (t, e) => {
+  const { extraType: i, pricing: s, codes: n, findExtrasPrice: o } = e, r = Object.keys(s || {}), a = r.length ? Math.max(...r.map((T) => T.split("|").length)) : 0, l = Jl(t), c = l.length, f = { parts: l, selectedLevels: c, maxPricingLevels: a, missingLevels: 0, matchingKeyCount: 0, hasValidPrice: !1 };
   if (c === 0) return { ...f, status: "empty" };
   if (n) {
     const T = new Set(Object.values(n));
@@ -9826,17 +9854,17 @@ const Xt = ye, $t = te, Gl = {
     matchingKeyCount: k,
     hasValidPrice: b
   };
-}, Jc = (t, e, i, s, n) => {
+}, Qc = (t, e, i, s, n) => {
   if (!i || !Object.keys(i).length)
     return { valid: !0, messages: [], incompleteLocations: [] };
-  const o = [], r = [], a = Bl(e), l = Object.keys(i), c = Math.max(...l.map((d) => d.split("|").length));
+  const o = [], r = [], a = Vl(e), l = Object.keys(i), c = Math.max(...l.map((d) => d.split("|").length));
   if (c <= 1)
     return { valid: !0, messages: [], incompleteLocations: [] };
   for (const d of a) {
-    const { extraContainer: p } = ql(t, e, d), { key: b } = Ie(d), k = p[b];
+    const { extraContainer: p } = Yl(t, e, d), { key: b } = Ie(d), k = p[b];
     if (!k)
       continue;
-    const A = Jl(k, {
+    const A = Ql(k, {
       extraType: e,
       pricing: i,
       codes: n,
@@ -9853,7 +9881,7 @@ const Xt = ye, $t = te, Gl = {
     g > 0 && !T && (r.push(d), o.push(M || `${e} pricing incomplete for ${d}: ${g}/${c} levels selected`));
   }
   return { valid: r.length === 0, messages: o, incompleteLocations: r };
-}, Qc = (t, e, i) => !i || !i[e] ? { valid: !0, violations: [] } : Ql(t, i[e]), Ql = (t, e) => {
+}, eu = (t, e, i) => !i || !i[e] ? { valid: !0, violations: [] } : ec(t, i[e]), ec = (t, e) => {
   if (!e)
     return { valid: !0, violations: [] };
   const i = [], s = (r, a, l) => {
@@ -9875,23 +9903,23 @@ const Xt = ye, $t = te, Gl = {
     violations: i,
     message: e.message
   };
-}, Us = (t, e) => Ll({
-  dimensionName: Nl(t.dimension),
+}, Us = (t, e) => Rl({
+  dimensionName: jl(t.dimension),
   constraint: t.constraint,
   limit: t.limit,
   value: t.value,
   subject: e,
-  kind: jl(t.dimension) ? "count" : "length"
-}), eu = (t) => Us(t), tu = (t, e, i) => Us(e, Wl(t));
-function iu(t, e = "banding") {
+  kind: Gl(t.dimension) ? "count" : "length"
+}), tu = (t) => Us(t), iu = (t, e, i) => Us(e, Hl(t));
+function su(t, e = "banding") {
   const i = t.extras?.[e];
   if (!i?.sides) return;
   const s = i.sides, n = s.l1, o = s.l2, r = s.w1, a = s.w2;
   s.l1 = r, s.l2 = a, s.w1 = n, s.w2 = o;
 }
-const su = (t) => ["all", "faces", "sides"].includes(t) ? !1 : !t.includes(".");
+const nu = (t) => ["all", "faces", "sides"].includes(t) ? !1 : !t.includes(".");
 let Zt = null;
-const nu = (t) => {
+const ru = (t) => {
   Zt = t;
 }, me = (t) => Zt ? Zt.getExtrasConfig(t) : null, Nt = (t, e, i, s) => {
   t.extras || (t.extras = {}), t.extras[e] || (t.extras[e] = { sides: {}, faces: {} });
@@ -9900,10 +9928,10 @@ const nu = (t) => {
 }, Ct = (t, e, i) => {
   const { scope: s, key: n } = Ie(i);
   return (s === "face" ? t.extras?.[e]?.faces : t.extras?.[e]?.sides)?.[n] ?? null;
-}, ec = (t, e, i) => {
+}, tc = (t, e, i) => {
   const { scope: s, key: n } = Ie(i), o = s === "face" ? t.extras?.[e]?.faces : t.extras?.[e]?.sides;
   o && n in o && delete o[n];
-}, tc = (t) => {
+}, ic = (t) => {
   const e = me(t);
   return !e || e.options.length === 1 && Array.isArray(e.options[0]) && e.options[0].length === 1 && e.options[0][0] === !0 || e.options.length === 1 && Array.isArray(e.options[0]) && e.options[0].length === 0 ? "boolean" : e.options.length === 1 && Array.isArray(e.options[0]) && e.options[0].every((i) => typeof i == "string") ? "string" : e.options.length > 1 ? "object" : "string";
 };
@@ -10679,14 +10707,14 @@ class ze extends _ {
     return new ze(e);
   }
 }
-class ic extends _ {
+class sc extends _ {
   // Validation properties (issues, warnings) are inherited from validationBasePropertiesSchema
   // via sawPropertiesSchema which extends it - they are initialized automatically
   // when the Zod schema is parsed in the constructor
   // isValid is also provided as a computed property from validationBaseComputedProperties
   // Zod schema for validation and serialization
   static schema = Ht;
-  static computedProperties = Ma;
+  static computedProperties = Ea;
   /**
    * Leave serializationProperties empty to trigger automatic enumeration
    * We use serializationExcludedProperties for exclusion-based approach
@@ -10758,7 +10786,7 @@ function xi(t, e, i = "decimal") {
   }
   return s;
 }
-const sc = {
+const nc = {
   // Numeric fields that need conversion
   l: { type: "number" },
   w: { type: "number" },
@@ -10789,7 +10817,7 @@ const sc = {
   materialId: { type: "omit" },
   // CLE materials-list reference; material/t already resolved onto the row
   readonly: { type: "omit" }
-}, nc = {
+}, rc = {
   // Numeric fields that need conversion
   l: { type: "number" },
   // Will be handled specially with default 0 in Stock constructor
@@ -10816,7 +10844,7 @@ const sc = {
   materialId: { type: "omit" },
   // CLE materials-list reference; material/t already resolved onto the row
   readonly: { type: "omit" }
-}, rc = {
+}, oc = {
   // Numeric field that needs conversion
   bladeWidth: { type: "number" },
   // Stack height should ensure it's a number
@@ -10847,7 +10875,7 @@ function Pt() {
 function De(t) {
   t.type === "warning" && this.warnings ? this.warnings.push(t) : this.issues.push(t);
 }
-function oc(t) {
+function ac(t) {
   if (typeof t.message == "string" && t.message.startsWith("errors.")) return t.message;
   const e = un(t);
   return e?.message?.startsWith("errors.") ? e.message : t.message;
@@ -10865,7 +10893,7 @@ function He(t) {
     }
     return new w({
       field: [[e.path.join(".")]],
-      message: oc(e),
+      message: ac(e),
       type: "error",
       shouldTranslate: !0,
       // Let Issue class handle translation
@@ -10900,10 +10928,10 @@ const Ys = {
     return Pt.call(this), e.skipSchemaValidation || Vi(t, this).forEach((s) => De.call(this, s)), this.issues || [];
   }
 };
-class ru extends _ {
+class ou extends _ {
   // Required: Define schema and computed properties for SchemaClass
   static schema = $i;
-  static computedProperties = ma;
+  static computedProperties = ga;
   // Legacy compressionExcludedProperties removed - using schema-based compression behaviors
   /**
    * The saw-rules hits recorded by the last construction / update — what the registry
@@ -10913,7 +10941,7 @@ class ru extends _ {
    */
   _ruleHits = [];
   constructor(e = {}) {
-    pa(e, "InputSaw"), super(e), this._ruleHits = Vt(this, { door: "input", source: "InputSaw" });
+    ma(e, "InputSaw"), super(e), this._ruleHits = Vt(this, { door: "input", source: "InputSaw" });
   }
   /** The rule hits from the last construction / update (read-only view). */
   get ruleHits() {
@@ -11010,15 +11038,15 @@ class ru extends _ {
   toSaw() {
     const e = this.toData(), i = xi(
       e,
-      rc
+      oc
     );
-    return new ic(i);
+    return new sc(i);
   }
 }
 class It extends _ {
   // Zod schema for validation and serialization
-  static schema = Da;
-  static computedProperties = Aa;
+  static schema = Aa;
+  static computedProperties = Ca;
   /**
    * Get entity type (required for AutoSerializable)
    */
@@ -11178,10 +11206,10 @@ class It extends _ {
     return (this.grooves || []).length;
   }
 }
-function ac(t, e, i) {
+function lc(t, e, i) {
   return i ? typeof t == "number" ? isNaN(t) ? null : t : typeof t == "string" ? t : null : e === "decimal" ? t ? v({ v: t, nf: "decimal" }) : null : t;
 }
-function lc(t, e, i, s = !1) {
+function cc(t, e, i, s = !1) {
   const n = s ? Object.fromEntries(_e.map((a) => [a, 0])) : { l1: 0, l2: 0, w1: 0, w2: 0 };
   if (!t) return n;
   const r = t && ("x1" in t || "x2" in t || "y1" in t || "y2" in t) ? {
@@ -11215,8 +11243,8 @@ class Ks extends _ {
   constructor(e = {}, i = "decimal") {
     const s = { ...e }, n = !!s.skipValidation, o = ["l", "w", "t", "cost"];
     for (const r of o)
-      s[r] === null || s[r] === void 0 ? delete s[r] : s[r] !== void 0 && (s[r] = ac(s[r], i, n), s[r] === null && delete s[r]);
-    s.name?.length ? s.name = ln(s.name)?.toUpperCase() : s.name = "", s.material ? s.material = s.material.trim().toUpperCase() : s.material = "", typeof s.notes == "string" ? s.notes = s.notes.replace(/,/g, " ") : s.notes = "", s.trim && (s.trim = lc(s.trim, i, n, !0)), super(s), this.issues || (this.issues = []), this.warnings || (this.warnings = []);
+      s[r] === null || s[r] === void 0 ? delete s[r] : s[r] !== void 0 && (s[r] = lc(s[r], i, n), s[r] === null && delete s[r]);
+    s.name?.length ? s.name = ln(s.name)?.toUpperCase() : s.name = "", s.material ? s.material = s.material.trim().toUpperCase() : s.material = "", typeof s.notes == "string" ? s.notes = s.notes.replace(/,/g, " ") : s.notes = "", s.trim && (s.trim = cc(s.trim, i, n, !0)), super(s), this.issues || (this.issues = []), this.warnings || (this.warnings = []);
   }
   /**
    * Get entity type
@@ -11259,14 +11287,14 @@ class Ks extends _ {
     };
   }
 }
-class ou extends Ks {
+class au extends Ks {
   // Required: Define schema and computed properties for SchemaClass
   // Use getters to defer schema access and avoid circular dependency
   static get schema() {
     return Ze;
   }
   static get computedProperties() {
-    return va;
+    return ka;
   }
   // UI helper properties (extends parent)
   warningKeys = ["q"];
@@ -11414,7 +11442,7 @@ class ou extends Ks {
   toShape(e) {
     const i = xi(
       this.toData(),
-      sc,
+      nc,
       e
     );
     return this.isSquare && (i.orientationLock = null), new nt(i);
@@ -11436,10 +11464,10 @@ class ou extends Ks {
 function Wi(t) {
   t.l1 = 0, t.l2 = 0;
 }
-class au extends Ks {
+class lu extends Ks {
   // Required: Define schema and computed properties for SchemaClass
   static schema = ot;
-  static computedProperties = ka;
+  static computedProperties = Pa;
   // UI helper properties (extends parent)
   warningKeys = ["q"];
   issueKeys = ["l", "w", "t", "trim"];
@@ -11533,7 +11561,7 @@ class au extends Ks {
     s.trim && n === "linear" && Wi(s.trim);
     const o = xi(
       s,
-      nc,
+      rc,
       e
     );
     return (i || this.saw) && (o.saw = i || this.saw), new xt(o);
@@ -11550,7 +11578,7 @@ class au extends Ks {
   }
 }
 const Hi = 0.01;
-function cc(t, e = 0) {
+function uc(t, e = 0) {
   if (!t.length) return { positions: [], xCuts: [], yCuts: [], l: 0, w: 0 };
   let i = 1 / 0, s = 1 / 0;
   for (const d of t)
@@ -11583,10 +11611,10 @@ function cc(t, e = 0) {
   };
 }
 const jt = "Could not resolve every group member — a part is missing or its quantity is below the number used in the group";
-class lu extends _ {
+class cu extends _ {
   // Required: Define schema and computed properties for SchemaClass
-  static schema = Ia;
-  static computedProperties = Ta;
+  static schema = Ta;
+  static computedProperties = Oa;
   constructor(e = {}) {
     const i = {
       ...e,
@@ -11757,7 +11785,7 @@ class lu extends _ {
         rot: M.rot,
         l: D?.l ?? 0,
         w: D?.w ?? 0
-      })), T = cc(g, n?.bladeWidth ?? 0);
+      })), T = uc(g, n?.bladeWidth ?? 0);
       d = T.positions, p = T.l, b = T.w;
     } else {
       const g = n?.bladeWidth ?? 0;
@@ -11834,7 +11862,7 @@ class lu extends _ {
     return ["issues", "stockMatch"];
   }
 }
-class cu extends nt {
+class uu extends nt {
   static schema = Wt;
   static computedProperties = js;
   static defaults = Wt.parse({});
@@ -12001,49 +12029,49 @@ export {
   be as F,
   oe as G,
   kt as H,
-  lu as I,
+  cu as I,
   ze as J,
   ve as K,
   Ge as L,
-  ru as M,
-  ou as N,
+  ou as M,
+  au as N,
   Bs as O,
   ie as P,
-  au as Q,
+  lu as Q,
   Dt as R,
   _ as S,
   It as T,
-  cu as U,
+  uu as U,
   we as V,
-  ic as W,
+  sc as W,
   v as X,
   _e as Y,
   K as Z,
   Ve as _,
-  jc as a,
+  Gc as a,
   dt as a$,
-  vc as a0,
-  zc as a1,
+  kc as a0,
+  Bc as a1,
   te as a2,
   mt as a3,
   ne as a4,
-  qa as a5,
+  Ya as a5,
   Pe as a6,
   O as a7,
   ai as a8,
   q as a9,
-  Vc as aA,
+  Wc as aA,
   Ze as aB,
   ot as aC,
-  oc as aD,
-  Dl as aE,
-  Ic as aF,
-  Va as aG,
+  ac as aD,
+  Al as aE,
+  Tc as aF,
+  Wa as aG,
   ye as aH,
   me as aI,
   Nt as aJ,
-  xc as aK,
-  Ia as aL,
+  vc as aK,
+  Ta as aL,
   si as aM,
   bn as aN,
   Gr as aO,
@@ -12051,54 +12079,54 @@ export {
   zt as aQ,
   eo as aR,
   Vn as aS,
-  Mc as aT,
-  _c as aU,
-  Pc as aV,
+  Ec as aT,
+  Mc as aU,
+  Ic as aV,
   vr as aW,
-  vl as aX,
+  kl as aX,
   Cn as aY,
   x as aZ,
-  oa as a_,
+  aa as a_,
   rr as aa,
   Qe as ab,
   $i as ac,
   Jt as ad,
-  xl as ae,
-  Ac as af,
-  nu as ag,
-  Bl as ah,
-  Gc as ai,
+  vl as ae,
+  Cc as af,
+  ru as ag,
+  Vl as ah,
+  zc as ai,
   Ws as aj,
   Hs as ak,
-  Lc as al,
-  Rc as am,
-  Wl as an,
-  Xc as ao,
-  su as ap,
-  Kc as aq,
-  Yc as ar,
-  qc as as,
+  Rc as al,
+  $c as am,
+  Hl as an,
+  Zc as ao,
+  nu as ap,
+  Xc as aq,
+  Kc as ar,
+  Yc as as,
   Ct as at,
-  $c as au,
-  Vl as av,
-  Hc as aw,
-  Kl as ax,
-  Yl as ay,
-  Wc as az,
-  kc as b,
-  Cc as b0,
-  Ll as b1,
-  Nl as b2,
-  Tc as b3,
-  Qc as b4,
-  Jc as b5,
+  Nc as au,
+  Wl as av,
+  Uc as aw,
+  Xl as ax,
+  Kl as ay,
+  Hc as az,
+  Pc as b,
+  _c as b0,
+  Rl as b1,
+  jl as b2,
+  Oc as b3,
+  eu as b4,
+  Qc as b5,
   Z as b6,
   Vo as b7,
   No as b8,
-  Dc as b9,
-  Uc as bA,
-  Zc as bB,
-  Sc as ba,
+  Ac as b9,
+  qc as bA,
+  Jc as bB,
+  xc as ba,
   Ji as bb,
   Zi as bc,
   Es as bd,
@@ -12115,35 +12143,35 @@ export {
   mi as bo,
   Ms as bp,
   pi as bq,
-  Ca as br,
+  _a as br,
   Wr as bs,
   Er as bt,
-  Bc as bu,
+  Vc as bu,
   li as bv,
-  iu as bw,
-  Oc as bx,
+  su as bw,
+  Dc as bx,
   $o as by,
   Vt as bz,
-  Fc as c,
-  eu as d,
+  Lc as c,
+  tu as d,
   ni as e,
-  tu as f,
-  Ec as g,
+  iu as f,
+  Fc as g,
   Se as h,
   ri as i,
   Ot as j,
   ci as k,
-  Nc as l,
+  jc as l,
   vt as m,
   w as n,
-  yc as o,
-  wc as p,
+  bc as o,
+  Sc as p,
   wi as q,
-  ml as r,
+  gl as r,
   Si as s,
   yr as t,
   nt as u,
-  Ql as v,
+  ec as v,
   xt as w,
   Ce as x,
   At as y,

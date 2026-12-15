@@ -6,9 +6,9 @@
  * models). Text and data mining rights are expressly reserved under Article 4(3) of
  * Directive (EU) 2019/790.
  */
-import { j as v, s as g, k, o as r, c as l, d as c, g as w, E as y, A as C, u as d, b as S, t as b, F as x, e as O, f as V, x as B } from "./vendor-vue-D2NeXQ69.js";
-import { t as e } from "./i18n-PbSHxUgF.js";
-import { _ as f } from "./Launch-BVPT4LZt.js";
+import { j as v, s as g, k, o as r, c as l, d as c, g as w, E as y, A as C, u as d, b as S, t as b, F as x, e as O, f as V, x as B } from "./vendor-vue-B_Fef1hD.js";
+import { t as e } from "./i18n-CDHONd0V.js";
+import { _ as f } from "./Launch-C-ays9Su.js";
 const F = { class: "stock-filter-search" }, L = { class: "c-field-action search-input-wrapper" }, M = ["placeholder"], $ = /* @__PURE__ */ v({
   __name: "CatalogueSearch",
   props: {

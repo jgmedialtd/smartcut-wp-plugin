@@ -6,10 +6,10 @@
  * models). Text and data mining rights are expressly reserved under Article 4(3) of
  * Directive (EU) 2019/790.
  */
-import { j as T, y as U, l as K, z as Q, o, c as i, d as r, t as l, b as y, u as c, F as k, e as b, A as X, w as Y, B as V, s as G, f as J } from "./vendor-vue-D2NeXQ69.js";
-import { v as W, c as Z, d as ee, f as se } from "./NestingShape-CPEuq32f.js";
-import { t as v } from "./i18n-PbSHxUgF.js";
-import { a as te } from "./EcommerceCalculator-8t8wG_Ew.js";
+import { j as T, y as U, l as K, z as Q, o, c as i, d as r, t as l, b as y, u as c, F as k, e as b, A as X, w as Y, B as V, s as G, f as J } from "./vendor-vue-B_Fef1hD.js";
+import { v as W, c as Z, d as ee, f as se } from "./NestingShape-Da-5_7HD.js";
+import { t as v } from "./i18n-CDHONd0V.js";
+import { a as te } from "./EcommerceCalculator-Dvk75DjR.js";
 const ne = { class: "inputs" }, oe = {
   key: 0,
   class: "shape-name"

@@ -6,9 +6,9 @@
  * models). Text and data mining rights are expressly reserved under Article 4(3) of
  * Directive (EU) 2019/790.
  */
-import { t as D, a as U } from "./i18n-PbSHxUgF.js";
-import { j as R, z as O, l as V, r as $, o, c as d, m as v, u as y, b, d as u, F as A, e as E, C as M, s as w } from "./vendor-vue-D2NeXQ69.js";
-import { _ as S } from "./Launch-BVPT4LZt.js";
+import { t as D, a as U } from "./i18n-CDHONd0V.js";
+import { j as R, z as O, l as V, r as $, o, c as d, m as v, u as y, b, d as u, F as A, e as E, C as M, s as w } from "./vendor-vue-B_Fef1hD.js";
+import { _ as S } from "./Launch-C-ays9Su.js";
 const T = { id: "uploader" }, z = {
   key: 0,
   class: "debug"
@@ -47,7 +47,7 @@ const T = { id: "uploader" }, z = {
   },
   emits: ["update", "remove"],
   setup(g, { emit: F }) {
-    const k = M(() => import("./ObjectViewer-CooeDF0S.js")), h = w(null), a = w({
+    const k = M(() => import("./ObjectViewer-Cl71skQ2.js")), h = w(null), a = w({
       shapeId: "",
       files: [],
       previewUrls: [],

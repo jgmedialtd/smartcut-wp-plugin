@@ -6,13 +6,13 @@
  * models). Text and data mining rights are expressly reserved under Article 4(3) of
  * Directive (EU) 2019/790.
  */
-import { j as M, r as O, u as e, o as n, c as u, d as $, f as D, m as P, h as I, t as d, b as p, x as S, U as te, s as x, F as z, e as A, i as F, n as J, H as ae, p as B, Q as j, J as le, M as ne, C as H, L as se, w as oe } from "./vendor-vue-D2NeXQ69.js";
-import { t as m } from "./i18n-PbSHxUgF.js";
-import { B as ie, C as re, _ as ce, b as ue, D as me, G as de, H as fe, J as ve } from "./EcommerceCalculator-8t8wG_Ew.js";
-import { a3 as K, a4 as ye } from "./NestingShape-CPEuq32f.js";
-import { Icon as T } from "./index-C9a6opAI.js";
+import { j as M, r as O, u as e, o as n, c as u, d as $, f as D, m as P, h as I, t as d, b as p, x as S, U as te, s as x, F as z, e as A, i as F, n as J, H as ae, p as B, M as j, J as le, N as ne, C as H, L as se, w as oe } from "./vendor-vue-B_Fef1hD.js";
+import { t as m } from "./i18n-CDHONd0V.js";
+import { B as ie, C as re, _ as ce, b as ue, D as me, G as de, H as fe, J as ve } from "./EcommerceCalculator-Dvk75DjR.js";
+import { a3 as K, a4 as ye } from "./NestingShape-Da-5_7HD.js";
+import { Icon as T } from "./index-DNKN5YaK.js";
 import { l as ge } from "./i18n-Zhn6kJ6i.js";
-import { _ as R } from "./Launch-BVPT4LZt.js";
+import { _ as R } from "./Launch-C-ays9Su.js";
 const ke = {
   key: 0,
   class: "menu pagination"
@@ -414,10 +414,10 @@ const Oe = {
 }, Je = ["aria-pressed"], Ye = ["aria-pressed", "title", "onClick"], Ze = { class: "nav-material-name" }, Ee = { class: "nav-material-count" }, Ge = {
   key: 2,
   class: "active-stock-info"
-}, Qe = {
+}, qe = {
   key: 0,
   style: { color: "grey" }
-}, qe = ["onMousedown"], Xe = {
+}, Qe = ["onMousedown"], Xe = {
   key: 0,
   class: "stack font-sm"
 }, et = ["title"], tt = { class: "name" }, ct = /* @__PURE__ */ M({
@@ -430,7 +430,7 @@ const Oe = {
   },
   emits: ["show"],
   setup(t, { emit: s }) {
-    const { r: l, stackedStock: f, activeStock: v } = fe(), y = He(), { items: C } = ve("stockList"), o = H(() => import("./Diagram-Blmeoe8b.js")), h = H(() => import("./StockNavigation-BAu0b-WC.js")), w = x(null), b = x(null), a = x(null), i = t, r = x(0), g = x(null), { stop: N } = le(w, se((k) => {
+    const { r: l, stackedStock: f, activeStock: v } = fe(), y = He(), { items: C } = ve("stockList"), o = H(() => import("./Diagram-Cy0oWicH.js")), h = H(() => import("./StockNavigation-2CPxYzL8.js")), w = x(null), b = x(null), a = x(null), i = t, r = x(0), g = x(null), { stop: N } = le(w, se((k) => {
       const _ = k[0], { width: c } = _.contentRect;
       c > 0 && (r.value = c);
     }, 100)), W = S(() => {
@@ -449,10 +449,10 @@ const Oe = {
       if (!k) return "";
       const _ = [k.id];
       return k.name && _.push(k.name), k.material && _.push(k.material), _.join(" • ");
-    }), Q = S(() => {
+    }), q = S(() => {
       const c = Math.floor((r.value + 10) / 210);
       return Math.max(c, 1);
-    }), q = (k) => {
+    }), Q = (k) => {
       const _ = k.t ? `-${k.t}` : "";
       return k.name ? `${k.id}: ${k.name.toUpperCase()}${_}` : `${k.id}${_}`;
     }, X = s, V = (k) => {
@@ -494,7 +494,7 @@ const Oe = {
       ])) : p("", !0),
       e(v) ? (n(), u("div", Ge, [
         I(d(G.value) + " ", 1),
-        e(v).code ? (n(), u("div", Qe, d(e(v).code), 1)) : p("", !0)
+        e(v).code ? (n(), u("div", qe, d(e(v).code), 1)) : p("", !0)
       ])) : p("", !0),
       r.value <= 900 ? (n(), F(e(h), {
         key: 3,
@@ -509,7 +509,7 @@ const Oe = {
       r.value > 900 ? (n(), u("div", {
         key: 4,
         id: "navigation-wrapper",
-        style: J({ gridTemplateColumns: `repeat(${Q.value}, 1fr)` })
+        style: J({ gridTemplateColumns: `repeat(${q.value}, 1fr)` })
       }, [
         (n(!0), u(z, null, A(E.value, (c, U) => (n(), u("div", {
           key: c.autoId,
@@ -543,8 +543,8 @@ const Oe = {
               $("span", null, d(c.material), 1)
             ], 64))
           ], 40, et)) : p("", !0),
-          $("div", tt, d(q(c)), 1)
-        ], 42, qe))), 128))
+          $("div", tt, d(Q(c)), 1)
+        ], 42, Qe))), 128))
       ], 4)) : p("", !0),
       r.value > 900 && g.value === null ? (n(), F(be, {
         key: 5,

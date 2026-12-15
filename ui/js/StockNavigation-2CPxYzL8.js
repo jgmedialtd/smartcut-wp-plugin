@@ -6,8 +6,8 @@
  * models). Text and data mining rights are expressly reserved under Article 4(3) of
  * Directive (EU) 2019/790.
  */
-import { j as f, o as s, c as n, F as y, e as b, n as k, f as v, d as c, t as i, g as S, v as _ } from "./vendor-vue-D2NeXQ69.js";
-import { c as h } from "./EcommerceCalculator-8t8wG_Ew.js";
+import { j as f, o as s, c as n, F as y, e as b, n as k, f as v, d as c, t as i, g as S, v as _ } from "./vendor-vue-B_Fef1hD.js";
+import { c as h } from "./EcommerceCalculator-Dvk75DjR.js";
 const C = { id: "mini-stock-nav" }, g = ["onMousedown"], w = { class: "id" }, B = /* @__PURE__ */ f({
   __name: "StockNavigation",
   props: {

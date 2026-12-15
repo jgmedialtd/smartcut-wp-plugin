@@ -1414,7 +1414,14 @@ add_action('woocommerce_cart_item_removed', function (string $cartItemKey, WC_Ca
 }, 10, 2);
 
 // Handle full cart emptied
-add_action('woocommerce_before_cart_emptied', function (): void {
+add_action('woocommerce_before_cart_emptied', function ($clearPersistentCart = true): void {
+	// WooCommerce empties the session cart with $clearPersistentCart = false on logout and
+	// when a session is invalidated (wc_empty_cart()). The persistent cart in user meta is
+	// kept and restored on the next login, so the files must survive.
+	if (!$clearPersistentCart) {
+		return;
+	}
+
 	// Prevent execution during checkout process
 	if (
 		is_checkout() ||
@@ -1456,4 +1463,4 @@ add_action('woocommerce_before_cart_emptied', function (): void {
 	} catch (\Exception $e) {
 		error_log('Failed to cleanup cart files: ' . $e->getMessage());
 	}
-}, 10);
+}, 10, 1);

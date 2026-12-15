@@ -6,14 +6,14 @@
  * models). Text and data mining rights are expressly reserved under Article 4(3) of
  * Directive (EU) 2019/790.
  */
-import { a0 as pe, X as J, Y as me, a1 as St, a2 as ge, Q as he } from "./NestingShape-CPEuq32f.js";
+import { a0 as pe, X as J, Y as me, a1 as St, a2 as ge, Q as he } from "./NestingShape-Da-5_7HD.js";
 import { J as _e } from "./vendor-jszip-D9Gyyjs6.js";
-import { o as be, k as Ct, l as Rt, n as ye, F as ke, q as we, b as ve, g as z, f as Se, u as Ce, i as Pe, j as Ee, p as Fe } from "./EcommerceCalculator-8t8wG_Ew.js";
+import { o as be, k as Ct, l as Rt, n as ye, F as ke, q as we, b as ve, g as z, f as Se, u as Ce, i as Pe, j as Ee, p as Fe } from "./EcommerceCalculator-Dvk75DjR.js";
 import { b as Ae, d as xe } from "./i18n-Zhn6kJ6i.js";
-import { a as Te, t as Le } from "./i18n-PbSHxUgF.js";
+import { a as Te, t as Le } from "./i18n-CDHONd0V.js";
 import { c as $e, d as Oe, S as Ne, a as je, I as Ie, M as qe } from "./pricing-discount-BNSjZsen.js";
 import { E as ze, a as H } from "./vendor-jspdf-CVbl1zyZ.js";
-import { j as Ue, l as Re, o as ct, c as Nt, m as kt, u as lt, d as Be, b as wt, i as jt, F as Me, C as vt, s as B, O as Ve, x as De, I as He, G as Qe, P as Ye } from "./vendor-vue-D2NeXQ69.js";
+import { j as Ue, l as Re, o as ct, c as Nt, m as kt, u as lt, d as Be, b as wt, i as jt, F as Me, C as vt, s as B, P as Ve, x as De, I as He, G as Qe, Q as Ye } from "./vendor-vue-B_Fef1hD.js";
 function ut(t) {
   const n = (o) => Ae(xe(o), 100).replace(/\|/g, "_");
   return Array.isArray(t) ? t.map(n).join(",") : n(t);
@@ -783,7 +783,7 @@ const En = {
 }, In = /* @__PURE__ */ Ue({
   __name: "WordPress",
   setup(t) {
-    const n = vt(() => import("./Configurator-DsWod1Pt.js")), o = vt(() => import("./ObjectViewer-CooeDF0S.js")), s = vt(() => import("./Notices-B82rYv9l.js")), { inputShapes: c } = ve(), { addNotice: i } = Ce(), l = {}, w = {}, F = B(null);
+    const n = vt(() => import("./Configurator-Bzk2FXt3.js")), o = vt(() => import("./ObjectViewer-Cl71skQ2.js")), s = vt(() => import("./Notices-C5NsZcCF.js")), { inputShapes: c } = ve(), { addNotice: i } = Ce(), l = {}, w = {}, F = B(null);
     let b, L, e;
     const y = {
       banding: null,

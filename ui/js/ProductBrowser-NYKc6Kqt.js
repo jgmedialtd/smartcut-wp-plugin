@@ -6,11 +6,11 @@
  * models). Text and data mining rights are expressly reserved under Article 4(3) of
  * Directive (EU) 2019/790.
  */
-import { t as n, a as re } from "./i18n-PbSHxUgF.js";
-import { L as ce } from "./EcommerceCalculator-8t8wG_Ew.js";
-import { j as G, o as c, c as i, A as z, w as N, f as U, Q as O, d as b, b as C, t as p, n as ne, u as o, s as v, x as F, k as j, i as D, F as A, e as K, m as ue, p as R } from "./vendor-vue-D2NeXQ69.js";
-import { _ as H } from "./Launch-BVPT4LZt.js";
-import { C as ie, a as de } from "./CatalogueSort-Cb1j4X53.js";
+import { t as n, a as re } from "./i18n-CDHONd0V.js";
+import { L as ce } from "./EcommerceCalculator-Dvk75DjR.js";
+import { j as G, o as c, c as i, A as N, w as Q, f as U, M as O, d as b, b as C, t as p, n as ne, u as o, s as v, x as F, k as M, i as j, F as A, e as K, m as ue, p as R } from "./vendor-vue-B_Fef1hD.js";
+import { _ as H } from "./Launch-C-ays9Su.js";
+import { C as ie, a as de } from "./CatalogueSort-B2bFdinH.js";
 const ge = ["onKeydown"], me = {
   key: 0,
   class: "catalog-card__image-wrapper"
@@ -69,8 +69,8 @@ const ge = ["onKeydown"], me = {
       tabindex: "0",
       onClick: g,
       onKeydown: [
-        z(g, ["enter"]),
-        z(N(g, ["prevent"]), ["space"])
+        N(g, ["enter"]),
+        N(Q(g, ["prevent"]), ["space"])
       ]
     }, [
       l.showImage && l.imageUrl && !B.value ? (c(), i("div", me, [
@@ -110,7 +110,7 @@ const ge = ["onKeydown"], me = {
                 class: U(["c-btn c-btn--sm", { "c-btn--delete": l.selected }]),
                 style: ne(e.value),
                 disabled: l.disabled,
-                onClick: N(S, ["stop"])
+                onClick: Q(S, ["stop"])
               }, p(l.actionLabel || o(n)("stockFilter.select")), 15, we)
             ], !0)
           ])
@@ -152,7 +152,7 @@ function Pe(l) {
       }
     }
   }
-  async function M() {
+  async function D() {
     if (d.value)
       try {
         const a = T("product-categories"), u = await fetch(a, {
@@ -182,7 +182,7 @@ function Pe(l) {
       return console.error("[useCatalogBrowser] Fetch by slug error:", u), null;
     }
   }
-  function Q() {
+  function V() {
     h.value = [], s.value = !0, t && clearTimeout(t), t = setTimeout(() => {
       x();
     }, d.value?.debounceMs || 300);
@@ -194,10 +194,10 @@ function Pe(l) {
     return e.value ? B(a) === B(e.value) : !1;
   }
   function X(a) {
-    g.value = a, _.value = 1, Q();
+    g.value = a, _.value = 1, V();
   }
   function Y(a) {
-    S.value = a, _.value = 1, Q();
+    S.value = a, _.value = 1, V();
   }
   function Z(a, u) {
     m.value = a, u ? y.value = u : y.value = y.value === "asc" ? "desc" : "asc", _.value = 1, x();
@@ -208,14 +208,14 @@ function Pe(l) {
   function te() {
     S.value = "", g.value = null, _.value = 1, x();
   }
-  async function V() {
+  async function z() {
     await Promise.all([
-      M(),
+      D(),
       x()
     ]);
   }
-  j(() => d.value, (a) => {
-    a && V();
+  M(() => d.value, (a) => {
+    a && z();
   }, { immediate: !0 });
   const ae = F(() => h.value.length > 0), oe = F(() => I.value.length > 0), se = F(() => !s.value && h.value.length === 0), le = F(() => g.value && I.value.find((u) => u._id === g.value)?.name || null);
   return {
@@ -240,7 +240,7 @@ function Pe(l) {
     activeCategoryName: le,
     // Methods
     fetchItems: x,
-    fetchCategories: M,
+    fetchCategories: D,
     fetchItemBySlug: q,
     selectItem: J,
     isSelected: W,
@@ -249,7 +249,7 @@ function Pe(l) {
     updateSort: Z,
     goToPage: ee,
     clearFilters: te,
-    initialize: V
+    initialize: z
   };
 }
 function Ie(l) {
@@ -275,19 +275,19 @@ const Be = ["aria-label"], Fe = {
 }, Ee = {
   key: 4,
   class: "product-browser__grid"
-}, je = {
-  key: 0,
-  class: "catalog-badge catalog-badge--featured"
-}, De = {
-  key: 1,
-  class: "catalog-badge catalog-badge--category"
 }, Me = {
   key: 0,
+  class: "catalog-badge catalog-badge--featured"
+}, je = {
+  key: 1,
+  class: "catalog-badge catalog-badge--category"
+}, De = {
+  key: 0,
   class: "product-price"
-}, Qe = {
+}, Ve = {
   key: 5,
   class: "catalogue-pagination"
-}, Ve = ["disabled"], ze = { class: "catalogue-pagination__info" }, Ne = ["disabled"], Ae = /* @__PURE__ */ G({
+}, ze = ["disabled"], Ne = { class: "catalogue-pagination__info" }, Qe = ["disabled"], Ae = /* @__PURE__ */ G({
   __name: "ProductBrowser",
   props: {
     config: {},
@@ -308,9 +308,9 @@ const Be = ["aria-label"], Fe = {
       { value: "cost", label: n("stockFilter.price") },
       { value: "createdAt", label: n("ecommerce.products.sort_newest") }
     ], g = v(e.searchQuery.value);
-    j(() => e.searchQuery.value, (s) => {
+    M(() => e.searchQuery.value, (s) => {
       g.value = s;
-    }), j(g, (s) => {
+    }), M(g, (s) => {
       s !== e.searchQuery.value && e.updateSearch(s);
     });
     const S = F({
@@ -343,7 +343,7 @@ const Be = ["aria-label"], Fe = {
       e.selectItem(s), B("product-click", s), B("product-selected", s);
     }
     let P = !1;
-    return j(() => [$.config, $.initialProductId], async ([s, r]) => {
+    return M(() => [$.config, $.initialProductId], async ([s, r]) => {
       if (P || !s || !r) return;
       P = !0;
       const t = await e.fetchItemBySlug(r);
@@ -358,13 +358,13 @@ const Be = ["aria-label"], Fe = {
       "aria-label": o(n)("ecommerce.products.catalogue_aria")
     }, [
       l.showSearch || l.showSort ? (c(), i("div", Fe, [
-        l.showSearch ? (c(), D(ie, {
+        l.showSearch ? (c(), j(ie, {
           key: 0,
           modelValue: g.value,
           "onUpdate:modelValue": r[0] || (r[0] = (t) => g.value = t),
           placeholder: o(n)("ecommerce.products.search_placeholder")
         }, null, 8, ["modelValue", "placeholder"])) : C("", !0),
-        l.showSort ? (c(), D(de, {
+        l.showSort ? (c(), j(de, {
           key: 1,
           "sort-by": S.value,
           "onUpdate:sortBy": r[1] || (r[1] = (t) => S.value = t),
@@ -401,7 +401,7 @@ const Be = ["aria-label"], Fe = {
           onClick: r[4] || (r[4] = (t) => o(e).clearFilters())
         }, p(o(n)("stockFilter.clear_filters")), 1)) : C("", !0)
       ])) : (c(), i("div", Ee, [
-        (c(!0), i(A, null, K(o(e).items.value, (t) => (c(), D(Se, {
+        (c(!0), i(A, null, K(o(e).items.value, (t) => (c(), j(Se, {
           key: L(t),
           title: t.name,
           description: t.shortDescription || t.description,
@@ -418,29 +418,29 @@ const Be = ["aria-label"], Fe = {
             b("span", {
               class: U(["catalog-badge", `catalog-badge--${t.type}`])
             }, p(y[t.type] || t.type), 3),
-            t.featured ? (c(), i("span", je, p(o(n)("ecommerce.products.featured")), 1)) : C("", !0),
-            t.category && typeof t.category == "object" ? (c(), i("span", De, p(t.category.name), 1)) : C("", !0)
+            t.featured ? (c(), i("span", Me, p(o(n)("ecommerce.products.featured")), 1)) : C("", !0),
+            t.category && typeof t.category == "object" ? (c(), i("span", je, p(t.category.name), 1)) : C("", !0)
           ]),
           meta: R(() => [
-            t.type === "simple" && t.simpleConfig?.price ? (c(), i("span", Me, p(_(t.simpleConfig.price)), 1)) : C("", !0)
+            t.type === "simple" && t.simpleConfig?.price ? (c(), i("span", De, p(_(t.simpleConfig.price)), 1)) : C("", !0)
           ]),
           _: 2
         }, 1032, ["title", "description", "image-url", "selected", "action-label", "button-color", "button-text-color", "onClick", "onSelect"]))), 128))
       ])),
-      o(e).totalPages.value > 1 ? (c(), i("div", Qe, [
+      o(e).totalPages.value > 1 ? (c(), i("div", Ve, [
         b("button", {
           type: "button",
           class: "catalogue-pagination__btn",
           disabled: o(e).currentPage.value <= 1,
           onClick: r[5] || (r[5] = (t) => o(e).goToPage(o(e).currentPage.value - 1))
-        }, p(o(n)("pagination.previous")), 9, Ve),
-        b("span", ze, p(o(re)("ecommerce.products.page_of", { page: o(e).currentPage.value, pages: o(e).totalPages.value })), 1),
+        }, p(o(n)("pagination.previous")), 9, ze),
+        b("span", Ne, p(o(re)("ecommerce.products.page_of", { page: o(e).currentPage.value, pages: o(e).totalPages.value })), 1),
         b("button", {
           type: "button",
           class: "catalogue-pagination__btn",
           disabled: o(e).currentPage.value >= o(e).totalPages.value,
           onClick: r[6] || (r[6] = (t) => o(e).goToPage(o(e).currentPage.value + 1))
-        }, p(o(n)("pagination.next")), 9, Ne)
+        }, p(o(n)("pagination.next")), 9, Qe)
       ])) : C("", !0)
     ], 8, Be));
   }

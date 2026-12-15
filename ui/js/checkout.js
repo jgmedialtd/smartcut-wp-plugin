@@ -8,9 +8,9 @@
  */
 const { initializeZodTranslations: c } = await import("./zod-error-map-BIGcA9-D.js").then((t) => t.a);
 c();
-const { initializeStaticRegistry: i } = await import("./static-class-registry-frontend-5CohKd1_.js");
+const { initializeStaticRegistry: i } = await import("./static-class-registry-frontend-BoVYaz04.js");
 i();
-const { clearStorageOnceAboveThreshold: s, createLocalStorageAdapter: l } = await import("./version-utils-DJMibzAZ.js"), u = "version/checkout/current", p = "version/checkout/last-clear", m = "4.0.58", d = "4.6.7";
+const { clearStorageOnceAboveThreshold: s, createLocalStorageAdapter: l } = await import("./version-utils-DJMibzAZ.js"), u = "version/checkout/current", p = "version/checkout/last-clear", m = "4.0.58", d = "4.6.8";
 {
   const t = l();
   s(
@@ -21,13 +21,13 @@ const { clearStorageOnceAboveThreshold: s, createLocalStorageAdapter: l } = awai
     t
   );
 }
-const { Icon: w } = await import("./index-C9a6opAI.js"), { createApp: h } = await import("./vendor-vue-D2NeXQ69.js").then((t) => t.a8), y = async () => {
+const { Icon: w } = await import("./index-DNKN5YaK.js"), { createApp: h } = await import("./vendor-vue-B_Fef1hD.js").then((t) => t.a8), y = async () => {
   try {
-    return await (await import("./i18n-PbSHxUgF.js").then((e) => e.d)).i18nextReady;
+    return await (await import("./i18n-CDHONd0V.js").then((e) => e.d)).i18nextReady;
   } catch (t) {
     return console.warn("Failed to load i18n:", t.message), Promise.resolve();
   }
-}, S = await import("./Launch-BVPT4LZt.js").then((t) => t.L), A = S.default;
+}, S = await import("./Launch-C-ays9Su.js").then((t) => t.L), A = S.default;
 let o = null, a = !1;
 const R = async () => {
   if (!a) {

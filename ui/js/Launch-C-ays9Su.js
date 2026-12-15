@@ -6,8 +6,8 @@
  * models). Text and data mining rights are expressly reserved under Article 4(3) of
  * Directive (EU) 2019/790.
  */
-import { a as _ } from "./i18n-PbSHxUgF.js";
-import { j as i, G as f, x as p, i as y, H as d, c as k, t as v, u as h, b as C, s as l, C as m, o as u } from "./vendor-vue-D2NeXQ69.js";
+import { a as _ } from "./i18n-CDHONd0V.js";
+import { j as i, G as f, x as p, i as y, H as d, c as k, t as v, u as h, b as C, s as l, C as m, o as u } from "./vendor-vue-B_Fef1hD.js";
 const b = {
   key: 1,
   class: "error-message"
@@ -18,8 +18,8 @@ const b = {
   },
   setup(t, { expose: c }) {
     const o = l(!1), n = l(null), s = f({
-      wordpress: m(() => import("./WordPress-gzuKq1pr.js")),
-      vanilla: m(() => import("./Vanilla-BDQlbFKw.js").then((a) => a.V))
+      wordpress: m(() => import("./WordPress-USXRsR-g.js")),
+      vanilla: m(() => import("./Vanilla-nIymDWFe.js").then((a) => a.V))
     }), e = t, r = p(() => {
       if (!e.type) return null;
       const a = e?.type?.toLowerCase();
